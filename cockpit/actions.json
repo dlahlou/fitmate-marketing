@@ -538,5 +538,11 @@
   "canal": "Google",
   "action": "Vérification de novembre des pages Fontainebleau (rando, escalade, trail) : aucune réouverture ni nouvel arrêté publié après le 19/10 (carte ONF datée du 01/09 ; dernier relevé des secteurs d'escalade : 26 fermés au 19/10, Highset) ; le site reste conforme, aucune modification. Title de /escalade/fontainebleau laissé tel quel : il contient déjà « bloc à Bleau » et seule une date d'état plus récente le rendrait plus utile",
   "statut": "fait"
+ },
+ {
+  "date": "2026-11-30",
+  "canal": "Mesure",
+  "action": "Relevé du 30/11 (28 j glissants) : Search Console 177 clics, 5 600 apparitions (219 et 6 070 au 23/11) ; GA4 recherche organique 182 sessions, 42 conversions (225 et 60 au 23/11) ; assistants IA 34 sessions, 10 conversions (42 et 11). Premier recul depuis début novembre ; les mesures page par page du 01 au 05/12 diront s'il touche les pages réécrites ou le reste du site",
+  "statut": "fait"
  }
 ]
