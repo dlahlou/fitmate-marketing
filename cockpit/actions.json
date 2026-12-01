@@ -544,5 +544,11 @@
   "canal": "Mesure",
   "action": "Relevé du 30/11 (28 j glissants) : Search Console 177 clics, 5 600 apparitions (219 et 6 070 au 23/11) ; GA4 recherche organique 182 sessions, 42 conversions (225 et 60 au 23/11) ; assistants IA 34 sessions, 10 conversions (42 et 11). Premier recul depuis début novembre, réparti sur plusieurs pages : clics perdus surtout sur /escalade/fontainebleau (13 → 7), /run-clubs-paris (26 → 20), /reseau-social-sportif (17 → 12), /applications-sport-a-plusieurs (11 → 7) ; apparitions en baisse sur des pages réécrites début novembre (marcher pour maigrir 75 → 17, se faire des amis 143 → 93, rencontrer du monde 72 → 22, Strava 41 → 2). À trancher page par page lors des mesures du 01 au 05/12",
   "statut": "fait"
+ },
+ {
+  "date": "2026-12-01",
+  "canal": "Google",
+  "action": "Mesures du 01/12 (03/11-30/11 contre 06/10-02/11, hors « fitmates ») : /randonnee/gr20 81 → 142 apparitions, 0 clic, position 30,8 → 39,0 ; /sport/padel/paris 35 → 81 apparitions, 0 clic, position 15,5 → 17,7 ; /perdre-du-poids-en-marchant 37 → 5 apparitions, 0 clic. Aucune conclusion possible : Google n'a pas relu GR20 (24/10) ni marcher pour maigrir (26/10) depuis la réécriture, et n'a relu padel Paris que le 17/11. Remesures planifiées (15/12 et 22/12). La demande d'indexation dans Search Console (action de Driss) reste le levier le plus direct",
+  "statut": "fait"
  }
 ]

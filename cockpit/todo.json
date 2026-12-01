@@ -1003,7 +1003,17 @@
   "action": "Comparer /randonnee/gr20 et les requêtes « gr20 en groupe » au relevé du 03/11 (77 apparitions, 0 clic, position 28,3)",
   "impact": "Dire si la réécriture « en groupe » a fait bouger la page",
   "lien": "",
-  "statut": "prévu 01/12"
+  "statut": "fait 01/12 : non concluant, Google n'a pas relu la page depuis le 24/10 (réécriture du 03/11 invisible). 06/10-02/11 → 03/11-30/11, hors « fitmates » : 81 → 142 apparitions, 0 → 0 clic, position 30,8 → 39,0 ; « faire le gr20 en groupe » 17,2 → 23,3"
+ },
+ {
+  "id": "remesure-gr20",
+  "qui": "Claude",
+  "canal": "Google",
+  "priorite": 3,
+  "action": "Vérifier si Google a relu /randonnee/gr20 (dernier passage 24/10) ; si oui, comparer 3 semaines après le passage au relevé du 01/12 (142 apparitions, 0 clic, position 39,0)",
+  "impact": "Mesurer enfin la réécriture « en groupe »",
+  "lien": "https://www.fitmates.net/randonnee/gr20",
+  "statut": "prévu 22/12"
  },
  {
   "id": "seo-padel-paris",
@@ -1023,7 +1033,17 @@
   "action": "Comparer /sport/padel/paris et les requêtes de prix au relevé du 03/11 (117 apparitions, 1 clic, position 9,6 ; « padel paris prix » 9 apparitions pos. 8,2)",
   "impact": "Dire si mener par le prix fait cliquer",
   "lien": "",
-  "statut": "prévu 01/12"
+  "statut": "fait 01/12 : trop tôt pour conclure, Google a relu la page le 17/11 et le 25/11. 06/10-02/11 → 03/11-30/11, hors « fitmates » : 35 → 81 apparitions, 0 → 0 clic, position 15,5 → 17,7"
+ },
+ {
+  "id": "remesure-padel-paris",
+  "qui": "Claude",
+  "canal": "Google",
+  "priorite": 3,
+  "action": "Comparer /sport/padel/paris sur 17/11-14/12 (version réécrite indexée) au relevé du 01/12 (81 apparitions, 0 clic, position 17,7) ; requêtes « padel paris prix » et « prix padel paris »",
+  "impact": "Dire si mener par le prix fait cliquer",
+  "lien": "https://www.fitmates.net/sport/padel/paris",
+  "statut": "prévu 15/12"
  },
  {
   "id": "seo-marcher-maigrir",
@@ -1043,7 +1063,17 @@
   "action": "Comparer /perdre-du-poids-en-marchant au relevé du 03/11 (48 apparitions, 0 clic, position 16,1)",
   "impact": "Dire si la réponse directe fait cliquer",
   "lien": "",
-  "statut": "prévu 01/12"
+  "statut": "fait 01/12 : non concluant, Google n'a pas relu la page depuis le 26/10. 06/10-02/11 → 03/11-30/11, hors « fitmates » : 37 → 5 apparitions, 0 clic, position 24,3 → 20,2 ; la chute précède toute prise en compte de la réécriture"
+ },
+ {
+  "id": "remesure-marcher-maigrir",
+  "qui": "Claude",
+  "canal": "Google",
+  "priorite": 3,
+  "action": "Vérifier si Google a relu /perdre-du-poids-en-marchant (dernier passage 26/10) ; si oui, comparer 3 semaines après au relevé du 01/12 (5 apparitions, 0 clic, position 20,2)",
+  "impact": "Mesurer la réécriture « réponse directe »",
+  "lien": "https://www.fitmates.net/perdre-du-poids-en-marchant",
+  "statut": "prévu 22/12"
  },
  {
   "id": "seo-strava-ou-fitmates",
