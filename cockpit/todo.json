@@ -1417,9 +1417,9 @@
   "qui": "Driss",
   "canal": "Google",
   "priorite": 1,
-  "action": "Demander à Google de relire les 10 pages réécrites (il ne les a pas revisitées depuis fin octobre)",
+  "action": "Search Console → Inspection de l'URL → « Demander une indexation » pour les pages réécrites que Google n'a pas relues (au 01/12) : /perdre-du-poids-en-marchant (26/10), /comment-se-faire-des-amis (26/10), /activites-pour-rencontrer-du-monde (26/10), /se-sentir-seul (26/10), /strava-ou-fitmates (29/10), /randonnee/gr20 (24/10), /sport/randonnee/yvelines (20/10), /padel/bordeaux (24/11, réécrite le 27/11). Déjà relues : padel Paris, randonnées du week-end, organiser un groupe de rando, Seine-et-Marne",
   "impact": "Google voit encore les anciennes versions : les réécritures du 03 au 08/11 ne peuvent pas jouer tant qu'il ne repasse pas. Le compte de service n'a que la lecture, la demande doit venir de toi",
-  "lien": "https://search.google.com/search-console",
+  "lien": "https://search.google.com/search-console/inspect?resource_id=sc-domain%3Afitmates.net",
   "statut": "à faire",
   "duree": "10 min",
   "etapes": [
