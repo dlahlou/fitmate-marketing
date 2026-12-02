@@ -1093,7 +1093,7 @@
   "action": "Comparer /strava-ou-fitmates au relevé du 03/11 (39 apparitions, 0 clic, position 12,3)",
   "impact": "Dire si le title en question fait cliquer",
   "lien": "",
-  "statut": "prévu 02/12"
+  "statut": "fait 02/12 : non concluant, Google n'a pas relu la page depuis le 29/10. Hors « fitmates » : 30 → 0 apparitions (position 13,6), page toujours indexée et en ligne ; la chute ne vient pas de la réécriture, invisible pour Google. Remesure liée à remesure-pages-non-relues"
  },
  {
   "id": "seo-se-faire-des-amis",
@@ -1113,7 +1113,7 @@
   "action": "Comparer /comment-se-faire-des-amis au relevé du 03/11 (43 apparitions, 0 clic, position 30,3)",
   "impact": "Dire si la section « nouvelle ville » fait remonter la page",
   "lien": "",
-  "statut": "prévu 02/12"
+  "statut": "fait 02/12 : non concluant, Google n'a pas relu la page depuis le 26/10. Hors « fitmates » : 44 → 60 apparitions, 0 clic, position 43,1 → 56,8"
  },
  {
   "id": "maillage-rando-idf",
@@ -1133,7 +1133,17 @@
   "action": "GA4 : comparer les conversions de /randonnees-week-end-ile-de-france et des 4 pages d'intention au relevé du 03/11 (8 sessions / 5 conversions ; pages d'intention 0 conversion)",
   "impact": "Dire si les liens internes amènent des visiteurs qui convertissent",
   "lien": "",
-  "statut": "prévu 02/12"
+  "statut": "fait 02/12 : /randonnees-week-end-ile-de-france 8 sessions d'entrée → 8, conversions 5 → 8 (06/10-02/11 contre 03/11-30/11) ; pages d'intention en entrée 10 sessions / 0 conversion → 10 / 1 (rencontrer du monde 3 → 9 sessions) ; vues de la page rando 17 → 16, donc les liens internes n'apportent pas de trafic mesurable vers elle. Maillage gardé (coût nul), pas d'effet démontré"
+ },
+ {
+  "id": "remesure-pages-non-relues",
+  "qui": "Claude",
+  "canal": "Google",
+  "priorite": 2,
+  "action": "Chaque lundi, vérifier par l'inspection d'URL si Google a relu /strava-ou-fitmates, /comment-se-faire-des-amis, /activites-pour-rencontrer-du-monde, /se-sentir-seul, /perdre-du-poids-en-marchant, /randonnee/gr20, /sport/randonnee/yvelines ; planifier la mesure 3 semaines après chaque passage (relevés du 01-02/12 comme base)",
+  "impact": "Ne mesurer que des réécritures que Google a vues",
+  "lien": "",
+  "statut": "prévu 07/12"
  },
  {
   "id": "seo-bloc-bleau",

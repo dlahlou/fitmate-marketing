@@ -550,5 +550,11 @@
   "canal": "Google",
   "action": "Mesures du 01/12 (03/11-30/11 contre 06/10-02/11, hors « fitmates ») : /randonnee/gr20 81 → 142 apparitions, 0 clic, position 30,8 → 39,0 ; /sport/padel/paris 35 → 81 apparitions, 0 clic, position 15,5 → 17,7 ; /perdre-du-poids-en-marchant 37 → 5 apparitions, 0 clic. Aucune conclusion possible : Google n'a pas relu GR20 (24/10) ni marcher pour maigrir (26/10) depuis la réécriture, et n'a relu padel Paris que le 17/11. Remesures planifiées (15/12 et 22/12). La demande d'indexation dans Search Console (action de Driss) reste le levier le plus direct",
   "statut": "fait"
+ },
+ {
+  "date": "2026-12-02",
+  "canal": "Google",
+  "action": "Mesures du 02/12 : /strava-ou-fitmates 30 → 0 apparitions hors marque et /comment-se-faire-des-amis 44 → 60 apparitions (position 43 → 57), non concluantes car Google n'a pas relu ces pages depuis fin octobre. Maillage vers /randonnees-week-end-ile-de-france : 8 → 8 sessions d'entrée, conversions 5 → 8, mais vues de la page stables (17 → 16) : pas d'effet mesurable des liens internes. Suivi hebdomadaire des pages non relues ajouté",
+  "statut": "fait"
  }
 ]
