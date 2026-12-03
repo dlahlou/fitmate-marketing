@@ -1211,7 +1211,17 @@
   "action": "Comparer /organiser/groupe-randonnee au relevé du 03/11 (29 apparitions, 0 clic, position 21,5)",
   "impact": "Dire si la réponse directe fait cliquer des organisateurs",
   "lien": "",
-  "statut": "prévu 03/12"
+  "statut": "fait 03/12 : progrès de position, pas encore de clic. Hors « fitmates » : 06/10-02/11 10 apparitions, position 29,1 → 03/11-30/11 21 apparitions, position 21,1 ; depuis le passage de Google du 24/11 (24/11-01/12) 20 apparitions, position 17,6 ; « comment organiser une randonnée pédestre » 33,6 → 18,2. 0 clic, 0 session d'entrée GA4"
+ },
+ {
+  "id": "remesure-organiser-rando",
+  "qui": "Claude",
+  "canal": "Google",
+  "priorite": 3,
+  "action": "Comparer /organiser/groupe-randonnee sur 24/11-14/12 au relevé du 03/12 (position 17,6 ; « comment organiser une randonnée pédestre » 18,2 ; 0 clic)",
+  "impact": "Voir si la page passe en première page et obtient ses premiers clics",
+  "lien": "https://www.fitmates.net/organiser/groupe-randonnee",
+  "statut": "prévu 15/12"
  },
  {
   "id": "chiffre-club-association",

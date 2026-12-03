@@ -556,5 +556,11 @@
   "canal": "Google",
   "action": "Mesures du 02/12 : /strava-ou-fitmates 30 → 0 apparitions hors marque et /comment-se-faire-des-amis 44 → 60 apparitions (position 43 → 57), non concluantes car Google n'a pas relu ces pages depuis fin octobre. Maillage vers /randonnees-week-end-ile-de-france : 8 → 8 sessions d'entrée, conversions 5 → 8, mais vues de la page stables (17 → 16) : pas d'effet mesurable des liens internes. Suivi hebdomadaire des pages non relues ajouté",
   "statut": "fait"
+ },
+ {
+  "date": "2026-12-03",
+  "canal": "Google",
+  "action": "Mesure /organiser/groupe-randonnee (réécrite le 05/11, relue par Google le 24/11) : position 29,1 → 17,6 depuis la relecture, apparitions 10 → 20 par période, « comment organiser une randonnée pédestre » 33,6 → 18,2 ; toujours 0 clic. Première réécriture dont l'effet est visible ; remesure le 15/12",
+  "statut": "fait"
  }
 ]
