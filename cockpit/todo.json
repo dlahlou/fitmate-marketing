@@ -1261,7 +1261,7 @@
   "action": "Comparer /activites-pour-rencontrer-du-monde au relevé du 03/11 (41 apparitions, 1 clic, position 6,5)",
   "impact": "Dire si le title concret fait cliquer",
   "lien": "",
-  "statut": "prévu 04/12"
+  "statut": "fait 04/12 : non concluant, Google n'a pas relu la page depuis le 26/10. Hors « fitmates » : 6 → 0 apparitions Google ; GA4 sessions d'entrée 3 → 9, conversions 0 → 1 (06/10-02/11 contre 03/11-30/11), venues d'ailleurs que la recherche Google. Suivi dans remesure-pages-non-relues"
  },
  {
   "id": "source-retention-pitch",

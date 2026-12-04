@@ -562,5 +562,11 @@
   "canal": "Google",
   "action": "Mesure /organiser/groupe-randonnee (réécrite le 05/11, relue par Google le 24/11) : position 29,1 → 17,6 depuis la relecture, apparitions 10 → 20 par période, « comment organiser une randonnée pédestre » 33,6 → 18,2 ; toujours 0 clic. Première réécriture dont l'effet est visible ; remesure le 15/12",
   "statut": "fait"
+ },
+ {
+  "date": "2026-12-04",
+  "canal": "Google",
+  "action": "Mesure /activites-pour-rencontrer-du-monde : non concluante (pas relue par Google depuis le 26/10) ; Google hors marque 6 → 0 apparitions, mais GA4 3 → 9 sessions d'entrée et 1 conversion, hors recherche Google",
+  "statut": "fait"
  }
 ]
