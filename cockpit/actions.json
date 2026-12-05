@@ -568,5 +568,11 @@
   "canal": "Google",
   "action": "Mesure /activites-pour-rencontrer-du-monde : non concluante (pas relue par Google depuis le 26/10) ; Google hors marque 6 → 0 apparitions, mais GA4 3 → 9 sessions d'entrée et 1 conversion, hors recherche Google",
   "statut": "fait"
+ },
+ {
+  "date": "2026-12-05",
+  "canal": "Google",
+  "action": "Mesure des 8 pages randonnée par département d'Île-de-France (réécrites le 07/11) : 61 → 82 apparitions hors marque, 1 → 1 clic ; Seine-et-Marne position 19,4 → 15,0. Six pages sur huit pas relues par Google depuis la réécriture ; /sport/randonnee/val-d-oise « détectée, non indexée » alors qu'elle est dans le sitemap et liée depuis une vingtaine de pages : à ajouter à la demande d'indexation de Driss. Note : le site répond par un défi anti-robots Vercel (403) aux requêtes de cette session ; Google n'est pas touché (passages des 23 et 29/11)",
+  "statut": "fait"
  }
 ]

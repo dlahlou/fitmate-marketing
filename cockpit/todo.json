@@ -1301,7 +1301,7 @@
   "action": "Comparer les 8 pages /sport/randonnee/<département> au relevé du 07/11 (seine-et-marne : 36 apparitions, 1 clic, position 15,1)",
   "impact": "Zone ouverte : chaque clic peut devenir une inscription",
   "lien": "",
-  "statut": "prévu 05/12"
+  "statut": "fait 05/12 : 8 pages, hors « fitmates », 11/10-07/11 → 08/11-04/12 : 61 → 82 apparitions, 1 → 1 clic. Seine-et-Marne 29 → 31 apparitions, position 19,4 → 15,0 (relue le 29/11) ; Essonne 9 → 16 (17,9 → 32,1, relue le 23/11) ; Yvelines 6 → 14, 1 clic ; Val-de-Marne 11 → 14 ; Hauts-de-Seine et Seine-Saint-Denis 6 → 0. Val-d'Oise « détectée, non indexée » (jamais explorée) malgré sitemap et liens internes. Seules Seine-et-Marne et Essonne relues depuis la réécriture : conclusion le 22/12"
  },
  {
   "id": "seo-calanques-escalade",
@@ -1437,7 +1437,7 @@
   "qui": "Driss",
   "canal": "Google",
   "priorite": 1,
-  "action": "Search Console → Inspection de l'URL → « Demander une indexation » pour les pages réécrites que Google n'a pas relues (au 01/12) : /perdre-du-poids-en-marchant (26/10), /comment-se-faire-des-amis (26/10), /activites-pour-rencontrer-du-monde (26/10), /se-sentir-seul (26/10), /strava-ou-fitmates (29/10), /randonnee/gr20 (24/10), /sport/randonnee/yvelines (20/10), /padel/bordeaux (24/11, réécrite le 27/11). Déjà relues : padel Paris, randonnées du week-end, organiser un groupe de rando, Seine-et-Marne",
+  "action": "Search Console → Inspection de l'URL → « Demander une indexation » pour les pages réécrites que Google n'a pas relues (au 01/12) : /perdre-du-poids-en-marchant (26/10), /comment-se-faire-des-amis (26/10), /activites-pour-rencontrer-du-monde (26/10), /se-sentir-seul (26/10), /strava-ou-fitmates (29/10), /randonnee/gr20 (24/10), /sport/randonnee/yvelines (20/10), /padel/bordeaux (24/11, réécrite le 27/11), /sport/randonnee/val-d-oise (jamais explorée). Déjà relues : padel Paris, randonnées du week-end, organiser un groupe de rando, Seine-et-Marne",
   "impact": "Google voit encore les anciennes versions : les réécritures du 03 au 08/11 ne peuvent pas jouer tant qu'il ne repasse pas. Le compte de service n'a que la lecture, la demande doit venir de toi",
   "lien": "https://search.google.com/search-console/inspect?resource_id=sc-domain%3Afitmates.net",
   "statut": "à faire",
