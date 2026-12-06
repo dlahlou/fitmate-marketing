@@ -1,1488 +1,1494 @@
 [
- {
-  "id": "ame-fitmates",
-  "qui": "Driss",
-  "canal": "Site",
-  "priorite": 1,
-  "action": "Relire « L'âme de Fitmates » et écrire l'histoire d'origine (pourquoi tu as créé Fitmates)",
-  "impact": "Le socle de tous les messages : impact d'abord, outil en dernier. L'histoire d'origine est la pièce la plus forte, toi seul peux l'écrire",
-  "lien": "",
-  "statut": "à faire",
-  "duree": "20 min",
-  "etapes": [
-   {
-    "texte": "Lis le document (raison d'être, croyances, impact, ce qu'on n'est pas, phrase de marque, manifeste).",
-    "lien": "https://github.com/dlahlou/fitmate-marketing/blob/main/strategie/ame-de-fitmates.md",
-    "libelle_lien": "Lire l'âme de Fitmates ↗"
-   },
-   {
-    "texte": "Envoie à Claude tes corrections, puis ton histoire en quelques lignes : le moment où tu t'es dit que ça devait exister, ce qui te frustrait, ce que tu veux que Fitmates change.",
-    "lien": "https://claude.ai/code/session_01XNHWdd3Ezaz2t3MR6axpZZ",
-    "libelle_lien": "Ouvrir la session ↗"
-   },
-   {
-    "texte": "Si tu as 2 ou 3 histoires de membres ou d'organisateurs (avec leur accord), ajoute-les : elles remplaceront les exemples."
-   }
-  ]
- },
- {
-  "id": "ig-plan-v3",
-  "qui": "Driss",
-  "canal": "Réseaux sociaux",
-  "priorite": 1,
-  "action": "Valider ou corriger le plan de contenu Instagram v3 (7 idées, 20 accroches, 2 scripts de Reels), avant toute fabrication",
-  "impact": "Contenu centré sur les gens et tous les sports, avec Fitmates comme réponse ; rien n'est fabriqué ni publié sans ton accord",
-  "lien": "",
-  "statut": "fait",
-  "duree": "10 min",
-  "etapes": [
-   {
-    "texte": "Lis le plan (méthode : opportunités, accroches classées, scripts scène par scène, contenus utiles).",
-    "lien": "https://github.com/dlahlou/fitmate-marketing/blob/main/canaux/social/plan-reels.md",
-    "libelle_lien": "Lire le plan ↗"
-   },
-   {
-    "texte": "Réponds à Claude dans la session avec ce que tu gardes, retires ou changes, par exemple :",
-    "copier": "Plan v3 : je garde les idées 1, 2, 5 ; je retire 6 ; change l'accroche 3 en « … ». Fabrique les visuels pour que je les valide."
-   },
-   {
-    "texte": "Pour les Reels 5 et l'idée « lire une sortie », il faut des enregistrements d'écran d'un compte de démonstration sans vrais membres : dépose-les dans le dossier Drive.",
+  {
+    "id": "ame-fitmates",
+    "qui": "Driss",
+    "canal": "Site",
+    "priorite": 1,
+    "action": "Relire « L'âme de Fitmates » et écrire l'histoire d'origine (pourquoi tu as créé Fitmates)",
+    "impact": "Le socle de tous les messages : impact d'abord, outil en dernier. L'histoire d'origine est la pièce la plus forte, toi seul peux l'écrire",
+    "lien": "",
+    "statut": "à faire",
+    "duree": "20 min",
+    "etapes": [
+      {
+        "texte": "Lis le document (raison d'être, croyances, impact, ce qu'on n'est pas, phrase de marque, manifeste).",
+        "lien": "https://github.com/dlahlou/fitmate-marketing/blob/main/strategie/ame-de-fitmates.md",
+        "libelle_lien": "Lire l'âme de Fitmates ↗"
+      },
+      {
+        "texte": "Envoie à Claude tes corrections, puis ton histoire en quelques lignes : le moment où tu t'es dit que ça devait exister, ce qui te frustrait, ce que tu veux que Fitmates change.",
+        "lien": "https://claude.ai/code/session_01XNHWdd3Ezaz2t3MR6axpZZ",
+        "libelle_lien": "Ouvrir la session ↗"
+      },
+      {
+        "texte": "Si tu as 2 ou 3 histoires de membres ou d'organisateurs (avec leur accord), ajoute-les : elles remplaceront les exemples."
+      }
+    ]
+  },
+  {
+    "id": "ig-plan-v3",
+    "qui": "Driss",
+    "canal": "Réseaux sociaux",
+    "priorite": 1,
+    "action": "Valider ou corriger le plan de contenu Instagram v3 (7 idées, 20 accroches, 2 scripts de Reels), avant toute fabrication",
+    "impact": "Contenu centré sur les gens et tous les sports, avec Fitmates comme réponse ; rien n'est fabriqué ni publié sans ton accord",
+    "lien": "",
+    "statut": "fait",
+    "duree": "10 min",
+    "etapes": [
+      {
+        "texte": "Lis le plan (méthode : opportunités, accroches classées, scripts scène par scène, contenus utiles).",
+        "lien": "https://github.com/dlahlou/fitmate-marketing/blob/main/canaux/social/plan-reels.md",
+        "libelle_lien": "Lire le plan ↗"
+      },
+      {
+        "texte": "Réponds à Claude dans la session avec ce que tu gardes, retires ou changes, par exemple :",
+        "copier": "Plan v3 : je garde les idées 1, 2, 5 ; je retire 6 ; change l'accroche 3 en « … ». Fabrique les visuels pour que je les valide."
+      },
+      {
+        "texte": "Pour les Reels 5 et l'idée « lire une sortie », il faut des enregistrements d'écran d'un compte de démonstration sans vrais membres : dépose-les dans le dossier Drive.",
+        "lien": "https://drive.google.com/drive/folders/1ajbjtu_NOt2LlgGHt-3pSZ-gwNfcPidd",
+        "libelle_lien": "Dossier Drive ↗"
+      }
+    ]
+  },
+  {
+    "id": "ig-photos",
+    "qui": "Driss",
+    "canal": "Réseaux sociaux",
+    "priorite": 1,
+    "action": "Déposer 15 à 30 photos de vraies sorties dans le dossier Drive « Fitmates – photos Instagram »",
+    "impact": "La nouvelle direction artistique repose sur des photos réelles : sans elles, les piliers « On y était » et les accroches photo restent vides",
     "lien": "https://drive.google.com/drive/folders/1ajbjtu_NOt2LlgGHt-3pSZ-gwNfcPidd",
-    "libelle_lien": "Dossier Drive ↗"
-   }
-  ]
- },
- {
-  "id": "ig-photos",
-  "qui": "Driss",
-  "canal": "Réseaux sociaux",
-  "priorite": 1,
-  "action": "Déposer 15 à 30 photos de vraies sorties dans le dossier Drive « Fitmates – photos Instagram »",
-  "impact": "La nouvelle direction artistique repose sur des photos réelles : sans elles, les piliers « On y était » et les accroches photo restent vides",
-  "lien": "https://drive.google.com/drive/folders/1ajbjtu_NOt2LlgGHt-3pSZ-gwNfcPidd",
-  "statut": "à faire",
-  "duree": "15 min, puis au fil des sorties",
-  "etapes": [
-   {
-    "texte": "Ouvre le dossier (privé, toi seul y as accès ; Claude le lit avec le connecteur Drive).",
-    "lien": "https://drive.google.com/drive/folders/1ajbjtu_NOt2LlgGHt-3pSZ-gwNfcPidd",
-    "libelle_lien": "Ouvrir le dossier ↗"
-   },
-   {
-    "texte": "Dépose tes photos de sorties : quai de gare au départ, groupe de dos ou de loin dans le paysage, sentier en vue subjective, détails (sac, thermos, chaussures boueuses, billet), pause, belles lumières. Le plus grand format possible, sans filtre."
-   },
-   {
-    "texte": "Visages reconnaissables : seulement avec l'accord écrit de la personne. Message à lui envoyer :",
-    "copier": "Salut ! Est-ce que tu es d'accord pour que Fitmates publie sur Instagram et Facebook la photo de la sortie où on te voit ? Tu peux changer d'avis à tout moment, on la retirera."
-   },
-   {
-    "texte": "Nomme chaque photo avec le lieu et la date si possible (ex. « chevreuse-2026-10-12-quai.jpg »). Quand des personnes ont donné leur accord, ajoute « -accord » au nom du fichier."
-   },
-   {
-    "texte": "Pour les organisateurs : tu peux leur partager ce même dossier en dépôt seul (clic droit → Partager → rôle « Contributeur ») pour qu'ils y ajoutent leurs photos."
-   }
-  ]
- },
- {
-  "id": "ig-novembre",
-  "qui": "Driss",
-  "canal": "Réseaux sociaux",
-  "priorite": 1,
-  "action": "Valider le lot de novembre (9 posts) pour qu'il prenne la suite du lancement le 2 novembre",
-  "impact": "Le lancement se termine le 01/11 : sans ce feu vert, le compte s'arrête (3 posts / semaine prévus)",
-  "lien": "",
-  "statut": "écarté",
-  "duree": "5 min",
-  "etapes": [
-   {
-    "texte": "Regarde l'aperçu des 9 visuels : itinéraires Chevreuse et Vexin, sac de novembre, jours courts, sortie du dimanche, niveaux, week-end, course à pied, suivre ses partenaires.",
-    "lien": "https://github.com/dlahlou/fitmate-marketing/raw/main/canaux/social/visuels/novembre/apercu-grille.png",
-    "libelle_lien": "Voir l'aperçu ↗"
-   },
-   {
-    "texte": "Lis les légendes (champ « legende »).",
-    "lien": "https://github.com/dlahlou/fitmate-marketing/blob/main/canaux/social/lot-novembre.json",
-    "libelle_lien": "Lire les légendes ↗"
-   },
-   {
-    "texte": "Ouvre la session Claude.",
-    "lien": "https://claude.ai/code/session_01XNHWdd3Ezaz2t3MR6axpZZ",
-    "libelle_lien": "Ouvrir la session ↗"
-   },
-   {
-    "texte": "Envoie ce message (en retirant ou corrigeant des posts si besoin) :",
-    "copier": "Je valide le lot de novembre : publie-le après le lancement, les lundis, mercredis et samedis à 12 h 13."
-   }
-  ]
- },
- {
-  "id": "gsc-spam",
-  "qui": "Driss",
-  "canal": "Google",
-  "priorite": 1,
-  "action": "Retirer l'URL de spam de Google (préfixe https://www.fitmates.net/cs/)",
-  "impact": "Nettoie les résultats sur la recherche « fitmates »",
-  "lien": "https://search.google.com/search-console/removals?resource_id=sc-domain%3Afitmates.net",
-  "statut": "fait",
-  "duree": "2 min",
-  "etapes": [
-   {
-    "texte": "Ouvre l'outil Suppressions de la Search Console (propriété fitmates.net).",
+    "statut": "à faire",
+    "duree": "15 min, puis au fil des sorties",
+    "etapes": [
+      {
+        "texte": "Ouvre le dossier (privé, toi seul y as accès ; Claude le lit avec le connecteur Drive).",
+        "lien": "https://drive.google.com/drive/folders/1ajbjtu_NOt2LlgGHt-3pSZ-gwNfcPidd",
+        "libelle_lien": "Ouvrir le dossier ↗"
+      },
+      {
+        "texte": "Dépose tes photos de sorties : quai de gare au départ, groupe de dos ou de loin dans le paysage, sentier en vue subjective, détails (sac, thermos, chaussures boueuses, billet), pause, belles lumières. Le plus grand format possible, sans filtre."
+      },
+      {
+        "texte": "Visages reconnaissables : seulement avec l'accord écrit de la personne. Message à lui envoyer :",
+        "copier": "Salut ! Est-ce que tu es d'accord pour que Fitmates publie sur Instagram et Facebook la photo de la sortie où on te voit ? Tu peux changer d'avis à tout moment, on la retirera."
+      },
+      {
+        "texte": "Nomme chaque photo avec le lieu et la date si possible (ex. « chevreuse-2026-10-12-quai.jpg »). Quand des personnes ont donné leur accord, ajoute « -accord » au nom du fichier."
+      },
+      {
+        "texte": "Pour les organisateurs : tu peux leur partager ce même dossier en dépôt seul (clic droit → Partager → rôle « Contributeur ») pour qu'ils y ajoutent leurs photos."
+      }
+    ]
+  },
+  {
+    "id": "ig-novembre",
+    "qui": "Driss",
+    "canal": "Réseaux sociaux",
+    "priorite": 1,
+    "action": "Valider le lot de novembre (9 posts) pour qu'il prenne la suite du lancement le 2 novembre",
+    "impact": "Le lancement se termine le 01/11 : sans ce feu vert, le compte s'arrête (3 posts / semaine prévus)",
+    "lien": "",
+    "statut": "écarté",
+    "duree": "5 min",
+    "etapes": [
+      {
+        "texte": "Regarde l'aperçu des 9 visuels : itinéraires Chevreuse et Vexin, sac de novembre, jours courts, sortie du dimanche, niveaux, week-end, course à pied, suivre ses partenaires.",
+        "lien": "https://github.com/dlahlou/fitmate-marketing/raw/main/canaux/social/visuels/novembre/apercu-grille.png",
+        "libelle_lien": "Voir l'aperçu ↗"
+      },
+      {
+        "texte": "Lis les légendes (champ « legende »).",
+        "lien": "https://github.com/dlahlou/fitmate-marketing/blob/main/canaux/social/lot-novembre.json",
+        "libelle_lien": "Lire les légendes ↗"
+      },
+      {
+        "texte": "Ouvre la session Claude.",
+        "lien": "https://claude.ai/code/session_01XNHWdd3Ezaz2t3MR6axpZZ",
+        "libelle_lien": "Ouvrir la session ↗"
+      },
+      {
+        "texte": "Envoie ce message (en retirant ou corrigeant des posts si besoin) :",
+        "copier": "Je valide le lot de novembre : publie-le après le lancement, les lundis, mercredis et samedis à 12 h 13."
+      }
+    ]
+  },
+  {
+    "id": "gsc-spam",
+    "qui": "Driss",
+    "canal": "Google",
+    "priorite": 1,
+    "action": "Retirer l'URL de spam de Google (préfixe https://www.fitmates.net/cs/)",
+    "impact": "Nettoie les résultats sur la recherche « fitmates »",
     "lien": "https://search.google.com/search-console/removals?resource_id=sc-domain%3Afitmates.net",
-    "libelle_lien": "Ouvrir Suppressions ↗"
-   },
-   {
-    "texte": "Clique sur le bouton rouge « Nouvelle demande ». Reste sur l'onglet « Supprimer temporairement l'URL »."
-   },
-   {
-    "texte": "Colle ce préfixe dans le champ « Saisir l'URL » :",
-    "copier": "https://www.fitmates.net/cs/"
-   },
-   {
-    "texte": "Coche « Supprimer toutes les URL avec ce préfixe », clique sur « Suivant », puis sur « Envoyer la demande »."
-   },
-   {
-    "texte": "C'est tout : la demande apparaît dans la liste avec l'état « Traitement de la demande ». Ces pages renvoient une erreur 404, donc Google les oubliera définitivement avant la fin des 6 mois de masquage."
-   }
-  ]
- },
- {
-  "id": "gsc-index",
-  "qui": "Driss",
-  "canal": "Google",
-  "priorite": 1,
-  "action": "Demander l'indexation de /sport/randonnee et /randonnee/autour-de-paris",
-  "impact": "Accélère la prise en compte des nouvelles pages rando",
-  "lien": "https://search.google.com/search-console/inspect?resource_id=sc-domain%3Afitmates.net",
-  "statut": "fait",
-  "duree": "3 min",
-  "etapes": [
-   {
-    "texte": "Page 1 : ouvre l'inspection de /sport/randonnee (le lien remplit déjà l'URL).",
-    "lien": "https://search.google.com/search-console/inspect?resource_id=sc-domain%3Afitmates.net&id=https%3A%2F%2Fwww.fitmates.net%2Fsport%2Frandonnee",
-    "libelle_lien": "Inspecter /sport/randonnee ↗"
-   },
-   {
-    "texte": "Si le lien ne remplit pas l'URL, colle-la dans la barre de recherche tout en haut de la Search Console, puis Entrée :",
-    "copier": "https://www.fitmates.net/sport/randonnee"
-   },
-   {
-    "texte": "Attends le résultat (10 à 30 s), puis clique sur « Demander une indexation » (à droite du titre « L'URL n'est pas sur Google » ou « L'URL est sur Google »). Attends la fenêtre « Indexation demandée » (environ 1 min), puis « OK »."
-   },
-   {
-    "texte": "Page 2 : même chose pour /randonnee/autour-de-paris.",
-    "lien": "https://search.google.com/search-console/inspect?resource_id=sc-domain%3Afitmates.net&id=https%3A%2F%2Fwww.fitmates.net%2Frandonnee%2Fautour-de-paris",
-    "libelle_lien": "Inspecter /randonnee/autour-de-paris ↗",
-    "copier": "https://www.fitmates.net/randonnee/autour-de-paris"
-   },
-   {
-    "texte": "Clique sur « Demander une indexation », attends la confirmation, puis « OK ». Google limite à une dizaine de demandes par jour : inutile de recommencer."
-   }
-  ]
- },
- {
-  "id": "ios-build",
-  "qui": "Driss",
-  "canal": "Stores",
-  "priorite": 3,
-  "action": "Fiche App Store en français : elle partira avec ta prochaine mise à jour de l'app",
-  "impact": "Apple ne permet de changer description, mots-clés et langues qu'avec une nouvelle version ; seul le texte promotionnel change à tout moment (déjà fait en anglais)",
-  "lien": "https://appstoreconnect.apple.com/apps/6756283890/distribution",
-  "statut": "avec la prochaine version",
-  "duree": "0 min maintenant",
-  "etapes": [
-   {
-    "texte": "Rien à faire maintenant. La version en ligne (1.1.3) n'a que l'anglais, et Apple n'accepte pas d'ajouter le français ni de changer la description sans soumettre une version."
-   },
-   {
-    "texte": "Le jour où tu publies une mise à jour de l'app pour une autre raison, utilise la version 1.1.16 déjà préparée (textes fr-FR et en-US, mots-clés) : il suffit d'y attacher ton build. Si ton build porte un autre numéro, dis-le à Claude : il recopie les textes sur la bonne version.",
+    "statut": "fait",
+    "duree": "2 min",
+    "etapes": [
+      {
+        "texte": "Ouvre l'outil Suppressions de la Search Console (propriété fitmates.net).",
+        "lien": "https://search.google.com/search-console/removals?resource_id=sc-domain%3Afitmates.net",
+        "libelle_lien": "Ouvrir Suppressions ↗"
+      },
+      {
+        "texte": "Clique sur le bouton rouge « Nouvelle demande ». Reste sur l'onglet « Supprimer temporairement l'URL »."
+      },
+      {
+        "texte": "Colle ce préfixe dans le champ « Saisir l'URL » :",
+        "copier": "https://www.fitmates.net/cs/"
+      },
+      {
+        "texte": "Coche « Supprimer toutes les URL avec ce préfixe », clique sur « Suivant », puis sur « Envoyer la demande »."
+      },
+      {
+        "texte": "C'est tout : la demande apparaît dans la liste avec l'état « Traitement de la demande ». Ces pages renvoient une erreur 404, donc Google les oubliera définitivement avant la fin des 6 mois de masquage."
+      }
+    ]
+  },
+  {
+    "id": "gsc-index",
+    "qui": "Driss",
+    "canal": "Google",
+    "priorite": 1,
+    "action": "Demander l'indexation de /sport/randonnee et /randonnee/autour-de-paris",
+    "impact": "Accélère la prise en compte des nouvelles pages rando",
+    "lien": "https://search.google.com/search-console/inspect?resource_id=sc-domain%3Afitmates.net",
+    "statut": "fait",
+    "duree": "3 min",
+    "etapes": [
+      {
+        "texte": "Page 1 : ouvre l'inspection de /sport/randonnee (le lien remplit déjà l'URL).",
+        "lien": "https://search.google.com/search-console/inspect?resource_id=sc-domain%3Afitmates.net&id=https%3A%2F%2Fwww.fitmates.net%2Fsport%2Frandonnee",
+        "libelle_lien": "Inspecter /sport/randonnee ↗"
+      },
+      {
+        "texte": "Si le lien ne remplit pas l'URL, colle-la dans la barre de recherche tout en haut de la Search Console, puis Entrée :",
+        "copier": "https://www.fitmates.net/sport/randonnee"
+      },
+      {
+        "texte": "Attends le résultat (10 à 30 s), puis clique sur « Demander une indexation » (à droite du titre « L'URL n'est pas sur Google » ou « L'URL est sur Google »). Attends la fenêtre « Indexation demandée » (environ 1 min), puis « OK »."
+      },
+      {
+        "texte": "Page 2 : même chose pour /randonnee/autour-de-paris.",
+        "lien": "https://search.google.com/search-console/inspect?resource_id=sc-domain%3Afitmates.net&id=https%3A%2F%2Fwww.fitmates.net%2Frandonnee%2Fautour-de-paris",
+        "libelle_lien": "Inspecter /randonnee/autour-de-paris ↗",
+        "copier": "https://www.fitmates.net/randonnee/autour-de-paris"
+      },
+      {
+        "texte": "Clique sur « Demander une indexation », attends la confirmation, puis « OK ». Google limite à une dizaine de demandes par jour : inutile de recommencer."
+      }
+    ]
+  },
+  {
+    "id": "ios-build",
+    "qui": "Driss",
+    "canal": "Stores",
+    "priorite": 3,
+    "action": "Fiche App Store en français : elle partira avec ta prochaine mise à jour de l'app",
+    "impact": "Apple ne permet de changer description, mots-clés et langues qu'avec une nouvelle version ; seul le texte promotionnel change à tout moment (déjà fait en anglais)",
     "lien": "https://appstoreconnect.apple.com/apps/6756283890/distribution",
-    "libelle_lien": "Voir la version préparée ↗"
-   },
-   {
-    "texte": "Ne touche ni au nom, ni au sous-titre, ni à l'icône."
-   }
-  ]
- },
- {
-  "id": "visuels",
-  "qui": "Driss",
-  "canal": "Stores",
-  "priorite": 2,
-  "action": "Valider les captures fr-FR contre l'app réelle (ou fournir des captures d'un compte de démo)",
-  "impact": "Captures en français sur les deux stores",
-  "lien": "https://github.com/dlahlou/fitmate-marketing/tree/main/canaux/aso/visuels/fr-FR",
-  "statut": "fait",
-  "duree": "10 min",
-  "etapes": [
-   {
-    "texte": "Ouvre les 6 captures fr-FR préparées (format App Store).",
-    "lien": "https://github.com/dlahlou/fitmate-marketing/tree/main/canaux/aso/visuels/fr-FR/app-store-6.9",
-    "libelle_lien": "Voir les captures ↗"
-   },
-   {
-    "texte": "Compare chaque capture à l'app réelle : écrans, boutons, libellés. Ce sont des écrans reconstruits, sans données personnelles."
-   },
-   {
-    "texte": "Réponds à Claude en une ligne, par exemple :",
-    "copier": "Captures : 01 OK, 02 OK, 03 à corriger (le bouton s'appelle …), 04 OK, 05 OK, 06 OK"
-   }
-  ]
- },
- {
-  "id": "backend-prix",
-  "qui": "Driss",
-  "canal": "App",
-  "priorite": 2,
-  "action": "Vérifier que le flux public des sorties transmet le prix des sorties payantes",
-  "impact": "Le site n'affiche pas « gratuite » pour une sortie payante",
-  "lien": "",
-  "statut": "fait",
-  "duree": "5 min",
-  "etapes": [
-   {
-    "texte": "Ouvre le flux public des sorties.",
-    "lien": "https://backend.fitmates.net/api/v1/events/public/events.json",
-    "libelle_lien": "Ouvrir le flux ↗"
-   },
-   {
-    "texte": "Cherche (Ctrl+F) une sortie que tu sais payante, et vérifie que le champ « price_eur » contient bien son prix (et pas 0 ni null)."
-   },
-   {
-    "texte": "Si le prix manque, transmets ceci à la personne qui fait le backend :",
-    "copier": "Flux public /api/v1/events/public/events.json : pour chaque sortie payante, renseigner price_eur (nombre, en euros, ex. 15). Aujourd'hui une sortie payante sans price_eur s'affiche « gratuite » sur le site."
-   }
-  ]
- },
- {
-  "id": "play-revue",
-  "qui": "Google",
-  "canal": "Stores",
-  "priorite": 2,
-  "action": "Revue de la fiche Google Play (fiche fr-FR, nouvelles descriptions)",
-  "impact": "Fiche Play en français",
-  "lien": "https://play.google.com/console",
-  "statut": "en attente"
- },
- {
-  "id": "aso-j21",
-  "qui": "Claude",
-  "canal": "Stores",
-  "priorite": 3,
-  "action": "Mesurer l'effet des nouvelles fiches 3 semaines après publication",
-  "impact": "Décider de la suite de l'ASO",
-  "lien": "",
-  "statut": "prévu 16/11"
- },
- {
-  "id": "contenu-novembre",
-  "qui": "Claude",
-  "canal": "Google",
-  "priorite": 3,
-  "action": "Contenus rando de novembre : Chevreuse et Vexin intégrés et vérifiés (27/10) ; reste Rambouillet après la fin de l'interdiction autour des étangs de Hollande (vérifier la préfecture le 16/11)",
-  "impact": "Positions sur les requêtes rando IDF avant la saison",
-  "lien": "https://github.com/dlahlou/fitmate-marketing/tree/main/canaux/seo/brouillons/novembre-2026",
-  "statut": "fait"
- },
- {
-  "id": "confirmation-attente",
-  "qui": "Claude",
-  "canal": "Leads",
-  "priorite": 3,
-  "action": "E-mail d'ouverture aux inscrits d'un secteur : brouillons Gmail préparés par Claude, envoyés par Driss",
-  "impact": "Sans domaine vérifié, Resend n'écrit qu'à toi ; la confirmation et le lien de parrainage sont déjà affichés sur le site après l'inscription",
-  "lien": "",
-  "statut": "quand un secteur ouvre"
- },
- {
-  "id": "site-acces",
-  "qui": "Driss",
-  "canal": "Site",
-  "priorite": 1,
-  "action": "Écrire à Claude dans la session : « ajoute le dépôt fitmate-landing-page avec accès push »",
-  "impact": "Débloque la correction du défilement entre les pages (bug constaté), les contenus SEO de novembre et les e-mails de liste d'attente",
-  "lien": "",
-  "statut": "fait",
-  "duree": "1 min",
-  "etapes": [
-   {
-    "texte": "Ouvre la session Claude du marketing.",
-    "lien": "https://claude.ai/code/session_01XNHWdd3Ezaz2t3MR6axpZZ",
-    "libelle_lien": "Ouvrir la session ↗"
-   },
-   {
-    "texte": "Envoie exactement ce message :",
-    "copier": "Ajoute le dépôt dlahlou/fitmate-landing-page avec accès push : corrige le défilement entre les pages, intègre les contenus SEO de novembre et les e-mails de liste d'attente."
-   }
-  ]
- },
- {
-  "id": "ig-bio",
-  "qui": "Driss",
-  "canal": "Réseaux sociaux",
-  "priorite": 1,
-  "action": "Mettre la photo, la bio et le lien du profil Instagram (prêts)",
-  "impact": "3 posts sont en ligne et renvoient au lien en bio : sans lui, aucun clic",
-  "lien": "https://github.com/dlahlou/fitmate-marketing/blob/main/canaux/social/profil.md",
-  "statut": "fait",
-  "duree": "4 min",
-  "etapes": [
-   {
-    "texte": "Ouvre la modification du profil Instagram (connecté avec @fitmates_strongertogether).",
-    "lien": "https://www.instagram.com/accounts/edit/",
-    "libelle_lien": "Modifier le profil ↗"
-   },
-   {
-    "texte": "Photo de profil : télécharge l'image (logo Fitmates, 640×640, déjà cadré pour le rond), puis « Modifier la photo » → « Importer une photo ». L'API Instagram ne permet pas de le faire à ta place.",
-    "lien": "https://github.com/dlahlou/fitmate-marketing/raw/main/canaux/social/profil/photo-profil-640.png",
-    "libelle_lien": "Télécharger la photo ↗"
-   },
-   {
-    "texte": "Champ « Bio » : colle ce texte.",
-    "copier": "Fais du sport à plusieurs, près de chez toi 🥾🏃\nRandos en groupe autour de Paris, chat par sortie\nApp gratuite · iOS, Android, web\nStronger Together"
-   },
-   {
-    "texte": "« Liens » → « Ajouter un lien externe » : colle l'URL ci-dessous, et le titre « Site Fitmates ».",
-    "copier": "https://www.fitmates.net/?utm_source=instagram&utm_medium=organic&utm_campaign=bio"
-   },
-   {
-    "texte": "Champ « Nom » (dans l'app : Modifier le profil → Nom). C'est le nom affiché sur Instagram, pas celui des stores :",
-    "copier": "Fitmates · sport à plusieurs"
-   },
-   {
-    "texte": "Clique sur « Envoyer » ou « Terminé »."
-   }
-  ]
- },
- {
-  "id": "ig-dm",
-  "qui": "Driss",
-  "canal": "Réseaux sociaux",
-  "priorite": 2,
-  "action": "Créer les réponses automatiques aux messages dans Meta Business Suite (textes prêts)",
-  "impact": "Chaque message « organiser », « run club », « rando » reçoit le bon lien",
-  "lien": "https://business.facebook.com/latest/inbox/automations",
-  "statut": "écarté",
-  "duree": "10 min",
-  "etapes": [
-   {
-    "texte": "Ouvre Meta Business Suite → Boîte de réception → Automatisations (compte Fitmate).",
+    "statut": "avec la prochaine version",
+    "duree": "0 min maintenant",
+    "etapes": [
+      {
+        "texte": "Rien à faire maintenant. La version en ligne (1.1.3) n'a que l'anglais, et Apple n'accepte pas d'ajouter le français ni de changer la description sans soumettre une version."
+      },
+      {
+        "texte": "Le jour où tu publies une mise à jour de l'app pour une autre raison, utilise la version 1.1.16 déjà préparée (textes fr-FR et en-US, mots-clés) : il suffit d'y attacher ton build. Si ton build porte un autre numéro, dis-le à Claude : il recopie les textes sur la bonne version.",
+        "lien": "https://appstoreconnect.apple.com/apps/6756283890/distribution",
+        "libelle_lien": "Voir la version préparée ↗"
+      },
+      {
+        "texte": "Ne touche ni au nom, ni au sous-titre, ni à l'icône."
+      }
+    ]
+  },
+  {
+    "id": "visuels",
+    "qui": "Driss",
+    "canal": "Stores",
+    "priorite": 2,
+    "action": "Valider les captures fr-FR contre l'app réelle (ou fournir des captures d'un compte de démo)",
+    "impact": "Captures en français sur les deux stores",
+    "lien": "https://github.com/dlahlou/fitmate-marketing/tree/main/canaux/aso/visuels/fr-FR",
+    "statut": "fait",
+    "duree": "10 min",
+    "etapes": [
+      {
+        "texte": "Ouvre les 6 captures fr-FR préparées (format App Store).",
+        "lien": "https://github.com/dlahlou/fitmate-marketing/tree/main/canaux/aso/visuels/fr-FR/app-store-6.9",
+        "libelle_lien": "Voir les captures ↗"
+      },
+      {
+        "texte": "Compare chaque capture à l'app réelle : écrans, boutons, libellés. Ce sont des écrans reconstruits, sans données personnelles."
+      },
+      {
+        "texte": "Réponds à Claude en une ligne, par exemple :",
+        "copier": "Captures : 01 OK, 02 OK, 03 à corriger (le bouton s'appelle …), 04 OK, 05 OK, 06 OK"
+      }
+    ]
+  },
+  {
+    "id": "backend-prix",
+    "qui": "Driss",
+    "canal": "App",
+    "priorite": 2,
+    "action": "Vérifier que le flux public des sorties transmet le prix des sorties payantes",
+    "impact": "Le site n'affiche pas « gratuite » pour une sortie payante",
+    "lien": "",
+    "statut": "fait",
+    "duree": "5 min",
+    "etapes": [
+      {
+        "texte": "Ouvre le flux public des sorties.",
+        "lien": "https://backend.fitmates.net/api/v1/events/public/events.json",
+        "libelle_lien": "Ouvrir le flux ↗"
+      },
+      {
+        "texte": "Cherche (Ctrl+F) une sortie que tu sais payante, et vérifie que le champ « price_eur » contient bien son prix (et pas 0 ni null)."
+      },
+      {
+        "texte": "Si le prix manque, transmets ceci à la personne qui fait le backend :",
+        "copier": "Flux public /api/v1/events/public/events.json : pour chaque sortie payante, renseigner price_eur (nombre, en euros, ex. 15). Aujourd'hui une sortie payante sans price_eur s'affiche « gratuite » sur le site."
+      }
+    ]
+  },
+  {
+    "id": "play-revue",
+    "qui": "Google",
+    "canal": "Stores",
+    "priorite": 2,
+    "action": "Revue de la fiche Google Play (fiche fr-FR, nouvelles descriptions)",
+    "impact": "Fiche Play en français",
+    "lien": "https://play.google.com/console",
+    "statut": "en attente"
+  },
+  {
+    "id": "aso-j21",
+    "qui": "Claude",
+    "canal": "Stores",
+    "priorite": 3,
+    "action": "Mesurer l'effet des nouvelles fiches 3 semaines après publication",
+    "impact": "Décider de la suite de l'ASO",
+    "lien": "",
+    "statut": "prévu 16/11"
+  },
+  {
+    "id": "contenu-novembre",
+    "qui": "Claude",
+    "canal": "Google",
+    "priorite": 3,
+    "action": "Contenus rando de novembre : Chevreuse et Vexin intégrés et vérifiés (27/10) ; reste Rambouillet après la fin de l'interdiction autour des étangs de Hollande (vérifier la préfecture le 16/11)",
+    "impact": "Positions sur les requêtes rando IDF avant la saison",
+    "lien": "https://github.com/dlahlou/fitmate-marketing/tree/main/canaux/seo/brouillons/novembre-2026",
+    "statut": "fait"
+  },
+  {
+    "id": "confirmation-attente",
+    "qui": "Claude",
+    "canal": "Leads",
+    "priorite": 3,
+    "action": "E-mail d'ouverture aux inscrits d'un secteur : brouillons Gmail préparés par Claude, envoyés par Driss",
+    "impact": "Sans domaine vérifié, Resend n'écrit qu'à toi ; la confirmation et le lien de parrainage sont déjà affichés sur le site après l'inscription",
+    "lien": "",
+    "statut": "quand un secteur ouvre"
+  },
+  {
+    "id": "site-acces",
+    "qui": "Driss",
+    "canal": "Site",
+    "priorite": 1,
+    "action": "Écrire à Claude dans la session : « ajoute le dépôt fitmate-landing-page avec accès push »",
+    "impact": "Débloque la correction du défilement entre les pages (bug constaté), les contenus SEO de novembre et les e-mails de liste d'attente",
+    "lien": "",
+    "statut": "fait",
+    "duree": "1 min",
+    "etapes": [
+      {
+        "texte": "Ouvre la session Claude du marketing.",
+        "lien": "https://claude.ai/code/session_01XNHWdd3Ezaz2t3MR6axpZZ",
+        "libelle_lien": "Ouvrir la session ↗"
+      },
+      {
+        "texte": "Envoie exactement ce message :",
+        "copier": "Ajoute le dépôt dlahlou/fitmate-landing-page avec accès push : corrige le défilement entre les pages, intègre les contenus SEO de novembre et les e-mails de liste d'attente."
+      }
+    ]
+  },
+  {
+    "id": "ig-bio",
+    "qui": "Driss",
+    "canal": "Réseaux sociaux",
+    "priorite": 1,
+    "action": "Mettre la photo, la bio et le lien du profil Instagram (prêts)",
+    "impact": "3 posts sont en ligne et renvoient au lien en bio : sans lui, aucun clic",
+    "lien": "https://github.com/dlahlou/fitmate-marketing/blob/main/canaux/social/profil.md",
+    "statut": "fait",
+    "duree": "4 min",
+    "etapes": [
+      {
+        "texte": "Ouvre la modification du profil Instagram (connecté avec @fitmates_strongertogether).",
+        "lien": "https://www.instagram.com/accounts/edit/",
+        "libelle_lien": "Modifier le profil ↗"
+      },
+      {
+        "texte": "Photo de profil : télécharge l'image (logo Fitmates, 640×640, déjà cadré pour le rond), puis « Modifier la photo » → « Importer une photo ». L'API Instagram ne permet pas de le faire à ta place.",
+        "lien": "https://github.com/dlahlou/fitmate-marketing/raw/main/canaux/social/profil/photo-profil-640.png",
+        "libelle_lien": "Télécharger la photo ↗"
+      },
+      {
+        "texte": "Champ « Bio » : colle ce texte.",
+        "copier": "Fais du sport à plusieurs, près de chez toi 🥾🏃\nRandos en groupe autour de Paris, chat par sortie\nApp gratuite · iOS, Android, web\nStronger Together"
+      },
+      {
+        "texte": "« Liens » → « Ajouter un lien externe » : colle l'URL ci-dessous, et le titre « Site Fitmates ».",
+        "copier": "https://www.fitmates.net/?utm_source=instagram&utm_medium=organic&utm_campaign=bio"
+      },
+      {
+        "texte": "Champ « Nom » (dans l'app : Modifier le profil → Nom). C'est le nom affiché sur Instagram, pas celui des stores :",
+        "copier": "Fitmates · sport à plusieurs"
+      },
+      {
+        "texte": "Clique sur « Envoyer » ou « Terminé »."
+      }
+    ]
+  },
+  {
+    "id": "ig-dm",
+    "qui": "Driss",
+    "canal": "Réseaux sociaux",
+    "priorite": 2,
+    "action": "Créer les réponses automatiques aux messages dans Meta Business Suite (textes prêts)",
+    "impact": "Chaque message « organiser », « run club », « rando » reçoit le bon lien",
     "lien": "https://business.facebook.com/latest/inbox/automations",
-    "libelle_lien": "Ouvrir les automatisations ↗"
-   },
-   {
-    "texte": "« Réponse instantanée » : active-la pour Messenger et Instagram, et colle ce message :",
-    "copier": "Salut 👋 Merci pour ton message ! On te répond vite. En attendant, les prochaines sorties sont ici : https://www.fitmates.net/evenements"
-   },
-   {
-    "texte": "« Mots-clés personnalisés » → « Créer une automatisation ». Mots-clés (un par un) : organiser, organisateur, créer une sortie. Réponse :",
-    "copier": "Super ! Tout est expliqué ici, avec le guide pas à pas : https://www.fitmates.net/organiser?utm_source=instagram&utm_medium=organic&utm_campaign=dm (et tu peux créer ta première sortie en une phrase dans l'app)."
-   },
-   {
-    "texte": "Deuxième automatisation. Mots-clés : run club, running, courir. Réponse :",
-    "copier": "Les run clubs ont leur page : https://www.fitmates.net/run-clubs-paris?utm_source=instagram&utm_medium=organic&utm_campaign=dm et pour lancer le tien : https://www.fitmates.net/organiser/run-club"
-   },
-   {
-    "texte": "Troisième automatisation. Mots-clés : rando, randonnée. Réponse :",
-    "copier": "Les sorties rando autour de Paris : https://www.fitmates.net/randonnee/autour-de-paris?utm_source=instagram&utm_medium=organic&utm_campaign=dm"
-   },
-   {
-    "texte": "Quatrième automatisation. Mot-clé : coach. Réponse :",
-    "copier": "Coachs, c'est par ici : https://www.fitmates.net/organiser/coach-sportif?utm_source=instagram&utm_medium=organic&utm_campaign=dm"
-   }
-  ]
- },
- {
-  "id": "presence",
-  "qui": "Driss",
-  "canal": "Google",
-  "priorite": 3,
-  "action": "Créer les fiches AlternativeTo, Crunchbase, Wikidata, LinkedIn, Pinterest (textes prêts ; Product Hunt fait)",
-  "impact": "Liens entrants et cohérence de l'entité Fitmates pour Google et les IA",
-  "lien": "https://github.com/dlahlou/fitmate-marketing/blob/main/canaux/presence/README.md",
-  "statut": "à faire",
-  "duree": "45 min en tout, en plusieurs fois",
-  "etapes": [
-   {
-    "texte": "Textes communs. Phrase courte (champ « tagline » ou « short description ») :",
-    "copier": "Fitmates est une application gratuite pour faire du sport à plusieurs : sorties de groupe près de chez soi, chat par sortie, et création d'une sortie en une phrase grâce à l'IA."
-   },
-   {
-    "texte": "Description longue :",
-    "copier": "Fitmates aide les sportifs à trouver avec qui pratiquer. On rejoint une sortie (randonnée, course à pied, padel, vélo…) adaptée à son niveau, on échange dans le chat de groupe de la sortie, on suit ses partenaires. Les organisateurs créent une sortie en une phrase : l'IA remplit le lieu, l'horaire et le niveau. L'application est gratuite ; certaines sorties sont payantes si leur organisateur le décide. Disponible sur iOS, Android et le web."
-   },
-   {
-    "texte": "Liens (site, app web, App Store, Google Play) :",
-    "copier": "https://www.fitmates.net\nhttps://app.fitmates.net\nhttps://apps.apple.com/app/id6756283890\nhttps://play.google.com/store/apps/details?id=com.dlahlou.fitmate"
-   },
-   {
-    "texte": "AlternativeTo : « Add application ». Catégories Social et Sports ; plateformes iPhone, Android, Web ; puis, sur la fiche, « Add alternative » pour Meetup et Strava.",
-    "lien": "https://alternativeto.net/software/new/",
-    "libelle_lien": "AlternativeTo ↗"
-   },
-   {
-    "texte": "Product Hunt : crée la fiche produit (pas besoin d'un lancement). Slogan :",
-    "lien": "https://www.producthunt.com/posts/new",
-    "libelle_lien": "Product Hunt ↗",
-    "copier": "Fais du sport à plusieurs, près de chez toi"
-   },
-   {
-    "texte": "LinkedIn : crée la page entreprise. Secteur : Services de loisirs. Slogan identique.",
-    "lien": "https://www.linkedin.com/company/setup/new/",
-    "libelle_lien": "LinkedIn ↗"
-   },
-   {
-    "texte": "Crunchbase : « Add Organization », avec le site et la phrase courte.",
-    "lien": "https://www.crunchbase.com/add-new",
-    "libelle_lien": "Crunchbase ↗"
-   },
-   {
-    "texte": "Pinterest : crée un compte Business « Fitmates » et revendique le site www.fitmates.net.",
-    "lien": "https://www.pinterest.fr/business/create/",
-    "libelle_lien": "Pinterest ↗"
-   },
-   {
-    "texte": "Wikidata : crée l'élément. Libellé « Fitmates », description ci-dessous, puis ajoute les déclarations « site officiel » (www.fitmates.net), « identifiant App Store » (6756283890) et « identifiant Google Play » (com.dlahlou.fitmate).",
-    "lien": "https://www.wikidata.org/wiki/Special:NewItem",
-    "libelle_lien": "Wikidata ↗",
-    "copier": "application mobile de sport social"
-   },
-   {
-    "texte": "Envoie à Claude la liste des fiches créées : il les ajoutera aux liens du site."
-   }
-  ]
- },
- {
-  "id": "reseau-sources",
-  "qui": "Driss",
-  "canal": "Google",
-  "priorite": 2,
-  "action": "Autoriser les sites de randonnée dans le réseau de l'environnement",
-  "impact": "Claude peut vérifier chaque chiffre des itinéraires sur la source avant publication (aujourd'hui seuls les extraits de recherche passent)",
-  "lien": "",
-  "statut": "fait",
-  "duree": "3 min",
-  "etapes": [
-   {
-    "texte": "Dans la session Claude, ouvre le menu de l'environnement cloud (barre de titre), puis « Edit » → « Network access ».",
-    "lien": "https://code.claude.com/docs/en/cloud-environments#network-access",
-    "libelle_lien": "Doc accès réseau ↗"
-   },
-   {
-    "texte": "Dans « Allowed domains », ajoute ces domaines (un par ligne), en laissant cochée « Allow package managers » :",
-    "copier": "rando.pnr-idf.fr\nwww.parc-naturel-chevreuse.fr\nwww.pnr-vexin-francais.fr\nwww.rambouillet-tourisme.fr\nwww.visorando.com\nwww.ffrandonnee.fr\nwww.transilien.com\nwww.iledefrance-mobilites.fr\nwww.onf.fr\nwww.yvelines.gouv.fr"
-   },
-   {
-    "texte": "Enregistre. La prochaine session pourra lire ces pages ; dis à Claude de revérifier les brouillons de novembre."
-   }
-  ]
- },
- {
-  "id": "seo-ctr",
-  "qui": "Claude",
-  "canal": "Google",
-  "priorite": 2,
-  "action": "Relevé Search Console : pages et requêtes avec des apparitions mais peu de clics → réécrire title, description et réponse en tête de page (dépôt du site)",
-  "impact": "Relevé du 26/10 : 249 apparitions / 30 j, surtout sur « fitmates » (la marque, position 1 à 4) ; pages rando indexées le 26/10. À refaire quand les pages rando auront 3 semaines de données · 16/11 : fondu dans la boucle SEO (seo-boucle), traité page par page depuis le 03/11",
-  "lien": "",
-  "statut": "fait"
- },
- {
-  "id": "social-lot2",
-  "qui": "Claude",
-  "canal": "Réseaux sociaux",
-  "priorite": 1,
-  "action": "Préparer le 2ᵉ lot de posts (novembre : 9 visuels + légendes) pour enchaîner après le lancement, à 3 posts par semaine",
-  "impact": "Le lancement se termine le 01/11 : sans lot suivant, le compte s'arrête",
-  "lien": "",
-  "statut": "fait"
- },
- {
-  "id": "seo-hiver",
-  "qui": "Claude",
-  "canal": "Google",
-  "priorite": 2,
-  "action": "Page « Randonner l'hiver autour de Paris » (sourcée : équipement, durée du jour, sentiers praticables, gares), en ligne avant décembre",
-  "impact": "Calendrier éditorial : capter les recherches d'hiver avant la saison",
-  "lien": "",
-  "statut": "fait"
- },
- {
-  "id": "seo-gares",
-  "qui": "Claude",
-  "canal": "Google",
-  "priorite": 2,
-  "action": "Guide « Randonner en RER et Transilien : les gares de départ » relié aux pages zone (sources SNCF / IDFM / Parcs)",
-  "impact": "Requêtes « randonnée en train » + maillage interne des pages rando",
-  "lien": "",
-  "statut": "fait"
- },
- {
-  "id": "run-clubs-janvier",
-  "qui": "Claude",
-  "canal": "Google",
-  "priorite": 2,
-  "action": "Préparer le lancement course à pied de janvier : enrichir /run-clubs-paris, guide « courir en groupe à Paris », posts dédiés",
-  "impact": "Stratégie : course à pied à Paris en janvier",
-  "lien": "",
-  "statut": "fait"
- },
- {
-  "id": "llms-maj",
-  "qui": "Claude",
-  "canal": "Google",
-  "priorite": 2,
-  "action": "Mettre à jour llms.txt et les données structurées avec les nouveaux itinéraires (TouristTrip, sources)",
-  "impact": "Visibilité dans les assistants IA",
-  "lien": "",
-  "statut": "fait"
- },
- {
-  "id": "cockpit-tendances",
-  "qui": "Claude",
-  "canal": "Mesure",
-  "priorite": 2,
-  "action": "Cockpit : courbes semaine par semaine des KPIs (relevés data/snapshots), comparaison avant/après chaque changement du journal",
-  "impact": "Mesurer l'effet de chaque action à 3–4 semaines",
-  "lien": "",
-  "statut": "fait"
- },
- {
-  "id": "ia-mentions",
-  "qui": "Claude",
-  "canal": "Mesure",
-  "priorite": 3,
-  "action": "Script de mesure des 30 prompts IA (mentions de Fitmates), prêt à tourner dès que les clés API sont fournies",
-  "impact": "KPI « mentions IA » aujourd'hui non mesuré",
-  "lien": "",
-  "statut": "bloqué : clés API (OpenAI, Perplexity…) à fournir par Driss"
- },
- {
-  "id": "verif-sources",
-  "qui": "Claude",
-  "canal": "Google",
-  "priorite": 1,
-  "action": "Revérifier sur les pages sources tous les chiffres des itinéraires publiés et des brouillons",
-  "impact": "Aucun fait non vérifié en ligne",
-  "lien": "",
-  "statut": "fait"
- },
- {
-  "id": "snapshot-hebdo",
-  "qui": "Claude",
-  "canal": "Mesure",
-  "priorite": 3,
-  "action": "Relevé hebdomadaire (scripts.snapshot) chaque lundi, commité dans data/snapshots (dernier : 30/11)",
-  "impact": "Base des comparaisons avant/après",
-  "lien": "",
-  "statut": "à faire"
- },
- {
-  "id": "maillage-hiver",
-  "qui": "Claude",
-  "canal": "Google",
-  "priorite": 2,
-  "action": "Lier la page « Randonner l'hiver » depuis /randonnee/autour-de-paris, les 4 pages forêts et les pages zone IDF ; refaire les volumes Ubersuggest (quota épuisé le 26/10) et ajuster le slug/title si besoin",
-  "impact": "Une page neuve sans liens internes se positionne lentement",
-  "lien": "",
-  "statut": "fait"
- },
- {
-  "id": "social-decembre",
-  "qui": "Claude",
-  "canal": "Réseaux sociaux",
-  "priorite": 2,
-  "action": "Lot de décembre selon la direction artistique v2 (canaux/social/direction-artistique.md)",
-  "impact": "Pas de trou de publication après le lot de novembre",
-  "lien": "",
-  "statut": "écarté : décision de Driss du 11/11 (focus recherche organique)"
- },
- {
-  "id": "ig-premiers-chiffres",
-  "qui": "Claude",
-  "canal": "Réseaux sociaux",
-  "priorite": 3,
-  "action": "Bilan à J+7 des posts de lancement (portée, abonnés, clics vers le site en GA4) et ajustement des formats",
-  "impact": "Savoir quels sujets prennent avant de produire décembre",
-  "lien": "",
-  "statut": "fait"
- },
- {
-  "id": "backend-etrechy",
-  "qui": "Driss",
-  "canal": "App",
-  "priorite": 2,
-  "action": "Corriger le lieu de la sortie « Randonnée Etrechy Dourdan » (code postal 51130 et coordonnées dans la Marne au lieu de l'Essonne)",
-  "impact": "La sortie s'affiche au mauvais endroit sur le site et dans les posts du week-end",
-  "lien": "",
-  "statut": "à faire",
-  "duree": "2 min",
-  "etapes": [
-   {
-    "texte": "Dans l'app, ouvre la sortie « Randonnée Etrechy Dourdan » du 31 octobre (ou demande à son organisateur de le faire) et corrige le lieu : Étréchy, Essonne (91580).",
-    "lien": "https://app.fitmates.net",
-    "libelle_lien": "Ouvrir l'app web ↗"
-   },
-   {
-    "texte": "Si le lieu est juste dans l'app mais faux dans le flux public, transmets ceci à la personne du backend :",
-    "copier": "Flux public events.json : la sortie randonnee-etrechy-dourdan-2026-10-31 a postal_code 51130 et des coordonnées dans la Marne ; Étréchy est en Essonne (91580). Vérifier le géocodage des lieux."
-   }
-  ]
- },
- {
-  "id": "ig-v2-validation",
-  "qui": "Driss",
-  "canal": "Réseaux sociaux",
-  "priorite": 1,
-  "action": "Valider la nouvelle direction artistique Instagram sur les 2 prototypes (sortie à emporter, ce week-end on sort)",
-  "impact": "Dès ton feu vert, les posts suivent la nouvelle charte (3 par semaine)",
-  "lien": "",
-  "statut": "écarté",
-  "duree": "10 min",
-  "etapes": [
-   {
-    "texte": "Lis la direction artistique (intention, piliers, charte, accroches).",
-    "lien": "https://github.com/dlahlou/fitmate-marketing/blob/main/canaux/social/direction-artistique.md",
-    "libelle_lien": "Direction artistique ↗"
-   },
-   {
-    "texte": "Regarde le prototype « Sortie à emporter » (7 slides bord à bord).",
-    "lien": "https://github.com/dlahlou/fitmate-marketing/raw/main/canaux/social/v2/apercu.png",
-    "libelle_lien": "Voir le prototype ↗"
-   },
-   {
-    "texte": "Regarde la simulation de la grille du profil.",
-    "lien": "https://github.com/dlahlou/fitmate-marketing/raw/main/canaux/social/v2/grille-profil.png",
-    "libelle_lien": "Voir la grille ↗"
-   },
-   {
-    "texte": "Réponds à Claude dans la session (corrige ce que tu veux) :",
-    "copier": "Je valide la direction artistique v2 : publie les carrousels selon cette charte, 3 par semaine (mardi sortie à emporter, jeudi ce week-end on sort, samedi on y était ou savoir-faire)."
-   }
-  ]
- },
- {
-  "id": "sources-trajets",
-  "qui": "Claude",
-  "canal": "Google",
-  "priorite": 2,
-  "action": "Sourcer ou retirer les temps de trajet affichés sur les pages rando (« environ 50 min » RER B, « environ 40 min » ligne R) et la mention du passe Navigo, faute de source officielle lue",
-  "impact": "Aucun fait non vérifié en ligne",
-  "lien": "",
-  "statut": "fait"
- },
- {
-  "id": "audit-ame",
-  "qui": "Claude",
-  "canal": "Site",
-  "priorite": 2,
-  "action": "Relire tous les textes publics (site, fiches stores, e-mails, bio) avec la règle « impact avant outil » et préparer les versions corrigées, sans les mettre en ligne avant la validation de l'âme de Fitmates par Driss",
-  "impact": "Un message cohérent partout : ne plus faire de sport seul, rencontrer, tenir",
-  "lien": "",
-  "statut": "fait"
- },
- {
-  "id": "ph-lancement",
-  "qui": "Driss",
-  "canal": "Google",
-  "priorite": 3,
-  "action": "Choisir le jour du lancement Product Hunt (kit prêt : accroche, description, commentaire du fondateur, visuels)",
-  "impact": "Visibilité internationale, liens entrants et premiers avis ; à lancer quand les vraies photos et les écrans de démo sont prêts",
-  "lien": "",
-  "statut": "à faire",
-  "duree": "10 min pour décider",
-  "etapes": [
-   {
-    "texte": "Lis le kit (accroche recommandée : « Never work out alone again »).",
-    "lien": "https://github.com/dlahlou/fitmate-marketing/blob/main/canaux/presence/product-hunt.md",
-    "libelle_lien": "Lire le kit ↗"
-   },
-   {
-    "texte": "Ajoute ton histoire en 2 ou 3 phrases dans le commentaire du fondateur (seul toi peux l'écrire)."
-   },
-   {
-    "texte": "Dis à Claude le jour choisi (mardi, mercredi ou jeudi) : il prépare les visuels de la galerie et le relevé de la veille.",
-    "lien": "https://claude.ai/code/session_01XNHWdd3Ezaz2t3MR6axpZZ",
-    "libelle_lien": "Ouvrir la session ↗"
-   }
-  ]
- },
- {
-  "id": "onf-fontainebleau",
-  "qui": "Claude",
-  "canal": "Google",
-  "priorite": 2,
-  "action": "Mettre à jour les pages Fontainebleau (randonnée, escalade, trail) avec l'état actuel des secteurs ouverts publié par l'ONF, et programmer une revérification mensuelle",
-  "impact": "Pages justes après les incendies de 2026 : un randonneur ne doit pas être envoyé dans un secteur fermé",
-  "lien": "",
-  "statut": "fait"
- },
- {
-  "id": "comptes-evenements",
-  "qui": "Driss",
-  "canal": "Présence",
-  "priorite": 2,
-  "action": "Créer les comptes OpenAgenda et AllEvents pour publier les sorties gratuitement avec le lien vers l'app",
-  "impact": "Visibilité des sorties sur les agendas d'Île-de-France (plusieurs agendas alimentés par OpenAgenda) ; voir canaux/presence/plateformes-evenements.md",
-  "duree": "10 min",
-  "statut": "à faire",
-  "etapes": [
-   {
-    "texte": "Créer un compte OpenAgenda avec l'adresse de Fitmates, puis un agenda « Fitmates – sorties sportives »",
-    "lien": "https://doc.openagenda.com/fr/article/creer-un-compte-et-ajouter-un-evenement-sur-openagenda-qfzrcu/",
-    "libelle_lien": "Guide OpenAgenda"
-   },
-   {
-    "texte": "Créer un compte organisateur AllEvents (page « Publish events »)",
-    "lien": "https://allevents.in/pages/publish-events",
-    "libelle_lien": "AllEvents – publier"
-   },
-   {
-    "texte": "Marquer l'action comme faite : je prépare une fiche type par sortie et, avec ton accord, la publication automatique sur OpenAgenda"
-   }
-  ]
- },
- {
-  "id": "sport-course-distances",
-  "qui": "Claude",
-  "canal": "Google",
-  "priorite": 2,
-  "action": "Pages sport par zone (src/data/zones.ts) : retirer les distances et superlatifs non sourcés",
-  "impact": "Aucune affirmation non sourcée sur le site",
-  "lien": "https://www.fitmates.net/sport/course-a-pied/paris",
-  "statut": "fait"
- },
- {
-  "id": "chiffres-pitch",
-  "qui": "Claude",
-  "canal": "Google",
-  "priorite": 2,
-  "action": "Retirer ou sourcer les chiffres non sourcés de /pitch et des guides organisateur (« de 50 % à 85 % », « 1 sur 3 revient », « la majorité pratique seule ») relevés par l'audit âme",
-  "impact": "Aucune affirmation non sourcée sur le site",
-  "lien": "https://github.com/dlahlou/fitmate-marketing/blob/main/strategie/audit-ame-2026-10-29.md",
-  "statut": "fait"
- },
- {
-  "id": "valider-audit-ame",
-  "qui": "Driss",
-  "canal": "Site",
-  "priorite": 1,
-  "action": "Valider les textes corrigés de l'audit « impact avant outil » (site, stores, e-mails, bios)",
-  "impact": "Tous les textes publics alignés sur l'âme de Fitmates : l'impact d'abord, l'outil en dernier",
-  "duree": "20 min",
-  "statut": "à faire",
-  "etapes": [
-   {
-    "texte": "Lis la synthèse en fin de document : les 5 changements au plus fort impact.",
+    "statut": "écarté",
+    "duree": "10 min",
+    "etapes": [
+      {
+        "texte": "Ouvre Meta Business Suite → Boîte de réception → Automatisations (compte Fitmate).",
+        "lien": "https://business.facebook.com/latest/inbox/automations",
+        "libelle_lien": "Ouvrir les automatisations ↗"
+      },
+      {
+        "texte": "« Réponse instantanée » : active-la pour Messenger et Instagram, et colle ce message :",
+        "copier": "Salut 👋 Merci pour ton message ! On te répond vite. En attendant, les prochaines sorties sont ici : https://www.fitmates.net/evenements"
+      },
+      {
+        "texte": "« Mots-clés personnalisés » → « Créer une automatisation ». Mots-clés (un par un) : organiser, organisateur, créer une sortie. Réponse :",
+        "copier": "Super ! Tout est expliqué ici, avec le guide pas à pas : https://www.fitmates.net/organiser?utm_source=instagram&utm_medium=organic&utm_campaign=dm (et tu peux créer ta première sortie en une phrase dans l'app)."
+      },
+      {
+        "texte": "Deuxième automatisation. Mots-clés : run club, running, courir. Réponse :",
+        "copier": "Les run clubs ont leur page : https://www.fitmates.net/run-clubs-paris?utm_source=instagram&utm_medium=organic&utm_campaign=dm et pour lancer le tien : https://www.fitmates.net/organiser/run-club"
+      },
+      {
+        "texte": "Troisième automatisation. Mots-clés : rando, randonnée. Réponse :",
+        "copier": "Les sorties rando autour de Paris : https://www.fitmates.net/randonnee/autour-de-paris?utm_source=instagram&utm_medium=organic&utm_campaign=dm"
+      },
+      {
+        "texte": "Quatrième automatisation. Mot-clé : coach. Réponse :",
+        "copier": "Coachs, c'est par ici : https://www.fitmates.net/organiser/coach-sportif?utm_source=instagram&utm_medium=organic&utm_campaign=dm"
+      }
+    ]
+  },
+  {
+    "id": "presence",
+    "qui": "Driss",
+    "canal": "Google",
+    "priorite": 3,
+    "action": "Créer les fiches AlternativeTo, Crunchbase, Wikidata, LinkedIn, Pinterest (textes prêts ; Product Hunt fait)",
+    "impact": "Liens entrants et cohérence de l'entité Fitmates pour Google et les IA",
+    "lien": "https://github.com/dlahlou/fitmate-marketing/blob/main/canaux/presence/README.md",
+    "statut": "à faire",
+    "duree": "45 min en tout, en plusieurs fois",
+    "etapes": [
+      {
+        "texte": "Textes communs. Phrase courte (champ « tagline » ou « short description ») :",
+        "copier": "Fitmates est une application gratuite pour faire du sport à plusieurs : sorties de groupe près de chez soi, chat par sortie, et création d'une sortie en une phrase grâce à l'IA."
+      },
+      {
+        "texte": "Description longue :",
+        "copier": "Fitmates aide les sportifs à trouver avec qui pratiquer. On rejoint une sortie (randonnée, course à pied, padel, vélo…) adaptée à son niveau, on échange dans le chat de groupe de la sortie, on suit ses partenaires. Les organisateurs créent une sortie en une phrase : l'IA remplit le lieu, l'horaire et le niveau. L'application est gratuite ; certaines sorties sont payantes si leur organisateur le décide. Disponible sur iOS, Android et le web."
+      },
+      {
+        "texte": "Liens (site, app web, App Store, Google Play) :",
+        "copier": "https://www.fitmates.net\nhttps://app.fitmates.net\nhttps://apps.apple.com/app/id6756283890\nhttps://play.google.com/store/apps/details?id=com.dlahlou.fitmate"
+      },
+      {
+        "texte": "AlternativeTo : « Add application ». Catégories Social et Sports ; plateformes iPhone, Android, Web ; puis, sur la fiche, « Add alternative » pour Meetup et Strava.",
+        "lien": "https://alternativeto.net/software/new/",
+        "libelle_lien": "AlternativeTo ↗"
+      },
+      {
+        "texte": "Product Hunt : crée la fiche produit (pas besoin d'un lancement). Slogan :",
+        "lien": "https://www.producthunt.com/posts/new",
+        "libelle_lien": "Product Hunt ↗",
+        "copier": "Fais du sport à plusieurs, près de chez toi"
+      },
+      {
+        "texte": "LinkedIn : crée la page entreprise. Secteur : Services de loisirs. Slogan identique.",
+        "lien": "https://www.linkedin.com/company/setup/new/",
+        "libelle_lien": "LinkedIn ↗"
+      },
+      {
+        "texte": "Crunchbase : « Add Organization », avec le site et la phrase courte.",
+        "lien": "https://www.crunchbase.com/add-new",
+        "libelle_lien": "Crunchbase ↗"
+      },
+      {
+        "texte": "Pinterest : crée un compte Business « Fitmates » et revendique le site www.fitmates.net.",
+        "lien": "https://www.pinterest.fr/business/create/",
+        "libelle_lien": "Pinterest ↗"
+      },
+      {
+        "texte": "Wikidata : crée l'élément. Libellé « Fitmates », description ci-dessous, puis ajoute les déclarations « site officiel » (www.fitmates.net), « identifiant App Store » (6756283890) et « identifiant Google Play » (com.dlahlou.fitmate).",
+        "lien": "https://www.wikidata.org/wiki/Special:NewItem",
+        "libelle_lien": "Wikidata ↗",
+        "copier": "application mobile de sport social"
+      },
+      {
+        "texte": "Envoie à Claude la liste des fiches créées : il les ajoutera aux liens du site."
+      }
+    ]
+  },
+  {
+    "id": "reseau-sources",
+    "qui": "Driss",
+    "canal": "Google",
+    "priorite": 2,
+    "action": "Autoriser les sites de randonnée dans le réseau de l'environnement",
+    "impact": "Claude peut vérifier chaque chiffre des itinéraires sur la source avant publication (aujourd'hui seuls les extraits de recherche passent)",
+    "lien": "",
+    "statut": "fait",
+    "duree": "3 min",
+    "etapes": [
+      {
+        "texte": "Dans la session Claude, ouvre le menu de l'environnement cloud (barre de titre), puis « Edit » → « Network access ».",
+        "lien": "https://code.claude.com/docs/en/cloud-environments#network-access",
+        "libelle_lien": "Doc accès réseau ↗"
+      },
+      {
+        "texte": "Dans « Allowed domains », ajoute ces domaines (un par ligne), en laissant cochée « Allow package managers » :",
+        "copier": "rando.pnr-idf.fr\nwww.parc-naturel-chevreuse.fr\nwww.pnr-vexin-francais.fr\nwww.rambouillet-tourisme.fr\nwww.visorando.com\nwww.ffrandonnee.fr\nwww.transilien.com\nwww.iledefrance-mobilites.fr\nwww.onf.fr\nwww.yvelines.gouv.fr"
+      },
+      {
+        "texte": "Enregistre. La prochaine session pourra lire ces pages ; dis à Claude de revérifier les brouillons de novembre."
+      }
+    ]
+  },
+  {
+    "id": "seo-ctr",
+    "qui": "Claude",
+    "canal": "Google",
+    "priorite": 2,
+    "action": "Relevé Search Console : pages et requêtes avec des apparitions mais peu de clics → réécrire title, description et réponse en tête de page (dépôt du site)",
+    "impact": "Relevé du 26/10 : 249 apparitions / 30 j, surtout sur « fitmates » (la marque, position 1 à 4) ; pages rando indexées le 26/10. À refaire quand les pages rando auront 3 semaines de données · 16/11 : fondu dans la boucle SEO (seo-boucle), traité page par page depuis le 03/11",
+    "lien": "",
+    "statut": "fait"
+  },
+  {
+    "id": "social-lot2",
+    "qui": "Claude",
+    "canal": "Réseaux sociaux",
+    "priorite": 1,
+    "action": "Préparer le 2ᵉ lot de posts (novembre : 9 visuels + légendes) pour enchaîner après le lancement, à 3 posts par semaine",
+    "impact": "Le lancement se termine le 01/11 : sans lot suivant, le compte s'arrête",
+    "lien": "",
+    "statut": "fait"
+  },
+  {
+    "id": "seo-hiver",
+    "qui": "Claude",
+    "canal": "Google",
+    "priorite": 2,
+    "action": "Page « Randonner l'hiver autour de Paris » (sourcée : équipement, durée du jour, sentiers praticables, gares), en ligne avant décembre",
+    "impact": "Calendrier éditorial : capter les recherches d'hiver avant la saison",
+    "lien": "",
+    "statut": "fait"
+  },
+  {
+    "id": "seo-gares",
+    "qui": "Claude",
+    "canal": "Google",
+    "priorite": 2,
+    "action": "Guide « Randonner en RER et Transilien : les gares de départ » relié aux pages zone (sources SNCF / IDFM / Parcs)",
+    "impact": "Requêtes « randonnée en train » + maillage interne des pages rando",
+    "lien": "",
+    "statut": "fait"
+  },
+  {
+    "id": "run-clubs-janvier",
+    "qui": "Claude",
+    "canal": "Google",
+    "priorite": 2,
+    "action": "Préparer le lancement course à pied de janvier : enrichir /run-clubs-paris, guide « courir en groupe à Paris », posts dédiés",
+    "impact": "Stratégie : course à pied à Paris en janvier",
+    "lien": "",
+    "statut": "fait"
+  },
+  {
+    "id": "llms-maj",
+    "qui": "Claude",
+    "canal": "Google",
+    "priorite": 2,
+    "action": "Mettre à jour llms.txt et les données structurées avec les nouveaux itinéraires (TouristTrip, sources)",
+    "impact": "Visibilité dans les assistants IA",
+    "lien": "",
+    "statut": "fait"
+  },
+  {
+    "id": "cockpit-tendances",
+    "qui": "Claude",
+    "canal": "Mesure",
+    "priorite": 2,
+    "action": "Cockpit : courbes semaine par semaine des KPIs (relevés data/snapshots), comparaison avant/après chaque changement du journal",
+    "impact": "Mesurer l'effet de chaque action à 3–4 semaines",
+    "lien": "",
+    "statut": "fait"
+  },
+  {
+    "id": "ia-mentions",
+    "qui": "Claude",
+    "canal": "Mesure",
+    "priorite": 3,
+    "action": "Script de mesure des 30 prompts IA (mentions de Fitmates), prêt à tourner dès que les clés API sont fournies",
+    "impact": "KPI « mentions IA » aujourd'hui non mesuré",
+    "lien": "",
+    "statut": "bloqué : clés API (OpenAI, Perplexity…) à fournir par Driss"
+  },
+  {
+    "id": "verif-sources",
+    "qui": "Claude",
+    "canal": "Google",
+    "priorite": 1,
+    "action": "Revérifier sur les pages sources tous les chiffres des itinéraires publiés et des brouillons",
+    "impact": "Aucun fait non vérifié en ligne",
+    "lien": "",
+    "statut": "fait"
+  },
+  {
+    "id": "snapshot-hebdo",
+    "qui": "Claude",
+    "canal": "Mesure",
+    "priorite": 3,
+    "action": "Relevé hebdomadaire (scripts.snapshot) chaque lundi, commité dans data/snapshots (dernier : 30/11)",
+    "impact": "Base des comparaisons avant/après",
+    "lien": "",
+    "statut": "à faire"
+  },
+  {
+    "id": "maillage-hiver",
+    "qui": "Claude",
+    "canal": "Google",
+    "priorite": 2,
+    "action": "Lier la page « Randonner l'hiver » depuis /randonnee/autour-de-paris, les 4 pages forêts et les pages zone IDF ; refaire les volumes Ubersuggest (quota épuisé le 26/10) et ajuster le slug/title si besoin",
+    "impact": "Une page neuve sans liens internes se positionne lentement",
+    "lien": "",
+    "statut": "fait"
+  },
+  {
+    "id": "social-decembre",
+    "qui": "Claude",
+    "canal": "Réseaux sociaux",
+    "priorite": 2,
+    "action": "Lot de décembre selon la direction artistique v2 (canaux/social/direction-artistique.md)",
+    "impact": "Pas de trou de publication après le lot de novembre",
+    "lien": "",
+    "statut": "écarté : décision de Driss du 11/11 (focus recherche organique)"
+  },
+  {
+    "id": "ig-premiers-chiffres",
+    "qui": "Claude",
+    "canal": "Réseaux sociaux",
+    "priorite": 3,
+    "action": "Bilan à J+7 des posts de lancement (portée, abonnés, clics vers le site en GA4) et ajustement des formats",
+    "impact": "Savoir quels sujets prennent avant de produire décembre",
+    "lien": "",
+    "statut": "fait"
+  },
+  {
+    "id": "backend-etrechy",
+    "qui": "Driss",
+    "canal": "App",
+    "priorite": 2,
+    "action": "Corriger le lieu de la sortie « Randonnée Etrechy Dourdan » (code postal 51130 et coordonnées dans la Marne au lieu de l'Essonne)",
+    "impact": "La sortie s'affiche au mauvais endroit sur le site et dans les posts du week-end",
+    "lien": "",
+    "statut": "à faire",
+    "duree": "2 min",
+    "etapes": [
+      {
+        "texte": "Dans l'app, ouvre la sortie « Randonnée Etrechy Dourdan » du 31 octobre (ou demande à son organisateur de le faire) et corrige le lieu : Étréchy, Essonne (91580).",
+        "lien": "https://app.fitmates.net",
+        "libelle_lien": "Ouvrir l'app web ↗"
+      },
+      {
+        "texte": "Si le lieu est juste dans l'app mais faux dans le flux public, transmets ceci à la personne du backend :",
+        "copier": "Flux public events.json : la sortie randonnee-etrechy-dourdan-2026-10-31 a postal_code 51130 et des coordonnées dans la Marne ; Étréchy est en Essonne (91580). Vérifier le géocodage des lieux."
+      }
+    ]
+  },
+  {
+    "id": "ig-v2-validation",
+    "qui": "Driss",
+    "canal": "Réseaux sociaux",
+    "priorite": 1,
+    "action": "Valider la nouvelle direction artistique Instagram sur les 2 prototypes (sortie à emporter, ce week-end on sort)",
+    "impact": "Dès ton feu vert, les posts suivent la nouvelle charte (3 par semaine)",
+    "lien": "",
+    "statut": "écarté",
+    "duree": "10 min",
+    "etapes": [
+      {
+        "texte": "Lis la direction artistique (intention, piliers, charte, accroches).",
+        "lien": "https://github.com/dlahlou/fitmate-marketing/blob/main/canaux/social/direction-artistique.md",
+        "libelle_lien": "Direction artistique ↗"
+      },
+      {
+        "texte": "Regarde le prototype « Sortie à emporter » (7 slides bord à bord).",
+        "lien": "https://github.com/dlahlou/fitmate-marketing/raw/main/canaux/social/v2/apercu.png",
+        "libelle_lien": "Voir le prototype ↗"
+      },
+      {
+        "texte": "Regarde la simulation de la grille du profil.",
+        "lien": "https://github.com/dlahlou/fitmate-marketing/raw/main/canaux/social/v2/grille-profil.png",
+        "libelle_lien": "Voir la grille ↗"
+      },
+      {
+        "texte": "Réponds à Claude dans la session (corrige ce que tu veux) :",
+        "copier": "Je valide la direction artistique v2 : publie les carrousels selon cette charte, 3 par semaine (mardi sortie à emporter, jeudi ce week-end on sort, samedi on y était ou savoir-faire)."
+      }
+    ]
+  },
+  {
+    "id": "sources-trajets",
+    "qui": "Claude",
+    "canal": "Google",
+    "priorite": 2,
+    "action": "Sourcer ou retirer les temps de trajet affichés sur les pages rando (« environ 50 min » RER B, « environ 40 min » ligne R) et la mention du passe Navigo, faute de source officielle lue",
+    "impact": "Aucun fait non vérifié en ligne",
+    "lien": "",
+    "statut": "fait"
+  },
+  {
+    "id": "audit-ame",
+    "qui": "Claude",
+    "canal": "Site",
+    "priorite": 2,
+    "action": "Relire tous les textes publics (site, fiches stores, e-mails, bio) avec la règle « impact avant outil » et préparer les versions corrigées, sans les mettre en ligne avant la validation de l'âme de Fitmates par Driss",
+    "impact": "Un message cohérent partout : ne plus faire de sport seul, rencontrer, tenir",
+    "lien": "",
+    "statut": "fait"
+  },
+  {
+    "id": "ph-lancement",
+    "qui": "Driss",
+    "canal": "Google",
+    "priorite": 3,
+    "action": "Choisir le jour du lancement Product Hunt (kit prêt : accroche, description, commentaire du fondateur, visuels)",
+    "impact": "Visibilité internationale, liens entrants et premiers avis ; à lancer quand les vraies photos et les écrans de démo sont prêts",
+    "lien": "",
+    "statut": "à faire",
+    "duree": "10 min pour décider",
+    "etapes": [
+      {
+        "texte": "Lis le kit (accroche recommandée : « Never work out alone again »).",
+        "lien": "https://github.com/dlahlou/fitmate-marketing/blob/main/canaux/presence/product-hunt.md",
+        "libelle_lien": "Lire le kit ↗"
+      },
+      {
+        "texte": "Ajoute ton histoire en 2 ou 3 phrases dans le commentaire du fondateur (seul toi peux l'écrire)."
+      },
+      {
+        "texte": "Dis à Claude le jour choisi (mardi, mercredi ou jeudi) : il prépare les visuels de la galerie et le relevé de la veille.",
+        "lien": "https://claude.ai/code/session_01XNHWdd3Ezaz2t3MR6axpZZ",
+        "libelle_lien": "Ouvrir la session ↗"
+      }
+    ]
+  },
+  {
+    "id": "onf-fontainebleau",
+    "qui": "Claude",
+    "canal": "Google",
+    "priorite": 2,
+    "action": "Mettre à jour les pages Fontainebleau (randonnée, escalade, trail) avec l'état actuel des secteurs ouverts publié par l'ONF, et programmer une revérification mensuelle",
+    "impact": "Pages justes après les incendies de 2026 : un randonneur ne doit pas être envoyé dans un secteur fermé",
+    "lien": "",
+    "statut": "fait"
+  },
+  {
+    "id": "comptes-evenements",
+    "qui": "Driss",
+    "canal": "Présence",
+    "priorite": 2,
+    "action": "Créer les comptes OpenAgenda et AllEvents pour publier les sorties gratuitement avec le lien vers l'app",
+    "impact": "Visibilité des sorties sur les agendas d'Île-de-France (plusieurs agendas alimentés par OpenAgenda) ; voir canaux/presence/plateformes-evenements.md",
+    "duree": "10 min",
+    "statut": "à faire",
+    "etapes": [
+      {
+        "texte": "Créer un compte OpenAgenda avec l'adresse de Fitmates, puis un agenda « Fitmates – sorties sportives »",
+        "lien": "https://doc.openagenda.com/fr/article/creer-un-compte-et-ajouter-un-evenement-sur-openagenda-qfzrcu/",
+        "libelle_lien": "Guide OpenAgenda"
+      },
+      {
+        "texte": "Créer un compte organisateur AllEvents (page « Publish events »)",
+        "lien": "https://allevents.in/pages/publish-events",
+        "libelle_lien": "AllEvents – publier"
+      },
+      {
+        "texte": "Marquer l'action comme faite : je prépare une fiche type par sortie et, avec ton accord, la publication automatique sur OpenAgenda"
+      }
+    ]
+  },
+  {
+    "id": "sport-course-distances",
+    "qui": "Claude",
+    "canal": "Google",
+    "priorite": 2,
+    "action": "Pages sport par zone (src/data/zones.ts) : retirer les distances et superlatifs non sourcés",
+    "impact": "Aucune affirmation non sourcée sur le site",
+    "lien": "https://www.fitmates.net/sport/course-a-pied/paris",
+    "statut": "fait"
+  },
+  {
+    "id": "chiffres-pitch",
+    "qui": "Claude",
+    "canal": "Google",
+    "priorite": 2,
+    "action": "Retirer ou sourcer les chiffres non sourcés de /pitch et des guides organisateur (« de 50 % à 85 % », « 1 sur 3 revient », « la majorité pratique seule ») relevés par l'audit âme",
+    "impact": "Aucune affirmation non sourcée sur le site",
     "lien": "https://github.com/dlahlou/fitmate-marketing/blob/main/strategie/audit-ame-2026-10-29.md",
-    "libelle_lien": "Lire l'audit ↗"
-   },
-   {
-    "texte": "Dis à Claude dans la session ce que tu valides, corriges ou refuses. Les stores seront modifiés après le relevé ASO du 16/11, pour ne pas fausser la mesure.",
-    "lien": "https://claude.ai/code/session_01XNHWdd3Ezaz2t3MR6axpZZ",
-    "libelle_lien": "Ouvrir la session ↗"
-   },
-   {
-    "texte": "Envoie le texte actuel de l'intro de la Page Facebook (il n'est pas dans le dépôt), ou valide la proposition."
-   }
-  ]
- },
- {
-  "id": "onf-fontainebleau-decembre",
-  "qui": "Claude",
-  "canal": "Google",
-  "priorite": 2,
-  "action": "Revérification mensuelle des pages Fontainebleau (rando, escalade, trail) contre la carte ONF des secteurs ouverts et l'arrêté préfectoral ; corriger le site si un secteur rouvre ou ferme. Au 28/11, aucune source plus récente que le 19/10 (Highset) ; carte ONF datée du 01/09. Title escalade : ne le changer qu'avec un état des secteurs plus récent que le 19/10 (« bloc a bleau » en position 9, 144 apparitions, 0 clic sur 30/10-26/11)",
-  "impact": "Pages Fontainebleau exactes (forte saisonnalité de recherche)",
-  "lien": "https://www.onf.fr/vivre-la-foret/+/2d9a::foret-de-fontainebleau-carte-des-sentiers-et-routes-forestieres-accessibles.html",
-  "statut": "prévu 29/12"
- },
- {
-  "id": "post-sorties-hebdo",
-  "qui": "Claude",
-  "canal": "Réseaux sociaux",
-  "priorite": 2,
-  "action": "Chaque mercredi soir (pour une validation avant jeudi) : préparer le post « sorties de la semaine » (python -m scripts.social_weekly --dry-run) et le présenter à Driss pour accord ; aucune publication sans son « ok »",
-  "impact": "Rendez-vous hebdomadaire qui montre une communauté réelle et renvoie vers l'app · dernier préparé : 05/11 (2 sorties, en attente de l'accord de Driss)",
-  "lien": "",
-  "statut": "écarté : décision de Driss du 11/11 (focus recherche organique)"
- },
- {
-  "id": "modele-openagenda",
-  "qui": "Claude",
-  "canal": "Présence",
-  "priorite": 3,
-  "action": "Préparer le modèle de fiche OpenAgenda / AllEvents d'une sortie (titre, description impact d'abord, lieu, niveau, prix si payant, lien vers la sortie dans l'app) et le script qui le remplit depuis le flux public, prêt dès que Driss a créé les comptes",
-  "impact": "Publication gratuite des sorties sur les agendas d'Île-de-France",
-  "lien": "https://github.com/dlahlou/fitmate-marketing/blob/main/canaux/presence/plateformes-evenements.md",
-  "statut": "fait"
- },
- {
-  "id": "agenda-publication",
-  "qui": "Claude",
-  "canal": "Présence",
-  "priorite": 2,
-  "action": "Publier chaque semaine les sorties sur OpenAgenda / AllEvents à partir de scripts.fiches_agenda (après accord de Driss sur la première fournée)",
-  "impact": "Visibilité des sorties sur les agendas d'Île-de-France",
-  "lien": "",
-  "statut": "bloqué : comptes OpenAgenda et AllEvents à créer par Driss"
- },
- {
-  "id": "guide-rando-diffusion",
-  "qui": "Claude",
-  "canal": "Réseaux sociaux",
-  "priorite": 2,
-  "action": "Préparer un carrousel « Organiser ta première rando en 9 étapes » tiré du guide pratique, qui renvoie vers /organiser/guide-pratique-randonnee, à soumettre à Driss",
-  "impact": "Recruter des organisateurs : le guide montre que c'est accessible",
-  "lien": "https://www.fitmates.net/organiser/guide-pratique-randonnee",
-  "statut": "fait"
- },
- {
-  "id": "valider-post-07",
-  "qui": "Driss",
-  "canal": "Réseaux sociaux",
-  "priorite": 2,
-  "action": "Valider le carrousel « Organiser ta première rando » (post 7, 7 slides) avant publication",
-  "impact": "Recruter des organisateurs vers le guide pratique",
-  "duree": "3 min",
-  "statut": "à faire",
-  "etapes": [
-   {
-    "texte": "Regarde les 7 slides et la légende.",
-    "lien": "https://github.com/dlahlou/fitmate-marketing/tree/main/canaux/social/v3/07-guide-organiser",
-    "libelle_lien": "Voir les slides ↗"
-   },
-   {
-    "texte": "Réponds « ok post 7 » à Claude dans la session (ou tes corrections). Rien n'est publié sans ton accord.",
-    "lien": "https://claude.ai/code/session_01XNHWdd3Ezaz2t3MR6axpZZ",
-    "libelle_lien": "Ouvrir la session ↗"
-   }
-  ]
- },
- {
-  "id": "attente-suite",
-  "qui": "Claude",
-  "canal": "Google",
-  "priorite": 2,
-  "action": "Pages sport en liste d'attente, suite : H1 et title « groupes et partenaires », blocs « Comment rejoindre une sortie » et « spots utilisés par les groupes Fitmates », FAQ course (« sorties récurrentes »), textes « why » football/basket/padel, description /sports et encadré « L'essentiel » : n'afficher que ce qui est vrai pour un secteur fermé",
-  "impact": "Aucune page ne fait croire à des groupes qui n'existent pas encore",
-  "lien": "",
-  "statut": "fait"
- },
- {
-  "id": "attente-fin",
-  "qui": "Claude",
-  "canal": "Google",
-  "priorite": 3,
-  "action": "Derniers textes des sports en attente : H1 padel Paris « clubs, prix et partenaires », title/H1 de /sports « Trouver un groupe », hero SportPage « en groupe, près de chez toi » ; et retirer les affirmations non sourcées des textes « why » (run clubs « premier lieu de rencontre », pilates « plus forte croissance », fitness « explosent »)",
-  "impact": "Exactitude du site",
-  "lien": "",
-  "statut": "fait"
- },
- {
-  "id": "blob-quota",
-  "qui": "Driss",
-  "canal": "Cockpit",
-  "priorite": 1,
-  "action": "Brancher le nouveau stockage du cockpit (Edge Config « fitmate-cockpit-etat », gratuit) : sans lui, tes « fait » / « pas pertinent » ne s'enregistrent pas",
-  "impact": "Sans lui, je ne vois plus ce que tu marques dans le cockpit",
-  "duree": "5 min",
-  "statut": "à faire",
-  "etapes": [
-   {
-    "texte": "Vercel → onglet Storage → « fitmate-cockpit-etat » (type Edge Config) → Connect Project → choisis fitmate-cockpit, coche les trois environnements, valide. Ça ajoute la variable EDGE_CONFIG au projet.",
-    "lien": "https://vercel.com/dashboard",
-    "libelle_lien": "Vercel ↗"
-   },
-   {
-    "texte": "Crée un jeton d'accès : Account Settings → Tokens → Create, nom « cockpit-etat », portée ton équipe, expiration 1 an. Copie-le (ne le colle jamais dans le chat).",
-    "lien": "https://vercel.com/account/settings/tokens",
-    "libelle_lien": "Créer le jeton ↗"
-   },
-   {
-    "texte": "Projet fitmate-cockpit → Settings → Environment Variables → ajoute VERCEL_API_TOKEN (valeur : le jeton, type Sensitive, environnement Production), puis Redeploy du dernier déploiement.",
-    "copier": "VERCEL_API_TOKEN"
-   },
-   {
-    "texte": "Marque cette action « fait » dans le cockpit : si ça s'enregistre, tout marche ; je vérifie de mon côté."
-   }
-  ]
- },
- {
-  "id": "mesure-seo-leads",
-  "qui": "Claude",
-  "canal": "Google",
-  "priorite": 2,
-  "action": "Mesurer les pages retravaillées le 31/10 (rando IDF associations, run-clubs-paris, reseau-social-sportif, basketball, escalade Fontainebleau) contre la référence du 22-29/10 : impressions, position, CTR (Search Console) et join_waitlist / generate_lead par source (GA4)",
-  "impact": "Savoir si le travail SEO apporte des leads",
-  "lien": "https://github.com/dlahlou/fitmate-marketing/blob/main/mesure/bilan-seo-2026-11-21.md",
-  "statut": "fait"
- },
- {
-  "id": "padel-accroche",
-  "qui": "Claude",
-  "canal": "Google",
-  "priorite": 3,
-  "action": "Pages padel en liste d'attente : l'accroche promet encore « des joueurs de ton niveau » ; la mettre au futur / liste d'attente",
-  "impact": "Exactitude du site",
-  "lien": "",
-  "statut": "fait"
- },
- {
-  "id": "nice-etretat",
-  "qui": "Claude",
-  "canal": "Google",
-  "priorite": 2,
-  "action": "Requêtes avec apparitions sans clic : « nice randonnée prochaine sortie » (25 impr., pos. 9) et « randonnée etretat » (19 impr., pos. 17,6). Vérifier quelle page se positionne, ajuster title / H1 / réponse en tête à l'intention (prochaine sortie à Nice : liste d'attente honnête + où trouver des sorties existantes ; Étretat : itinéraire sourcé) et CTA liste d'attente visible",
-  "impact": "Leads hors Île-de-France (listes d'attente Nice, Normandie)",
-  "lien": "",
-  "statut": "fait"
- },
- {
-  "id": "reel-charte",
-  "qui": "Claude",
-  "canal": "Réseaux sociaux",
-  "priorite": 3,
-  "action": "Re-rendre le Reel « fourmi » (meta-campagne/video/reel.html) dans la charte du site, si Driss compte l'utiliser",
-  "impact": "Cohérence de marque de la campagne Meta",
-  "lien": "",
-  "statut": "écarté : décision de Driss du 11/11 (focus recherche organique)"
- },
- {
-  "id": "bilan-v3",
-  "qui": "Claude",
-  "canal": "Réseaux sociaux",
-  "priorite": 3,
-  "action": "Bilan réseaux 2 semaines après la première publication v3 : portée, abonnés, visites par post (utm v3-<id>), conversions GA4",
-  "impact": "Choisir les formats qui amènent des visites et des inscriptions",
-  "lien": "https://github.com/dlahlou/fitmate-marketing/blob/main/mesure/bilan-reseaux-j7-2026-11-02.md",
-  "statut": "écarté : décision de Driss du 11/11 (focus recherche organique)"
- },
- {
-  "id": "bing-webmaster",
-  "qui": "Driss",
-  "canal": "Google",
-  "priorite": 1,
-  "action": "Inscrire fitmates.net à Bing Webmaster Tools (import depuis Search Console) : la recherche web de ChatGPT s'appuie sur l'index Bing",
-  "impact": "Que ChatGPT et Copilot puissent trouver et citer Fitmates",
-  "duree": "5 min",
-  "statut": "à faire",
-  "etapes": [
-   {
-    "texte": "Ouvre Bing Webmaster Tools et connecte-toi avec ton compte Google (celui de Search Console).",
-    "lien": "https://www.bing.com/webmasters",
-    "libelle_lien": "Bing Webmaster Tools ↗"
-   },
-   {
-    "texte": "Choisis « Importer depuis Google Search Console », autorise l'accès, coche www.fitmates.net et valide : le site et le sitemap sont importés, sans vérification supplémentaire."
-   },
-   {
-    "texte": "Vérifie que le sitemap est bien listé (Sitemaps) ; sinon ajoute-le.",
-    "copier": "https://www.fitmates.net/sitemap.xml"
-   },
-   {
-    "texte": "Marque l'action « fait ». Côté site, IndexNow signale déjà chaque mise en ligne à Bing."
-   }
-  ]
- },
- {
-  "id": "seo-gr20",
-  "qui": "Claude",
-  "canal": "Google",
-  "priorite": 2,
-  "action": "Page /randonnee/gr20 tournée vers « GR20 en groupe » (title, description, réponse, FAQ) ; 33 FAQ de pages en liste d'attente rendues honnêtes (plus de « sorties listées sur cette page »)",
-  "impact": "Relevé avant (Search Console, 28 j au 03/11) : /randonnee/gr20 77 apparitions, 0 clic, position 28,3 ; requêtes « gr20 en groupe » 13 apparitions (pos. 16,3), « faire le gr20 en groupe » 7 (pos. 15,3)",
-  "lien": "https://www.fitmates.net/randonnee/gr20",
-  "statut": "fait"
- },
- {
-  "id": "mesure-gr20",
-  "qui": "Claude",
-  "canal": "Google",
-  "priorite": 2,
-  "action": "Comparer /randonnee/gr20 et les requêtes « gr20 en groupe » au relevé du 03/11 (77 apparitions, 0 clic, position 28,3)",
-  "impact": "Dire si la réécriture « en groupe » a fait bouger la page",
-  "lien": "",
-  "statut": "fait 01/12 : non concluant, Google n'a pas relu la page depuis le 24/10 (réécriture du 03/11 invisible). 06/10-02/11 → 03/11-30/11, hors « fitmates » : 81 → 142 apparitions, 0 → 0 clic, position 30,8 → 39,0 ; « faire le gr20 en groupe » 17,2 → 23,3"
- },
- {
-  "id": "remesure-gr20",
-  "qui": "Claude",
-  "canal": "Google",
-  "priorite": 3,
-  "action": "Vérifier si Google a relu /randonnee/gr20 (dernier passage 24/10) ; si oui, comparer 3 semaines après le passage au relevé du 01/12 (142 apparitions, 0 clic, position 39,0)",
-  "impact": "Mesurer enfin la réécriture « en groupe »",
-  "lien": "https://www.fitmates.net/randonnee/gr20",
-  "statut": "prévu 22/12"
- },
- {
-  "id": "seo-padel-paris",
-  "qui": "Claude",
-  "canal": "Google",
-  "priorite": 2,
-  "action": "Page /sport/padel/paris : title, description et réponse en tête menés par le prix ; FAQ « padel près de la tour Eiffel » ajoutée",
-  "impact": "Relevé du 03/11 (28 j) : 117 apparitions, 1 clic, position 9,6 : déjà en première page, le clic manque",
-  "lien": "https://www.fitmates.net/sport/padel/paris",
-  "statut": "fait"
- },
- {
-  "id": "mesure-padel-paris",
-  "qui": "Claude",
-  "canal": "Google",
-  "priorite": 2,
-  "action": "Comparer /sport/padel/paris et les requêtes de prix au relevé du 03/11 (117 apparitions, 1 clic, position 9,6 ; « padel paris prix » 9 apparitions pos. 8,2)",
-  "impact": "Dire si mener par le prix fait cliquer",
-  "lien": "",
-  "statut": "fait 01/12 : trop tôt pour conclure, Google a relu la page le 17/11 et le 25/11. 06/10-02/11 → 03/11-30/11, hors « fitmates » : 35 → 81 apparitions, 0 → 0 clic, position 15,5 → 17,7"
- },
- {
-  "id": "remesure-padel-paris",
-  "qui": "Claude",
-  "canal": "Google",
-  "priorite": 3,
-  "action": "Comparer /sport/padel/paris sur 17/11-14/12 (version réécrite indexée) au relevé du 01/12 (81 apparitions, 0 clic, position 17,7) ; requêtes « padel paris prix » et « prix padel paris »",
-  "impact": "Dire si mener par le prix fait cliquer",
-  "lien": "https://www.fitmates.net/sport/padel/paris",
-  "statut": "prévu 15/12"
- },
- {
-  "id": "seo-marcher-maigrir",
-  "qui": "Claude",
-  "canal": "Google",
-  "priorite": 3,
-  "action": "Page /perdre-du-poids-en-marchant : réponse sourcée en tête pour « combien de temps de marche pour maigrir » / « combien de temps marcher pour perdre du poids », title et description à l'avenant ; garder l'angle « marcher à plusieurs pour tenir »",
-  "impact": "Relevé du 03/11 (28 j) : 48 apparitions, 0 clic, position 16,1 ; les deux requêtes : 17 apparitions, position 10 à 15",
-  "lien": "https://www.fitmates.net/perdre-du-poids-en-marchant",
-  "statut": "fait"
- },
- {
-  "id": "mesure-marcher-maigrir",
-  "qui": "Claude",
-  "canal": "Google",
-  "priorite": 3,
-  "action": "Comparer /perdre-du-poids-en-marchant au relevé du 03/11 (48 apparitions, 0 clic, position 16,1)",
-  "impact": "Dire si la réponse directe fait cliquer",
-  "lien": "",
-  "statut": "fait 01/12 : non concluant, Google n'a pas relu la page depuis le 26/10. 06/10-02/11 → 03/11-30/11, hors « fitmates » : 37 → 5 apparitions, 0 clic, position 24,3 → 20,2 ; la chute précède toute prise en compte de la réécriture"
- },
- {
-  "id": "remesure-marcher-maigrir",
-  "qui": "Claude",
-  "canal": "Google",
-  "priorite": 3,
-  "action": "Vérifier si Google a relu /perdre-du-poids-en-marchant (dernier passage 26/10) ; si oui, comparer 3 semaines après au relevé du 01/12 (5 apparitions, 0 clic, position 20,2)",
-  "impact": "Mesurer la réécriture « réponse directe »",
-  "lien": "https://www.fitmates.net/perdre-du-poids-en-marchant",
-  "statut": "prévu 22/12"
- },
- {
-  "id": "seo-strava-ou-fitmates",
-  "qui": "Claude",
-  "canal": "Google",
-  "priorite": 3,
-  "action": "Page /strava-ou-fitmates : title, description et réponse en tête pour qui cherche « strava » et veut des partenaires (deux familles : mesurer ses performances / faire ensemble), cohérent avec le comparatif en attente",
-  "impact": "Relevé du 03/11 (28 j) : 39 apparitions, 0 clic, position 12,3 ; « strava » 22 apparitions, position 11,5",
-  "lien": "https://www.fitmates.net/strava-ou-fitmates",
-  "statut": "fait"
- },
- {
-  "id": "mesure-strava-ou-fitmates",
-  "qui": "Claude",
-  "canal": "Google",
-  "priorite": 3,
-  "action": "Comparer /strava-ou-fitmates au relevé du 03/11 (39 apparitions, 0 clic, position 12,3)",
-  "impact": "Dire si le title en question fait cliquer",
-  "lien": "",
-  "statut": "fait 02/12 : non concluant, Google n'a pas relu la page depuis le 29/10. Hors « fitmates » : 30 → 0 apparitions (position 13,6), page toujours indexée et en ligne ; la chute ne vient pas de la réécriture, invisible pour Google. Remesure liée à remesure-pages-non-relues"
- },
- {
-  "id": "seo-se-faire-des-amis",
-  "qui": "Claude",
-  "canal": "Google",
-  "priorite": 3,
-  "action": "Page /comment-se-faire-des-amis : la remonter de la position 30 (réponse directe en tête, section « adulte, après 30 ans, en arrivant dans une ville », sources) ; c'est le cœur de l'impact Fitmates (rencontrer, ne plus faire de sport seul)",
-  "impact": "Relevé du 03/11 (28 j) : 43 apparitions, 0 clic, position 30,3 ; « comment se faire des amis » 8 apparitions pos. 28,5, « … adulte » 5 pos. 39,8",
-  "lien": "https://www.fitmates.net/comment-se-faire-des-amis",
-  "statut": "fait"
- },
- {
-  "id": "mesure-se-faire-des-amis",
-  "qui": "Claude",
-  "canal": "Google",
-  "priorite": 3,
-  "action": "Comparer /comment-se-faire-des-amis au relevé du 03/11 (43 apparitions, 0 clic, position 30,3)",
-  "impact": "Dire si la section « nouvelle ville » fait remonter la page",
-  "lien": "",
-  "statut": "fait 02/12 : non concluant, Google n'a pas relu la page depuis le 26/10. Hors « fitmates » : 44 → 60 apparitions, 0 clic, position 43,1 → 56,8"
- },
- {
-  "id": "maillage-rando-idf",
-  "qui": "Claude",
-  "canal": "Google",
-  "priorite": 2,
-  "action": "Ajouter des liens internes vers /randonnees-week-end-ile-de-france (la page qui convertit le mieux) depuis les pages d'intention (amis, rencontrer du monde, se sentir seul, marcher pour maigrir) ; vérifier que le composant IntentPage permet un lien en fin de section",
-  "impact": "GA4 au 03/11 (28 j) : /randonnees-week-end-ile-de-france 8 sessions, 5 conversions ; pages d'intention : 0 à 1 conversion",
-  "lien": "",
-  "statut": "fait"
- },
- {
-  "id": "mesure-maillage-rando-idf",
-  "qui": "Claude",
-  "canal": "Google",
-  "priorite": 2,
-  "action": "GA4 : comparer les conversions de /randonnees-week-end-ile-de-france et des 4 pages d'intention au relevé du 03/11 (8 sessions / 5 conversions ; pages d'intention 0 conversion)",
-  "impact": "Dire si les liens internes amènent des visiteurs qui convertissent",
-  "lien": "",
-  "statut": "fait 02/12 : /randonnees-week-end-ile-de-france 8 sessions d'entrée → 8, conversions 5 → 8 (06/10-02/11 contre 03/11-30/11) ; pages d'intention en entrée 10 sessions / 0 conversion → 10 / 1 (rencontrer du monde 3 → 9 sessions) ; vues de la page rando 17 → 16, donc les liens internes n'apportent pas de trafic mesurable vers elle. Maillage gardé (coût nul), pas d'effet démontré"
- },
- {
-  "id": "remesure-pages-non-relues",
-  "qui": "Claude",
-  "canal": "Google",
-  "priorite": 2,
-  "action": "Chaque lundi, vérifier par l'inspection d'URL si Google a relu /strava-ou-fitmates, /comment-se-faire-des-amis, /activites-pour-rencontrer-du-monde, /se-sentir-seul, /perdre-du-poids-en-marchant, /randonnee/gr20, /sport/randonnee/yvelines ; planifier la mesure 3 semaines après chaque passage (relevés du 01-02/12 comme base)",
-  "impact": "Ne mesurer que des réécritures que Google a vues",
-  "lien": "",
-  "statut": "prévu 07/12"
- },
- {
-  "id": "seo-bloc-bleau",
-  "qui": "Claude",
-  "canal": "Google",
-  "priorite": 2,
-  "action": "Page /escalade/fontainebleau : capter « bloc bleau 77 » (title, réponse en tête, section secteurs de bloc et accès), en restant honnête (escalade en liste d'attente) et en citant les sources (ONF, Bleau.info)",
-  "impact": "Relevé du 03/11 (28 j) : page 148 apparitions, 4 clics, position 28 ; « bloc bleau 77 » 88 apparitions, 0 clic, position 42,9 : la plus grosse requête hors marque · 05/11 : pas de réécriture. La page vise déjà « bloc à Bleau (77) » (title, h1, réponse) et progresse : 8 clics, 180 apparitions, position 27,1 au 05/11 (contre 4 / 148 / 28). Sur « bloc bleau 77 », les résultats sont des topos (bleau.info, 27crags, Mountain Project) : la position 43 tient à l'autorité, pas au texte. Carte de l'ONF inchangée (mise à jour du 1er septembre 2026), revérification le 29/11",
-  "lien": "https://www.fitmates.net/escalade/fontainebleau",
-  "statut": "fait"
- },
- {
-  "id": "seo-padel-lyon",
-  "qui": "Claude",
-  "canal": "Google",
-  "priorite": 3,
-  "action": "Page /padel/lyon : title et réponse en tête sur « padel lyon », « club padel lyon », « terrain padel lyon » (clubs, prix d'un terrain, sources), liste d'attente honnête",
-  "impact": "Relevé du 03/11 (28 j) : 99 apparitions, 0 clic, position 46,6 ; « club padel lyon » 17 apparitions pos. 72 · 05/11 : pas de réécriture. La page vise déjà ces requêtes (title « Padel Lyon : 7 clubs, pistes, prix »), mais elle est en position 47 à 79 : l'écart tient à la concurrence locale (clubs, Google Maps), pas au texte. Le padel est en liste d'attente, donc peu de valeur à court terme",
-  "lien": "https://www.fitmates.net/padel/lyon",
-  "statut": "fait"
- },
- {
-  "id": "valider-sorties-semaine-2026-11-05",
-  "qui": "Driss",
-  "canal": "Réseaux sociaux",
-  "priorite": 2,
-  "action": "Valider (ou non) le post Instagram « Sorties de la semaine » du 05/11 : 2 randonnées dimanche 8 novembre",
-  "impact": "Rendez-vous hebdomadaire qui montre une communauté réelle ; rien n'est publié sans ton « ok »",
-  "lien": "https://github.com/dlahlou/fitmate-marketing/blob/main/canaux/social/hebdo/2026-11-05/semaine.png",
-  "statut": "écarté : périmé (sorties du 08/11)",
-  "duree": "2 min",
-  "etapes": [
-   {
-    "texte": "Regarde le visuel.",
+    "statut": "fait"
+  },
+  {
+    "id": "valider-audit-ame",
+    "qui": "Driss",
+    "canal": "Site",
+    "priorite": 1,
+    "action": "Valider les textes corrigés de l'audit « impact avant outil » (site, stores, e-mails, bios)",
+    "impact": "Tous les textes publics alignés sur l'âme de Fitmates : l'impact d'abord, l'outil en dernier",
+    "duree": "20 min",
+    "statut": "à faire",
+    "etapes": [
+      {
+        "texte": "Lis la synthèse en fin de document : les 5 changements au plus fort impact.",
+        "lien": "https://github.com/dlahlou/fitmate-marketing/blob/main/strategie/audit-ame-2026-10-29.md",
+        "libelle_lien": "Lire l'audit ↗"
+      },
+      {
+        "texte": "Dis à Claude dans la session ce que tu valides, corriges ou refuses. Les stores seront modifiés après le relevé ASO du 16/11, pour ne pas fausser la mesure.",
+        "lien": "https://claude.ai/code/session_01XNHWdd3Ezaz2t3MR6axpZZ",
+        "libelle_lien": "Ouvrir la session ↗"
+      },
+      {
+        "texte": "Envoie le texte actuel de l'intro de la Page Facebook (il n'est pas dans le dépôt), ou valide la proposition."
+      }
+    ]
+  },
+  {
+    "id": "onf-fontainebleau-decembre",
+    "qui": "Claude",
+    "canal": "Google",
+    "priorite": 2,
+    "action": "Revérification mensuelle des pages Fontainebleau (rando, escalade, trail) contre la carte ONF des secteurs ouverts et l'arrêté préfectoral ; corriger le site si un secteur rouvre ou ferme. Au 28/11, aucune source plus récente que le 19/10 (Highset) ; carte ONF datée du 01/09. Title escalade : ne le changer qu'avec un état des secteurs plus récent que le 19/10 (« bloc a bleau » en position 9, 144 apparitions, 0 clic sur 30/10-26/11)",
+    "impact": "Pages Fontainebleau exactes (forte saisonnalité de recherche)",
+    "lien": "https://www.onf.fr/vivre-la-foret/+/2d9a::foret-de-fontainebleau-carte-des-sentiers-et-routes-forestieres-accessibles.html",
+    "statut": "prévu 29/12"
+  },
+  {
+    "id": "post-sorties-hebdo",
+    "qui": "Claude",
+    "canal": "Réseaux sociaux",
+    "priorite": 2,
+    "action": "Chaque mercredi soir (pour une validation avant jeudi) : préparer le post « sorties de la semaine » (python -m scripts.social_weekly --dry-run) et le présenter à Driss pour accord ; aucune publication sans son « ok »",
+    "impact": "Rendez-vous hebdomadaire qui montre une communauté réelle et renvoie vers l'app · dernier préparé : 05/11 (2 sorties, en attente de l'accord de Driss)",
+    "lien": "",
+    "statut": "écarté : décision de Driss du 11/11 (focus recherche organique)"
+  },
+  {
+    "id": "modele-openagenda",
+    "qui": "Claude",
+    "canal": "Présence",
+    "priorite": 3,
+    "action": "Préparer le modèle de fiche OpenAgenda / AllEvents d'une sortie (titre, description impact d'abord, lieu, niveau, prix si payant, lien vers la sortie dans l'app) et le script qui le remplit depuis le flux public, prêt dès que Driss a créé les comptes",
+    "impact": "Publication gratuite des sorties sur les agendas d'Île-de-France",
+    "lien": "https://github.com/dlahlou/fitmate-marketing/blob/main/canaux/presence/plateformes-evenements.md",
+    "statut": "fait"
+  },
+  {
+    "id": "agenda-publication",
+    "qui": "Claude",
+    "canal": "Présence",
+    "priorite": 2,
+    "action": "Publier chaque semaine les sorties sur OpenAgenda / AllEvents à partir de scripts.fiches_agenda (après accord de Driss sur la première fournée)",
+    "impact": "Visibilité des sorties sur les agendas d'Île-de-France",
+    "lien": "",
+    "statut": "bloqué : comptes OpenAgenda et AllEvents à créer par Driss"
+  },
+  {
+    "id": "guide-rando-diffusion",
+    "qui": "Claude",
+    "canal": "Réseaux sociaux",
+    "priorite": 2,
+    "action": "Préparer un carrousel « Organiser ta première rando en 9 étapes » tiré du guide pratique, qui renvoie vers /organiser/guide-pratique-randonnee, à soumettre à Driss",
+    "impact": "Recruter des organisateurs : le guide montre que c'est accessible",
+    "lien": "https://www.fitmates.net/organiser/guide-pratique-randonnee",
+    "statut": "fait"
+  },
+  {
+    "id": "valider-post-07",
+    "qui": "Driss",
+    "canal": "Réseaux sociaux",
+    "priorite": 2,
+    "action": "Valider le carrousel « Organiser ta première rando » (post 7, 7 slides) avant publication",
+    "impact": "Recruter des organisateurs vers le guide pratique",
+    "duree": "3 min",
+    "statut": "à faire",
+    "etapes": [
+      {
+        "texte": "Regarde les 7 slides et la légende.",
+        "lien": "https://github.com/dlahlou/fitmate-marketing/tree/main/canaux/social/v3/07-guide-organiser",
+        "libelle_lien": "Voir les slides ↗"
+      },
+      {
+        "texte": "Réponds « ok post 7 » à Claude dans la session (ou tes corrections). Rien n'est publié sans ton accord.",
+        "lien": "https://claude.ai/code/session_01XNHWdd3Ezaz2t3MR6axpZZ",
+        "libelle_lien": "Ouvrir la session ↗"
+      }
+    ]
+  },
+  {
+    "id": "attente-suite",
+    "qui": "Claude",
+    "canal": "Google",
+    "priorite": 2,
+    "action": "Pages sport en liste d'attente, suite : H1 et title « groupes et partenaires », blocs « Comment rejoindre une sortie » et « spots utilisés par les groupes Fitmates », FAQ course (« sorties récurrentes »), textes « why » football/basket/padel, description /sports et encadré « L'essentiel » : n'afficher que ce qui est vrai pour un secteur fermé",
+    "impact": "Aucune page ne fait croire à des groupes qui n'existent pas encore",
+    "lien": "",
+    "statut": "fait"
+  },
+  {
+    "id": "attente-fin",
+    "qui": "Claude",
+    "canal": "Google",
+    "priorite": 3,
+    "action": "Derniers textes des sports en attente : H1 padel Paris « clubs, prix et partenaires », title/H1 de /sports « Trouver un groupe », hero SportPage « en groupe, près de chez toi » ; et retirer les affirmations non sourcées des textes « why » (run clubs « premier lieu de rencontre », pilates « plus forte croissance », fitness « explosent »)",
+    "impact": "Exactitude du site",
+    "lien": "",
+    "statut": "fait"
+  },
+  {
+    "id": "blob-quota",
+    "qui": "Driss",
+    "canal": "Cockpit",
+    "priorite": 1,
+    "action": "Brancher le nouveau stockage du cockpit (Edge Config « fitmate-cockpit-etat », gratuit) : sans lui, tes « fait » / « pas pertinent » ne s'enregistrent pas",
+    "impact": "Sans lui, je ne vois plus ce que tu marques dans le cockpit",
+    "duree": "5 min",
+    "statut": "à faire",
+    "etapes": [
+      {
+        "texte": "Vercel → onglet Storage → « fitmate-cockpit-etat » (type Edge Config) → Connect Project → choisis fitmate-cockpit, coche les trois environnements, valide. Ça ajoute la variable EDGE_CONFIG au projet.",
+        "lien": "https://vercel.com/dashboard",
+        "libelle_lien": "Vercel ↗"
+      },
+      {
+        "texte": "Crée un jeton d'accès : Account Settings → Tokens → Create, nom « cockpit-etat », portée ton équipe, expiration 1 an. Copie-le (ne le colle jamais dans le chat).",
+        "lien": "https://vercel.com/account/settings/tokens",
+        "libelle_lien": "Créer le jeton ↗"
+      },
+      {
+        "texte": "Projet fitmate-cockpit → Settings → Environment Variables → ajoute VERCEL_API_TOKEN (valeur : le jeton, type Sensitive, environnement Production), puis Redeploy du dernier déploiement.",
+        "copier": "VERCEL_API_TOKEN"
+      },
+      {
+        "texte": "Marque cette action « fait » dans le cockpit : si ça s'enregistre, tout marche ; je vérifie de mon côté."
+      }
+    ]
+  },
+  {
+    "id": "mesure-seo-leads",
+    "qui": "Claude",
+    "canal": "Google",
+    "priorite": 2,
+    "action": "Mesurer les pages retravaillées le 31/10 (rando IDF associations, run-clubs-paris, reseau-social-sportif, basketball, escalade Fontainebleau) contre la référence du 22-29/10 : impressions, position, CTR (Search Console) et join_waitlist / generate_lead par source (GA4)",
+    "impact": "Savoir si le travail SEO apporte des leads",
+    "lien": "https://github.com/dlahlou/fitmate-marketing/blob/main/mesure/bilan-seo-2026-11-21.md",
+    "statut": "fait"
+  },
+  {
+    "id": "padel-accroche",
+    "qui": "Claude",
+    "canal": "Google",
+    "priorite": 3,
+    "action": "Pages padel en liste d'attente : l'accroche promet encore « des joueurs de ton niveau » ; la mettre au futur / liste d'attente",
+    "impact": "Exactitude du site",
+    "lien": "",
+    "statut": "fait"
+  },
+  {
+    "id": "nice-etretat",
+    "qui": "Claude",
+    "canal": "Google",
+    "priorite": 2,
+    "action": "Requêtes avec apparitions sans clic : « nice randonnée prochaine sortie » (25 impr., pos. 9) et « randonnée etretat » (19 impr., pos. 17,6). Vérifier quelle page se positionne, ajuster title / H1 / réponse en tête à l'intention (prochaine sortie à Nice : liste d'attente honnête + où trouver des sorties existantes ; Étretat : itinéraire sourcé) et CTA liste d'attente visible",
+    "impact": "Leads hors Île-de-France (listes d'attente Nice, Normandie)",
+    "lien": "",
+    "statut": "fait"
+  },
+  {
+    "id": "reel-charte",
+    "qui": "Claude",
+    "canal": "Réseaux sociaux",
+    "priorite": 3,
+    "action": "Re-rendre le Reel « fourmi » (meta-campagne/video/reel.html) dans la charte du site, si Driss compte l'utiliser",
+    "impact": "Cohérence de marque de la campagne Meta",
+    "lien": "",
+    "statut": "écarté : décision de Driss du 11/11 (focus recherche organique)"
+  },
+  {
+    "id": "bilan-v3",
+    "qui": "Claude",
+    "canal": "Réseaux sociaux",
+    "priorite": 3,
+    "action": "Bilan réseaux 2 semaines après la première publication v3 : portée, abonnés, visites par post (utm v3-<id>), conversions GA4",
+    "impact": "Choisir les formats qui amènent des visites et des inscriptions",
+    "lien": "https://github.com/dlahlou/fitmate-marketing/blob/main/mesure/bilan-reseaux-j7-2026-11-02.md",
+    "statut": "écarté : décision de Driss du 11/11 (focus recherche organique)"
+  },
+  {
+    "id": "bing-webmaster",
+    "qui": "Driss",
+    "canal": "Google",
+    "priorite": 1,
+    "action": "Inscrire fitmates.net à Bing Webmaster Tools (import depuis Search Console) : la recherche web de ChatGPT s'appuie sur l'index Bing",
+    "impact": "Que ChatGPT et Copilot puissent trouver et citer Fitmates",
+    "duree": "5 min",
+    "statut": "à faire",
+    "etapes": [
+      {
+        "texte": "Ouvre Bing Webmaster Tools et connecte-toi avec ton compte Google (celui de Search Console).",
+        "lien": "https://www.bing.com/webmasters",
+        "libelle_lien": "Bing Webmaster Tools ↗"
+      },
+      {
+        "texte": "Choisis « Importer depuis Google Search Console », autorise l'accès, coche www.fitmates.net et valide : le site et le sitemap sont importés, sans vérification supplémentaire."
+      },
+      {
+        "texte": "Vérifie que le sitemap est bien listé (Sitemaps) ; sinon ajoute-le.",
+        "copier": "https://www.fitmates.net/sitemap.xml"
+      },
+      {
+        "texte": "Marque l'action « fait ». Côté site, IndexNow signale déjà chaque mise en ligne à Bing."
+      }
+    ]
+  },
+  {
+    "id": "seo-gr20",
+    "qui": "Claude",
+    "canal": "Google",
+    "priorite": 2,
+    "action": "Page /randonnee/gr20 tournée vers « GR20 en groupe » (title, description, réponse, FAQ) ; 33 FAQ de pages en liste d'attente rendues honnêtes (plus de « sorties listées sur cette page »)",
+    "impact": "Relevé avant (Search Console, 28 j au 03/11) : /randonnee/gr20 77 apparitions, 0 clic, position 28,3 ; requêtes « gr20 en groupe » 13 apparitions (pos. 16,3), « faire le gr20 en groupe » 7 (pos. 15,3)",
+    "lien": "https://www.fitmates.net/randonnee/gr20",
+    "statut": "fait"
+  },
+  {
+    "id": "mesure-gr20",
+    "qui": "Claude",
+    "canal": "Google",
+    "priorite": 2,
+    "action": "Comparer /randonnee/gr20 et les requêtes « gr20 en groupe » au relevé du 03/11 (77 apparitions, 0 clic, position 28,3)",
+    "impact": "Dire si la réécriture « en groupe » a fait bouger la page",
+    "lien": "",
+    "statut": "fait 01/12 : non concluant, Google n'a pas relu la page depuis le 24/10 (réécriture du 03/11 invisible). 06/10-02/11 → 03/11-30/11, hors « fitmates » : 81 → 142 apparitions, 0 → 0 clic, position 30,8 → 39,0 ; « faire le gr20 en groupe » 17,2 → 23,3"
+  },
+  {
+    "id": "remesure-gr20",
+    "qui": "Claude",
+    "canal": "Google",
+    "priorite": 3,
+    "action": "Vérifier si Google a relu /randonnee/gr20 (dernier passage 24/10) ; si oui, comparer 3 semaines après le passage au relevé du 01/12 (142 apparitions, 0 clic, position 39,0)",
+    "impact": "Mesurer enfin la réécriture « en groupe »",
+    "lien": "https://www.fitmates.net/randonnee/gr20",
+    "statut": "prévu 22/12"
+  },
+  {
+    "id": "seo-padel-paris",
+    "qui": "Claude",
+    "canal": "Google",
+    "priorite": 2,
+    "action": "Page /sport/padel/paris : title, description et réponse en tête menés par le prix ; FAQ « padel près de la tour Eiffel » ajoutée",
+    "impact": "Relevé du 03/11 (28 j) : 117 apparitions, 1 clic, position 9,6 : déjà en première page, le clic manque",
+    "lien": "https://www.fitmates.net/sport/padel/paris",
+    "statut": "fait"
+  },
+  {
+    "id": "mesure-padel-paris",
+    "qui": "Claude",
+    "canal": "Google",
+    "priorite": 2,
+    "action": "Comparer /sport/padel/paris et les requêtes de prix au relevé du 03/11 (117 apparitions, 1 clic, position 9,6 ; « padel paris prix » 9 apparitions pos. 8,2)",
+    "impact": "Dire si mener par le prix fait cliquer",
+    "lien": "",
+    "statut": "fait 01/12 : trop tôt pour conclure, Google a relu la page le 17/11 et le 25/11. 06/10-02/11 → 03/11-30/11, hors « fitmates » : 35 → 81 apparitions, 0 → 0 clic, position 15,5 → 17,7"
+  },
+  {
+    "id": "remesure-padel-paris",
+    "qui": "Claude",
+    "canal": "Google",
+    "priorite": 3,
+    "action": "Comparer /sport/padel/paris sur 17/11-14/12 (version réécrite indexée) au relevé du 01/12 (81 apparitions, 0 clic, position 17,7) ; requêtes « padel paris prix » et « prix padel paris »",
+    "impact": "Dire si mener par le prix fait cliquer",
+    "lien": "https://www.fitmates.net/sport/padel/paris",
+    "statut": "prévu 15/12"
+  },
+  {
+    "id": "seo-marcher-maigrir",
+    "qui": "Claude",
+    "canal": "Google",
+    "priorite": 3,
+    "action": "Page /perdre-du-poids-en-marchant : réponse sourcée en tête pour « combien de temps de marche pour maigrir » / « combien de temps marcher pour perdre du poids », title et description à l'avenant ; garder l'angle « marcher à plusieurs pour tenir »",
+    "impact": "Relevé du 03/11 (28 j) : 48 apparitions, 0 clic, position 16,1 ; les deux requêtes : 17 apparitions, position 10 à 15",
+    "lien": "https://www.fitmates.net/perdre-du-poids-en-marchant",
+    "statut": "fait"
+  },
+  {
+    "id": "mesure-marcher-maigrir",
+    "qui": "Claude",
+    "canal": "Google",
+    "priorite": 3,
+    "action": "Comparer /perdre-du-poids-en-marchant au relevé du 03/11 (48 apparitions, 0 clic, position 16,1)",
+    "impact": "Dire si la réponse directe fait cliquer",
+    "lien": "",
+    "statut": "fait 01/12 : non concluant, Google n'a pas relu la page depuis le 26/10. 06/10-02/11 → 03/11-30/11, hors « fitmates » : 37 → 5 apparitions, 0 clic, position 24,3 → 20,2 ; la chute précède toute prise en compte de la réécriture"
+  },
+  {
+    "id": "remesure-marcher-maigrir",
+    "qui": "Claude",
+    "canal": "Google",
+    "priorite": 3,
+    "action": "Vérifier si Google a relu /perdre-du-poids-en-marchant (dernier passage 26/10) ; si oui, comparer 3 semaines après au relevé du 01/12 (5 apparitions, 0 clic, position 20,2)",
+    "impact": "Mesurer la réécriture « réponse directe »",
+    "lien": "https://www.fitmates.net/perdre-du-poids-en-marchant",
+    "statut": "prévu 22/12"
+  },
+  {
+    "id": "seo-strava-ou-fitmates",
+    "qui": "Claude",
+    "canal": "Google",
+    "priorite": 3,
+    "action": "Page /strava-ou-fitmates : title, description et réponse en tête pour qui cherche « strava » et veut des partenaires (deux familles : mesurer ses performances / faire ensemble), cohérent avec le comparatif en attente",
+    "impact": "Relevé du 03/11 (28 j) : 39 apparitions, 0 clic, position 12,3 ; « strava » 22 apparitions, position 11,5",
+    "lien": "https://www.fitmates.net/strava-ou-fitmates",
+    "statut": "fait"
+  },
+  {
+    "id": "mesure-strava-ou-fitmates",
+    "qui": "Claude",
+    "canal": "Google",
+    "priorite": 3,
+    "action": "Comparer /strava-ou-fitmates au relevé du 03/11 (39 apparitions, 0 clic, position 12,3)",
+    "impact": "Dire si le title en question fait cliquer",
+    "lien": "",
+    "statut": "fait 02/12 : non concluant, Google n'a pas relu la page depuis le 29/10. Hors « fitmates » : 30 → 0 apparitions (position 13,6), page toujours indexée et en ligne ; la chute ne vient pas de la réécriture, invisible pour Google. Remesure liée à remesure-pages-non-relues"
+  },
+  {
+    "id": "seo-se-faire-des-amis",
+    "qui": "Claude",
+    "canal": "Google",
+    "priorite": 3,
+    "action": "Page /comment-se-faire-des-amis : la remonter de la position 30 (réponse directe en tête, section « adulte, après 30 ans, en arrivant dans une ville », sources) ; c'est le cœur de l'impact Fitmates (rencontrer, ne plus faire de sport seul)",
+    "impact": "Relevé du 03/11 (28 j) : 43 apparitions, 0 clic, position 30,3 ; « comment se faire des amis » 8 apparitions pos. 28,5, « … adulte » 5 pos. 39,8",
+    "lien": "https://www.fitmates.net/comment-se-faire-des-amis",
+    "statut": "fait"
+  },
+  {
+    "id": "mesure-se-faire-des-amis",
+    "qui": "Claude",
+    "canal": "Google",
+    "priorite": 3,
+    "action": "Comparer /comment-se-faire-des-amis au relevé du 03/11 (43 apparitions, 0 clic, position 30,3)",
+    "impact": "Dire si la section « nouvelle ville » fait remonter la page",
+    "lien": "",
+    "statut": "fait 02/12 : non concluant, Google n'a pas relu la page depuis le 26/10. Hors « fitmates » : 44 → 60 apparitions, 0 clic, position 43,1 → 56,8"
+  },
+  {
+    "id": "maillage-rando-idf",
+    "qui": "Claude",
+    "canal": "Google",
+    "priorite": 2,
+    "action": "Ajouter des liens internes vers /randonnees-week-end-ile-de-france (la page qui convertit le mieux) depuis les pages d'intention (amis, rencontrer du monde, se sentir seul, marcher pour maigrir) ; vérifier que le composant IntentPage permet un lien en fin de section",
+    "impact": "GA4 au 03/11 (28 j) : /randonnees-week-end-ile-de-france 8 sessions, 5 conversions ; pages d'intention : 0 à 1 conversion",
+    "lien": "",
+    "statut": "fait"
+  },
+  {
+    "id": "mesure-maillage-rando-idf",
+    "qui": "Claude",
+    "canal": "Google",
+    "priorite": 2,
+    "action": "GA4 : comparer les conversions de /randonnees-week-end-ile-de-france et des 4 pages d'intention au relevé du 03/11 (8 sessions / 5 conversions ; pages d'intention 0 conversion)",
+    "impact": "Dire si les liens internes amènent des visiteurs qui convertissent",
+    "lien": "",
+    "statut": "fait 02/12 : /randonnees-week-end-ile-de-france 8 sessions d'entrée → 8, conversions 5 → 8 (06/10-02/11 contre 03/11-30/11) ; pages d'intention en entrée 10 sessions / 0 conversion → 10 / 1 (rencontrer du monde 3 → 9 sessions) ; vues de la page rando 17 → 16, donc les liens internes n'apportent pas de trafic mesurable vers elle. Maillage gardé (coût nul), pas d'effet démontré"
+  },
+  {
+    "id": "remesure-pages-non-relues",
+    "qui": "Claude",
+    "canal": "Google",
+    "priorite": 2,
+    "action": "Chaque lundi, vérifier par l'inspection d'URL si Google a relu /strava-ou-fitmates, /comment-se-faire-des-amis, /activites-pour-rencontrer-du-monde, /se-sentir-seul, /perdre-du-poids-en-marchant, /randonnee/gr20, /sport/randonnee/yvelines ; planifier la mesure 3 semaines après chaque passage (relevés du 01-02/12 comme base)",
+    "impact": "Ne mesurer que des réécritures que Google a vues",
+    "lien": "",
+    "statut": "prévu 07/12"
+  },
+  {
+    "id": "seo-bloc-bleau",
+    "qui": "Claude",
+    "canal": "Google",
+    "priorite": 2,
+    "action": "Page /escalade/fontainebleau : capter « bloc bleau 77 » (title, réponse en tête, section secteurs de bloc et accès), en restant honnête (escalade en liste d'attente) et en citant les sources (ONF, Bleau.info)",
+    "impact": "Relevé du 03/11 (28 j) : page 148 apparitions, 4 clics, position 28 ; « bloc bleau 77 » 88 apparitions, 0 clic, position 42,9 : la plus grosse requête hors marque · 05/11 : pas de réécriture. La page vise déjà « bloc à Bleau (77) » (title, h1, réponse) et progresse : 8 clics, 180 apparitions, position 27,1 au 05/11 (contre 4 / 148 / 28). Sur « bloc bleau 77 », les résultats sont des topos (bleau.info, 27crags, Mountain Project) : la position 43 tient à l'autorité, pas au texte. Carte de l'ONF inchangée (mise à jour du 1er septembre 2026), revérification le 29/11",
+    "lien": "https://www.fitmates.net/escalade/fontainebleau",
+    "statut": "fait"
+  },
+  {
+    "id": "seo-padel-lyon",
+    "qui": "Claude",
+    "canal": "Google",
+    "priorite": 3,
+    "action": "Page /padel/lyon : title et réponse en tête sur « padel lyon », « club padel lyon », « terrain padel lyon » (clubs, prix d'un terrain, sources), liste d'attente honnête",
+    "impact": "Relevé du 03/11 (28 j) : 99 apparitions, 0 clic, position 46,6 ; « club padel lyon » 17 apparitions pos. 72 · 05/11 : pas de réécriture. La page vise déjà ces requêtes (title « Padel Lyon : 7 clubs, pistes, prix »), mais elle est en position 47 à 79 : l'écart tient à la concurrence locale (clubs, Google Maps), pas au texte. Le padel est en liste d'attente, donc peu de valeur à court terme",
+    "lien": "https://www.fitmates.net/padel/lyon",
+    "statut": "fait"
+  },
+  {
+    "id": "valider-sorties-semaine-2026-11-05",
+    "qui": "Driss",
+    "canal": "Réseaux sociaux",
+    "priorite": 2,
+    "action": "Valider (ou non) le post Instagram « Sorties de la semaine » du 05/11 : 2 randonnées dimanche 8 novembre",
+    "impact": "Rendez-vous hebdomadaire qui montre une communauté réelle ; rien n'est publié sans ton « ok »",
     "lien": "https://github.com/dlahlou/fitmate-marketing/blob/main/canaux/social/hebdo/2026-11-05/semaine.png",
-    "libelle_lien": "Voir le visuel ↗"
-   },
-   {
-    "texte": "Lis la légende.",
-    "lien": "https://github.com/dlahlou/fitmate-marketing/blob/main/canaux/social/hebdo/2026-11-05/legende.txt",
-    "libelle_lien": "Lire la légende ↗"
-   },
-   {
-    "texte": "Réponds à Claude « ok sorties semaine » pour qu'il le publie, ou dis ce qu'il faut changer. Sans réponse samedi, le post est périmé et n'est pas publié.",
-    "lien": "https://claude.ai/code",
-    "libelle_lien": "Répondre à Claude ↗"
-   }
-  ]
- },
- {
-  "id": "seo-organiser-rando",
-  "qui": "Claude",
-  "canal": "Google",
-  "priorite": 3,
-  "action": "Page /organiser/groupe-randonnee : réponse en tête pour « comment organiser une randonnée pédestre », lien vers le guide pratique /organiser/guide-pratique-randonnee, title à l'avenant",
-  "impact": "Relevé du 03/11 (28 j) : 29 apparitions, 0 clic, position 21,5 ; « comment organiser une randonnée pédestre » 6 apparitions, position 32,7",
-  "lien": "https://www.fitmates.net/organiser/groupe-randonnee",
-  "statut": "fait"
- },
- {
-  "id": "mesure-organiser-rando",
-  "qui": "Claude",
-  "canal": "Google",
-  "priorite": 3,
-  "action": "Comparer /organiser/groupe-randonnee au relevé du 03/11 (29 apparitions, 0 clic, position 21,5)",
-  "impact": "Dire si la réponse directe fait cliquer des organisateurs",
-  "lien": "",
-  "statut": "fait 03/12 : progrès de position, pas encore de clic. Hors « fitmates » : 06/10-02/11 10 apparitions, position 29,1 → 03/11-30/11 21 apparitions, position 21,1 ; depuis le passage de Google du 24/11 (24/11-01/12) 20 apparitions, position 17,6 ; « comment organiser une randonnée pédestre » 33,6 → 18,2. 0 clic, 0 session d'entrée GA4"
- },
- {
-  "id": "remesure-organiser-rando",
-  "qui": "Claude",
-  "canal": "Google",
-  "priorite": 3,
-  "action": "Comparer /organiser/groupe-randonnee sur 24/11-14/12 au relevé du 03/12 (position 17,6 ; « comment organiser une randonnée pédestre » 18,2 ; 0 clic)",
-  "impact": "Voir si la page passe en première page et obtient ses premiers clics",
-  "lien": "https://www.fitmates.net/organiser/groupe-randonnee",
-  "statut": "prévu 15/12"
- },
- {
-  "id": "chiffre-club-association",
-  "qui": "Claude",
-  "canal": "Site",
-  "priorite": 2,
-  "action": "Page /organiser/club-association : sourcer ou retirer « 7 sportifs réguliers sur 10 pratiquent hors club » et « clubs saturés par l'effet des Jeux » (règle : aucun chiffre non sourcé)",
-  "impact": "Honnêteté des textes publics",
-  "lien": "https://www.fitmates.net/organiser/club-association",
-  "statut": "fait"
- },
- {
-  "id": "seo-rencontrer-du-monde",
-  "qui": "Claude",
-  "canal": "Google",
-  "priorite": 2,
-  "action": "Page /activites-pour-rencontrer-du-monde : déjà en position 6,5 mais 1 clic sur 41 apparitions → title et description plus concrets (liste d'activités, angle « se revoir »)",
-  "impact": "Relevé du 03/11 (28 j) : 41 apparitions, 1 clic, position 6,5",
-  "lien": "https://www.fitmates.net/activites-pour-rencontrer-du-monde",
-  "statut": "fait"
- },
- {
-  "id": "audit-chiffres-site",
-  "qui": "Claude",
-  "canal": "Site",
-  "priorite": 2,
-  "action": "Passer tous les textes publics du site (src/data, pages, llms.txt) à la recherche de chiffres sans source citée ; sourcer ou retirer",
-  "impact": "Honnêteté : la page clubs et associations en contenait encore un au 05/11",
-  "lien": "",
-  "statut": "fait"
- },
- {
-  "id": "mesure-rencontrer-du-monde",
-  "qui": "Claude",
-  "canal": "Google",
-  "priorite": 3,
-  "action": "Comparer /activites-pour-rencontrer-du-monde au relevé du 03/11 (41 apparitions, 1 clic, position 6,5)",
-  "impact": "Dire si le title concret fait cliquer",
-  "lien": "",
-  "statut": "fait 04/12 : non concluant, Google n'a pas relu la page depuis le 26/10. Hors « fitmates » : 6 → 0 apparitions Google ; GA4 sessions d'entrée 3 → 9, conversions 0 → 1 (06/10-02/11 contre 03/11-30/11), venues d'ailleurs que la recherche Google. Suivi dans remesure-pages-non-relues"
- },
- {
-  "id": "source-retention-pitch",
-  "qui": "Claude",
-  "canal": "Site",
-  "priorite": 2,
-  "action": "Page /pitch : vérifier que la source citée (PubMed 12473421) dit bien « 84 % de rétention en groupe, 63 % en solo, 42 % d'abandon en salle à 6 mois » ; sinon reformuler ou retirer",
-  "impact": "Honnêteté : chiffre très repris, attribution à confirmer",
-  "lien": "https://www.fitmates.net/pitch",
-  "statut": "fait"
- },
- {
-  "id": "post-sorties-hebdo-perime",
-  "qui": "Claude",
-  "canal": "Réseaux sociaux",
-  "priorite": 3,
-  "action": "Script du post hebdo : doublons retirés automatiquement, « 18km » → « 18 km », légende sans URL (non cliquables sur Instagram) et ouverte sur l'impact ; préparer le post du 12/11 dès le mercredi 11 au soir",
-  "impact": "Le rendez-vous hebdo ne sert que s'il est validé à temps",
-  "lien": "",
-  "statut": "fait"
- },
- {
-  "id": "seo-rando-departements",
-  "qui": "Claude",
-  "canal": "Google",
-  "priorite": 2,
-  "action": "Pages /sport/randonnee/<département> d'Île-de-France : title « itinéraires, groupes et sorties », description par lieux ouverts, prépositions corrigées",
-  "impact": "Relevé avant (28 j au 07/11) : seine-et-marne 36 apparitions, 1 clic, position 15,1 ; « randonnée seine et marne » 16 apparitions, pos. 22,2",
-  "lien": "https://www.fitmates.net/sport/randonnee/seine-et-marne",
-  "statut": "fait"
- },
- {
-  "id": "mesure-rando-departements",
-  "qui": "Claude",
-  "canal": "Google",
-  "priorite": 2,
-  "action": "Comparer les 8 pages /sport/randonnee/<département> au relevé du 07/11 (seine-et-marne : 36 apparitions, 1 clic, position 15,1)",
-  "impact": "Zone ouverte : chaque clic peut devenir une inscription",
-  "lien": "",
-  "statut": "fait 05/12 : 8 pages, hors « fitmates », 11/10-07/11 → 08/11-04/12 : 61 → 82 apparitions, 1 → 1 clic. Seine-et-Marne 29 → 31 apparitions, position 19,4 → 15,0 (relue le 29/11) ; Essonne 9 → 16 (17,9 → 32,1, relue le 23/11) ; Yvelines 6 → 14, 1 clic ; Val-de-Marne 11 → 14 ; Hauts-de-Seine et Seine-Saint-Denis 6 → 0. Val-d'Oise « détectée, non indexée » (jamais explorée) malgré sitemap et liens internes. Seules Seine-et-Marne et Essonne relues depuis la réécriture : conclusion le 22/12"
- },
- {
-  "id": "seo-calanques-escalade",
-  "qui": "Claude",
-  "canal": "Google",
-  "priorite": 3,
-  "action": "Page /escalade/calanques : 76 apparitions, 3 clics, position 13,7 → regarder les requêtes et rapprocher title / réponse de l'intention (liste d'attente honnête)",
-  "impact": "Relevé du 07/11 (28 j) · 08/11 : pas de réécriture. La page vise déjà « escalade Calanques » (title, réponse sourcée) ; les requêtes sont à 9 apparitions au plus, en position 33 à 48 (topos et sites spécialisés devant) : rien à gagner sur le texte",
-  "lien": "https://www.fitmates.net/escalade/calanques",
-  "statut": "fait"
- },
- {
-  "id": "bilan-seo-hebdo",
-  "qui": "Claude",
-  "canal": "Google",
-  "priorite": 2,
-  "action": "Lundi 16/11 : premier point d'étape sur les pages réécrites du 03 au 07/11 (GR20, padel Paris, marcher pour maigrir, Strava, amis, rencontrer du monde, organiser, départements rando) : apparitions, clics, position, sans conclure avant 3 semaines",
-  "impact": "Repérer tôt une page qui chute après réécriture",
-  "lien": "",
-  "statut": "fait"
- },
- {
-  "id": "valider-sorties-semaine-2026-11-12",
-  "qui": "Driss",
-  "canal": "Réseaux sociaux",
-  "priorite": 2,
-  "action": "Valider (ou non) le post Instagram « Sorties de la semaine » du 12/11 : 4 randonnées les 14 et 15 novembre (mis à jour le 11/11)",
-  "impact": "Rendez-vous hebdomadaire qui montre une communauté réelle ; rien n'est publié sans ton « ok »",
-  "lien": "https://github.com/dlahlou/fitmate-marketing/blob/main/canaux/social/hebdo/2026-11-12/semaine.png",
-  "statut": "écarté : décision de Driss du 11/11 (focus recherche organique)",
-  "duree": "2 min",
-  "etapes": [
-   {
-    "texte": "Regarde le visuel.",
+    "statut": "écarté : périmé (sorties du 08/11)",
+    "duree": "2 min",
+    "etapes": [
+      {
+        "texte": "Regarde le visuel.",
+        "lien": "https://github.com/dlahlou/fitmate-marketing/blob/main/canaux/social/hebdo/2026-11-05/semaine.png",
+        "libelle_lien": "Voir le visuel ↗"
+      },
+      {
+        "texte": "Lis la légende.",
+        "lien": "https://github.com/dlahlou/fitmate-marketing/blob/main/canaux/social/hebdo/2026-11-05/legende.txt",
+        "libelle_lien": "Lire la légende ↗"
+      },
+      {
+        "texte": "Réponds à Claude « ok sorties semaine » pour qu'il le publie, ou dis ce qu'il faut changer. Sans réponse samedi, le post est périmé et n'est pas publié.",
+        "lien": "https://claude.ai/code",
+        "libelle_lien": "Répondre à Claude ↗"
+      }
+    ]
+  },
+  {
+    "id": "seo-organiser-rando",
+    "qui": "Claude",
+    "canal": "Google",
+    "priorite": 3,
+    "action": "Page /organiser/groupe-randonnee : réponse en tête pour « comment organiser une randonnée pédestre », lien vers le guide pratique /organiser/guide-pratique-randonnee, title à l'avenant",
+    "impact": "Relevé du 03/11 (28 j) : 29 apparitions, 0 clic, position 21,5 ; « comment organiser une randonnée pédestre » 6 apparitions, position 32,7",
+    "lien": "https://www.fitmates.net/organiser/groupe-randonnee",
+    "statut": "fait"
+  },
+  {
+    "id": "mesure-organiser-rando",
+    "qui": "Claude",
+    "canal": "Google",
+    "priorite": 3,
+    "action": "Comparer /organiser/groupe-randonnee au relevé du 03/11 (29 apparitions, 0 clic, position 21,5)",
+    "impact": "Dire si la réponse directe fait cliquer des organisateurs",
+    "lien": "",
+    "statut": "fait 03/12 : progrès de position, pas encore de clic. Hors « fitmates » : 06/10-02/11 10 apparitions, position 29,1 → 03/11-30/11 21 apparitions, position 21,1 ; depuis le passage de Google du 24/11 (24/11-01/12) 20 apparitions, position 17,6 ; « comment organiser une randonnée pédestre » 33,6 → 18,2. 0 clic, 0 session d'entrée GA4"
+  },
+  {
+    "id": "remesure-organiser-rando",
+    "qui": "Claude",
+    "canal": "Google",
+    "priorite": 3,
+    "action": "Comparer /organiser/groupe-randonnee sur 24/11-14/12 au relevé du 03/12 (position 17,6 ; « comment organiser une randonnée pédestre » 18,2 ; 0 clic)",
+    "impact": "Voir si la page passe en première page et obtient ses premiers clics",
+    "lien": "https://www.fitmates.net/organiser/groupe-randonnee",
+    "statut": "prévu 15/12"
+  },
+  {
+    "id": "chiffre-club-association",
+    "qui": "Claude",
+    "canal": "Site",
+    "priorite": 2,
+    "action": "Page /organiser/club-association : sourcer ou retirer « 7 sportifs réguliers sur 10 pratiquent hors club » et « clubs saturés par l'effet des Jeux » (règle : aucun chiffre non sourcé)",
+    "impact": "Honnêteté des textes publics",
+    "lien": "https://www.fitmates.net/organiser/club-association",
+    "statut": "fait"
+  },
+  {
+    "id": "seo-rencontrer-du-monde",
+    "qui": "Claude",
+    "canal": "Google",
+    "priorite": 2,
+    "action": "Page /activites-pour-rencontrer-du-monde : déjà en position 6,5 mais 1 clic sur 41 apparitions → title et description plus concrets (liste d'activités, angle « se revoir »)",
+    "impact": "Relevé du 03/11 (28 j) : 41 apparitions, 1 clic, position 6,5",
+    "lien": "https://www.fitmates.net/activites-pour-rencontrer-du-monde",
+    "statut": "fait"
+  },
+  {
+    "id": "audit-chiffres-site",
+    "qui": "Claude",
+    "canal": "Site",
+    "priorite": 2,
+    "action": "Passer tous les textes publics du site (src/data, pages, llms.txt) à la recherche de chiffres sans source citée ; sourcer ou retirer",
+    "impact": "Honnêteté : la page clubs et associations en contenait encore un au 05/11",
+    "lien": "",
+    "statut": "fait"
+  },
+  {
+    "id": "mesure-rencontrer-du-monde",
+    "qui": "Claude",
+    "canal": "Google",
+    "priorite": 3,
+    "action": "Comparer /activites-pour-rencontrer-du-monde au relevé du 03/11 (41 apparitions, 1 clic, position 6,5)",
+    "impact": "Dire si le title concret fait cliquer",
+    "lien": "",
+    "statut": "fait 04/12 : non concluant, Google n'a pas relu la page depuis le 26/10. Hors « fitmates » : 6 → 0 apparitions Google ; GA4 sessions d'entrée 3 → 9, conversions 0 → 1 (06/10-02/11 contre 03/11-30/11), venues d'ailleurs que la recherche Google. Suivi dans remesure-pages-non-relues"
+  },
+  {
+    "id": "source-retention-pitch",
+    "qui": "Claude",
+    "canal": "Site",
+    "priorite": 2,
+    "action": "Page /pitch : vérifier que la source citée (PubMed 12473421) dit bien « 84 % de rétention en groupe, 63 % en solo, 42 % d'abandon en salle à 6 mois » ; sinon reformuler ou retirer",
+    "impact": "Honnêteté : chiffre très repris, attribution à confirmer",
+    "lien": "https://www.fitmates.net/pitch",
+    "statut": "fait"
+  },
+  {
+    "id": "post-sorties-hebdo-perime",
+    "qui": "Claude",
+    "canal": "Réseaux sociaux",
+    "priorite": 3,
+    "action": "Script du post hebdo : doublons retirés automatiquement, « 18km » → « 18 km », légende sans URL (non cliquables sur Instagram) et ouverte sur l'impact ; préparer le post du 12/11 dès le mercredi 11 au soir",
+    "impact": "Le rendez-vous hebdo ne sert que s'il est validé à temps",
+    "lien": "",
+    "statut": "fait"
+  },
+  {
+    "id": "seo-rando-departements",
+    "qui": "Claude",
+    "canal": "Google",
+    "priorite": 2,
+    "action": "Pages /sport/randonnee/<département> d'Île-de-France : title « itinéraires, groupes et sorties », description par lieux ouverts, prépositions corrigées",
+    "impact": "Relevé avant (28 j au 07/11) : seine-et-marne 36 apparitions, 1 clic, position 15,1 ; « randonnée seine et marne » 16 apparitions, pos. 22,2",
+    "lien": "https://www.fitmates.net/sport/randonnee/seine-et-marne",
+    "statut": "fait"
+  },
+  {
+    "id": "mesure-rando-departements",
+    "qui": "Claude",
+    "canal": "Google",
+    "priorite": 2,
+    "action": "Comparer les 8 pages /sport/randonnee/<département> au relevé du 07/11 (seine-et-marne : 36 apparitions, 1 clic, position 15,1)",
+    "impact": "Zone ouverte : chaque clic peut devenir une inscription",
+    "lien": "",
+    "statut": "fait 05/12 : 8 pages, hors « fitmates », 11/10-07/11 → 08/11-04/12 : 61 → 82 apparitions, 1 → 1 clic. Seine-et-Marne 29 → 31 apparitions, position 19,4 → 15,0 (relue le 29/11) ; Essonne 9 → 16 (17,9 → 32,1, relue le 23/11) ; Yvelines 6 → 14, 1 clic ; Val-de-Marne 11 → 14 ; Hauts-de-Seine et Seine-Saint-Denis 6 → 0. Val-d'Oise « détectée, non indexée » (jamais explorée) malgré sitemap et liens internes. Seules Seine-et-Marne et Essonne relues depuis la réécriture : conclusion le 22/12"
+  },
+  {
+    "id": "seo-calanques-escalade",
+    "qui": "Claude",
+    "canal": "Google",
+    "priorite": 3,
+    "action": "Page /escalade/calanques : 76 apparitions, 3 clics, position 13,7 → regarder les requêtes et rapprocher title / réponse de l'intention (liste d'attente honnête)",
+    "impact": "Relevé du 07/11 (28 j) · 08/11 : pas de réécriture. La page vise déjà « escalade Calanques » (title, réponse sourcée) ; les requêtes sont à 9 apparitions au plus, en position 33 à 48 (topos et sites spécialisés devant) : rien à gagner sur le texte",
+    "lien": "https://www.fitmates.net/escalade/calanques",
+    "statut": "fait"
+  },
+  {
+    "id": "bilan-seo-hebdo",
+    "qui": "Claude",
+    "canal": "Google",
+    "priorite": 2,
+    "action": "Lundi 16/11 : premier point d'étape sur les pages réécrites du 03 au 07/11 (GR20, padel Paris, marcher pour maigrir, Strava, amis, rencontrer du monde, organiser, départements rando) : apparitions, clics, position, sans conclure avant 3 semaines",
+    "impact": "Repérer tôt une page qui chute après réécriture",
+    "lien": "",
+    "statut": "fait"
+  },
+  {
+    "id": "valider-sorties-semaine-2026-11-12",
+    "qui": "Driss",
+    "canal": "Réseaux sociaux",
+    "priorite": 2,
+    "action": "Valider (ou non) le post Instagram « Sorties de la semaine » du 12/11 : 4 randonnées les 14 et 15 novembre (mis à jour le 11/11)",
+    "impact": "Rendez-vous hebdomadaire qui montre une communauté réelle ; rien n'est publié sans ton « ok »",
     "lien": "https://github.com/dlahlou/fitmate-marketing/blob/main/canaux/social/hebdo/2026-11-12/semaine.png",
-    "libelle_lien": "Voir le visuel ↗"
-   },
-   {
-    "texte": "Lis la légende.",
-    "lien": "https://github.com/dlahlou/fitmate-marketing/blob/main/canaux/social/hebdo/2026-11-12/legende.txt",
-    "libelle_lien": "Lire la légende ↗"
-   },
-   {
-    "texte": "Réponds à Claude « ok sorties semaine » pour qu'il le publie jeudi, ou dis ce qu'il faut changer. Sans réponse vendredi soir, le post est périmé.",
-    "lien": "https://claude.ai/code",
-    "libelle_lien": "Répondre à Claude ↗"
-   }
-  ]
- },
- {
-  "id": "seo-boucle",
-  "qui": "Claude",
-  "canal": "Google",
-  "priorite": 1,
-  "action": "À chaque passage : lire Search Console, GA4 et Bing (cockpit/data), choisir la page qui a le plus d'apparitions avec un clic faible ou une position 5 à 20, la réécrire (title, description, réponse en tête, maillage), mettre en ligne, noter le relevé avant et la date de mesure",
-  "impact": "Décision de Driss du 11/11 : améliorer en continu le classement Google et Bing (base de ChatGPT) d'après les chiffres · 11/11 : pages /organiser, /sports, /evenements examinées : elles n'apparaissent que sur la requête « fitmates » (liens annexes), rien à réécrire · 12/11 : pages candidates sans requêtes exploitables (volumes masqués ou concurrence locale) ; levier technique traité à la place (polices)",
-  "lien": "",
-  "statut": "à faire"
- },
- {
-  "id": "retirer-spam-google",
-  "qui": "Driss",
-  "canal": "Google",
-  "priorite": 1,
-  "action": "Demander à Google de retirer deux adresses de spam indexées sous fitmates.net (l'une s'affiche sur la recherche « fitmates »)",
-  "impact": "Image de marque : une page « xxx … » apparaît sur la requête de la marque (35 apparitions en 90 jours). Le site répond déjà 410 ; le retrait manuel évite d'attendre le prochain passage de Google",
-  "lien": "https://search.google.com/search-console/removals",
-  "statut": "à faire",
-  "duree": "3 min",
-  "etapes": [
-   {
-    "texte": "Search Console → Suppressions → Nouvelle demande → « Supprimer toutes les URL commençant par ce préfixe » : https://www.fitmates.net/cs/",
+    "statut": "écarté : décision de Driss du 11/11 (focus recherche organique)",
+    "duree": "2 min",
+    "etapes": [
+      {
+        "texte": "Regarde le visuel.",
+        "lien": "https://github.com/dlahlou/fitmate-marketing/blob/main/canaux/social/hebdo/2026-11-12/semaine.png",
+        "libelle_lien": "Voir le visuel ↗"
+      },
+      {
+        "texte": "Lis la légende.",
+        "lien": "https://github.com/dlahlou/fitmate-marketing/blob/main/canaux/social/hebdo/2026-11-12/legende.txt",
+        "libelle_lien": "Lire la légende ↗"
+      },
+      {
+        "texte": "Réponds à Claude « ok sorties semaine » pour qu'il le publie jeudi, ou dis ce qu'il faut changer. Sans réponse vendredi soir, le post est périmé.",
+        "lien": "https://claude.ai/code",
+        "libelle_lien": "Répondre à Claude ↗"
+      }
+    ]
+  },
+  {
+    "id": "seo-boucle",
+    "qui": "Claude",
+    "canal": "Google",
+    "priorite": 1,
+    "action": "À chaque passage : lire Search Console, GA4 et Bing (cockpit/data), choisir la page qui a le plus d'apparitions avec un clic faible ou une position 5 à 20, la réécrire (title, description, réponse en tête, maillage), mettre en ligne, noter le relevé avant et la date de mesure",
+    "impact": "Décision de Driss du 11/11 : améliorer en continu le classement Google et Bing (base de ChatGPT) d'après les chiffres · 11/11 : pages /organiser, /sports, /evenements examinées : elles n'apparaissent que sur la requête « fitmates » (liens annexes), rien à réécrire · 12/11 : pages candidates sans requêtes exploitables (volumes masqués ou concurrence locale) ; levier technique traité à la place (polices)",
+    "lien": "",
+    "statut": "à faire"
+  },
+  {
+    "id": "retirer-spam-google",
+    "qui": "Driss",
+    "canal": "Google",
+    "priorite": 1,
+    "action": "Demander à Google de retirer deux adresses de spam indexées sous fitmates.net (l'une s'affiche sur la recherche « fitmates »)",
+    "impact": "Image de marque : une page « xxx … » apparaît sur la requête de la marque (35 apparitions en 90 jours). Le site répond déjà 410 ; le retrait manuel évite d'attendre le prochain passage de Google",
     "lien": "https://search.google.com/search-console/removals",
-    "libelle_lien": "Ouvrir Suppressions ↗"
-   },
-   {
-    "texte": "Recommencer avec le préfixe https://www.fitmates.net/tom/",
-    "lien": "https://search.google.com/search-console/removals",
-    "libelle_lien": "Ouvrir Suppressions ↗"
-   }
-  ]
- },
- {
-  "id": "mesure-spam-retire",
-  "qui": "Claude",
-  "canal": "Google",
-  "priorite": 1,
-  "action": "Vérifier (inspection d'URL et requête « fitmates ») que /cs/news/… et /tom/mad/… ne sont plus indexées",
-  "impact": "Relevé du 11/11 : /cs/news/… indexée (dernier passage Google le 04/10), 35 apparitions en 90 jours · 18/11 : toujours indexée (dernier passage de Google le 04/10, il n'a pas encore vu le 410) ; aucune apparition depuis le 08/11 · 25/11 : toujours dans l'index (Google pas repassé depuis le 04/10) mais 0 apparition depuis le 08/11 : plus visible. Le retrait manuel (action Driss) reste ouvert",
-  "lien": "",
-  "statut": "fait"
- },
- {
-  "id": "seo-vitesse-js",
-  "qui": "Claude",
-  "canal": "Google",
-  "priorite": 1,
-  "action": "Vitesse mobile : découper le JavaScript du site (pages chargées à la demande, React.lazy) pour réduire le bundle de 760 Ko ; l'élément LCP (paragraphe du hero) attend l'hydratation : 2,3 s de « render delay » sur 2,9 s",
-  "impact": "Lighthouse mobile local au 12/11 : FCP 2,0 s, LCP 2,9 à 3,1 s, CLS 0. Objectif : LCP < 2,5 s (seuil « bon » de Google) · 12/11 : mesuré avant d'agir. Avec un vrai bridage réseau mobile (Lighthouse « devtools »), la page avec JavaScript affiche son plus grand élément en 2,7 s, sans JavaScript en 2,4 s : le JavaScript ne coûte que 0,3 s, aucune erreur d'hydratation. L'écart de la mesure simulée vient du modèle de Lighthouse. Découpage abandonné : gain faible, risque élevé (le prérendu ne gère pas le chargement différé)",
-  "lien": "",
-  "statut": "fait"
- },
- {
-  "id": "seo-longueurs",
-  "qui": "Claude",
-  "canal": "Google",
-  "priorite": 2,
-  "action": "Raccourcir les title de plus de 70 caractères (39 pages, suffixe « | Fitmates » compris) et les descriptions de plus de 165 (40 pages), en commençant par les pages qui ne sont pas en attente de mesure ; envisager de ne pas ajouter « | Fitmates » quand le title dépasse 60 caractères",
-  "impact": "Audit du 13/11 sur les 108 pages prérendues : aucun title ni description en double, un seul h1 par page, JSON-LD valide partout ; seules les longueurs dépassent (Google tronque) · 16/11 : descriptions des 26 pages sport par département raccourcies (gabarit) ; reste les title et les pages en attente de mesure (après le 05/12) · 16/11 soir : au-delà de 60 caractères, la balise title n'ajoute plus « | Fitmates » ; accueil et guides coach / club raccourcis",
-  "lien": "",
-  "statut": "fait"
- },
- {
-  "id": "apple-contrat",
-  "qui": "Driss",
-  "canal": "Stores",
-  "priorite": 1,
-  "action": "Accepter le contrat Apple en attente (App Store Connect → Business)",
-  "impact": "Depuis le 14/11, Apple bloque l'API App Store Connect (FORBIDDEN.REQUIRED_AGREEMENTS_MISSING_OR_EXPIRED) : plus de statistiques App Store dans le cockpit, et d'autres actions du compte peuvent être bloquées",
-  "lien": "https://appstoreconnect.apple.com/business",
-  "statut": "fait",
-  "duree": "2 min",
-  "etapes": [
-   {
-    "texte": "Ouvre App Store Connect → Business et accepte le contrat ou les conditions mis à jour (titulaire du compte uniquement).",
+    "statut": "à faire",
+    "duree": "3 min",
+    "etapes": [
+      {
+        "texte": "Search Console → Suppressions → Nouvelle demande → « Supprimer toutes les URL commençant par ce préfixe » : https://www.fitmates.net/cs/",
+        "lien": "https://search.google.com/search-console/removals",
+        "libelle_lien": "Ouvrir Suppressions ↗"
+      },
+      {
+        "texte": "Recommencer avec le préfixe https://www.fitmates.net/tom/",
+        "lien": "https://search.google.com/search-console/removals",
+        "libelle_lien": "Ouvrir Suppressions ↗"
+      }
+    ]
+  },
+  {
+    "id": "mesure-spam-retire",
+    "qui": "Claude",
+    "canal": "Google",
+    "priorite": 1,
+    "action": "Vérifier (inspection d'URL et requête « fitmates ») que /cs/news/… et /tom/mad/… ne sont plus indexées",
+    "impact": "Relevé du 11/11 : /cs/news/… indexée (dernier passage Google le 04/10), 35 apparitions en 90 jours · 18/11 : toujours indexée (dernier passage de Google le 04/10, il n'a pas encore vu le 410) ; aucune apparition depuis le 08/11 · 25/11 : toujours dans l'index (Google pas repassé depuis le 04/10) mais 0 apparition depuis le 08/11 : plus visible. Le retrait manuel (action Driss) reste ouvert",
+    "lien": "",
+    "statut": "fait"
+  },
+  {
+    "id": "seo-vitesse-js",
+    "qui": "Claude",
+    "canal": "Google",
+    "priorite": 1,
+    "action": "Vitesse mobile : découper le JavaScript du site (pages chargées à la demande, React.lazy) pour réduire le bundle de 760 Ko ; l'élément LCP (paragraphe du hero) attend l'hydratation : 2,3 s de « render delay » sur 2,9 s",
+    "impact": "Lighthouse mobile local au 12/11 : FCP 2,0 s, LCP 2,9 à 3,1 s, CLS 0. Objectif : LCP < 2,5 s (seuil « bon » de Google) · 12/11 : mesuré avant d'agir. Avec un vrai bridage réseau mobile (Lighthouse « devtools »), la page avec JavaScript affiche son plus grand élément en 2,7 s, sans JavaScript en 2,4 s : le JavaScript ne coûte que 0,3 s, aucune erreur d'hydratation. L'écart de la mesure simulée vient du modèle de Lighthouse. Découpage abandonné : gain faible, risque élevé (le prérendu ne gère pas le chargement différé)",
+    "lien": "",
+    "statut": "fait"
+  },
+  {
+    "id": "seo-longueurs",
+    "qui": "Claude",
+    "canal": "Google",
+    "priorite": 2,
+    "action": "Raccourcir les title de plus de 70 caractères (39 pages, suffixe « | Fitmates » compris) et les descriptions de plus de 165 (40 pages), en commençant par les pages qui ne sont pas en attente de mesure ; envisager de ne pas ajouter « | Fitmates » quand le title dépasse 60 caractères",
+    "impact": "Audit du 13/11 sur les 108 pages prérendues : aucun title ni description en double, un seul h1 par page, JSON-LD valide partout ; seules les longueurs dépassent (Google tronque) · 16/11 : descriptions des 26 pages sport par département raccourcies (gabarit) ; reste les title et les pages en attente de mesure (après le 05/12) · 16/11 soir : au-delà de 60 caractères, la balise title n'ajoute plus « | Fitmates » ; accueil et guides coach / club raccourcis",
+    "lien": "",
+    "statut": "fait"
+  },
+  {
+    "id": "apple-contrat",
+    "qui": "Driss",
+    "canal": "Stores",
+    "priorite": 1,
+    "action": "Accepter le contrat Apple en attente (App Store Connect → Business)",
+    "impact": "Depuis le 14/11, Apple bloque l'API App Store Connect (FORBIDDEN.REQUIRED_AGREEMENTS_MISSING_OR_EXPIRED) : plus de statistiques App Store dans le cockpit, et d'autres actions du compte peuvent être bloquées",
     "lien": "https://appstoreconnect.apple.com/business",
-    "libelle_lien": "Ouvrir Business ↗"
-   }
-  ]
- },
- {
-  "id": "gsc-demander-indexation",
-  "qui": "Driss",
-  "canal": "Google",
-  "priorite": 1,
-  "action": "Search Console → Inspection de l'URL → « Demander une indexation » pour les pages réécrites que Google n'a pas relues (au 01/12) : /perdre-du-poids-en-marchant (26/10), /comment-se-faire-des-amis (26/10), /activites-pour-rencontrer-du-monde (26/10), /se-sentir-seul (26/10), /strava-ou-fitmates (29/10), /randonnee/gr20 (24/10), /sport/randonnee/yvelines (20/10), /padel/bordeaux (24/11, réécrite le 27/11), /sport/randonnee/val-d-oise (jamais explorée). Déjà relues : padel Paris, randonnées du week-end, organiser un groupe de rando, Seine-et-Marne",
-  "impact": "Google voit encore les anciennes versions : les réécritures du 03 au 08/11 ne peuvent pas jouer tant qu'il ne repasse pas. Le compte de service n'a que la lecture, la demande doit venir de toi",
-  "lien": "https://search.google.com/search-console/inspect?resource_id=sc-domain%3Afitmates.net",
-  "statut": "à faire",
-  "duree": "10 min",
-  "etapes": [
-   {
-    "texte": "Search Console → Sitemaps → renvoyer https://www.fitmates.net/sitemap.xml",
-    "lien": "https://search.google.com/search-console/sitemaps",
-    "libelle_lien": "Ouvrir Sitemaps ↗"
-   },
-   {
-    "texte": "Pour chaque adresse, coller dans la barre « Inspecter une URL » puis « Demander une indexation » : https://www.fitmates.net/randonnees-week-end-ile-de-france, https://www.fitmates.net/sport/randonnee/seine-et-marne, https://www.fitmates.net/perdre-du-poids-en-marchant, https://www.fitmates.net/comment-se-faire-des-amis, https://www.fitmates.net/activites-pour-rencontrer-du-monde, https://www.fitmates.net/se-sentir-seul, https://www.fitmates.net/strava-ou-fitmates, https://www.fitmates.net/randonnee/gr20, https://www.fitmates.net/sport/padel/paris, https://www.fitmates.net/organiser/groupe-randonnee",
-    "lien": "https://search.google.com/search-console",
-    "libelle_lien": "Ouvrir Search Console ↗"
-   }
-  ]
- },
- {
-  "id": "mesure-rambouillet",
-  "qui": "Claude",
-  "canal": "Google",
-  "priorite": 2,
-  "action": "Comparer /randonnee/foret-de-rambouillet au relevé du 16/11 et revérifier l'état des chemins (ONF) ; « randonnée forêt de rambouillet » : 170 recherches par mois",
-  "impact": "Page de la zone ouverte (Yvelines) enrichie de 2 itinéraires officiels",
-  "lien": "https://www.fitmates.net/randonnee/foret-de-rambouillet",
-  "statut": "prévu 14/12"
- },
- {
-  "id": "mesure-padel-bordeaux",
-  "qui": "Claude",
-  "canal": "Google",
-  "priorite": 2,
-  "action": "Comparer /padel/bordeaux au relevé du 27/11 (134 apparitions, 0 clic, position 26,3 ; « padel bordeaux lac » en 11,2) : clics et position sur « padel bordeaux lac », « padel bordeaux lac tarif » et « padel bordeaux »",
-  "impact": "Requêtes Bordeaux Lac à une marche de la première page",
-  "lien": "https://www.fitmates.net/padel/bordeaux",
-  "statut": "prévu 21/12"
- },
- {
-  "id": "seo-rando-paris",
-  "qui": "Claude",
-  "canal": "Google",
-  "priorite": 1,
-  "action": "/sport/randonnee/paris : 42 apparitions, 0 clic, position 6,1 (12-19/11) → regarder les requêtes, enrichir sur le modèle « lieu sourcé » (itinéraires officiels au départ de Paris, gares) et title à l'intention",
-  "impact": "Zone ouverte ; le modèle sourcé a fait passer Fontainebleau de la position 27 à 9 · 21/11 : les 58 apparitions de la page (22/10-19/11) viennent toutes de la requête « fitmates » (lien annexe sous l'accueil), aucune de « randonnée paris » : rien à réécrire",
-  "lien": "https://www.fitmates.net/sport/randonnee/paris",
-  "statut": "écarté : fausse piste"
- }
+    "statut": "fait",
+    "duree": "2 min",
+    "etapes": [
+      {
+        "texte": "Ouvre App Store Connect → Business et accepte le contrat ou les conditions mis à jour (titulaire du compte uniquement).",
+        "lien": "https://appstoreconnect.apple.com/business",
+        "libelle_lien": "Ouvrir Business ↗"
+      }
+    ]
+  },
+  {
+    "id": "gsc-demander-indexation",
+    "qui": "Driss",
+    "canal": "Google",
+    "priorite": 1,
+    "action": "Search Console → Inspection de l'URL → « Demander une indexation » pour les pages réécrites que Google n'a pas relues (au 01/12) : /perdre-du-poids-en-marchant (26/10), /comment-se-faire-des-amis (26/10), /activites-pour-rencontrer-du-monde (26/10), /se-sentir-seul (26/10), /strava-ou-fitmates (29/10), /randonnee/gr20 (24/10), /sport/randonnee/yvelines (20/10), /padel/bordeaux (24/11, réécrite le 27/11), /sport/randonnee/val-d-oise (jamais explorée). Déjà relues : padel Paris, randonnées du week-end, organiser un groupe de rando, Seine-et-Marne",
+    "impact": "Google voit encore les anciennes versions : les réécritures du 03 au 08/11 ne peuvent pas jouer tant qu'il ne repasse pas. Le compte de service n'a que la lecture, la demande doit venir de toi",
+    "lien": "https://search.google.com/search-console/inspect?resource_id=sc-domain%3Afitmates.net",
+    "statut": "à faire",
+    "duree": "10 min",
+    "etapes": [
+      {
+        "texte": "Search Console → Sitemaps → renvoyer https://www.fitmates.net/sitemap.xml",
+        "lien": "https://search.google.com/search-console/sitemaps",
+        "libelle_lien": "Ouvrir Sitemaps ↗"
+      },
+      {
+        "texte": "Pour chaque adresse, coller dans la barre « Inspecter une URL » puis « Demander une indexation » : https://www.fitmates.net/randonnees-week-end-ile-de-france, https://www.fitmates.net/sport/randonnee/seine-et-marne, https://www.fitmates.net/perdre-du-poids-en-marchant, https://www.fitmates.net/comment-se-faire-des-amis, https://www.fitmates.net/activites-pour-rencontrer-du-monde, https://www.fitmates.net/se-sentir-seul, https://www.fitmates.net/strava-ou-fitmates, https://www.fitmates.net/randonnee/gr20, https://www.fitmates.net/sport/padel/paris, https://www.fitmates.net/organiser/groupe-randonnee",
+        "lien": "https://search.google.com/search-console",
+        "libelle_lien": "Ouvrir Search Console ↗"
+      }
+    ]
+  },
+  {
+    "id": "mesure-rambouillet",
+    "qui": "Claude",
+    "canal": "Google",
+    "priorite": 2,
+    "action": "Comparer /randonnee/foret-de-rambouillet au relevé du 16/11 et revérifier l'état des chemins (ONF) ; « randonnée forêt de rambouillet » : 170 recherches par mois",
+    "impact": "Page de la zone ouverte (Yvelines) enrichie de 2 itinéraires officiels",
+    "lien": "https://www.fitmates.net/randonnee/foret-de-rambouillet",
+    "statut": "prévu 14/12"
+  },
+  {
+    "id": "mesure-padel-bordeaux",
+    "qui": "Claude",
+    "canal": "Google",
+    "priorite": 2,
+    "action": "Comparer /padel/bordeaux au relevé du 27/11 (134 apparitions, 0 clic, position 26,3 ; « padel bordeaux lac » en 11,2) : clics et position sur « padel bordeaux lac », « padel bordeaux lac tarif » et « padel bordeaux »",
+    "impact": "Requêtes Bordeaux Lac à une marche de la première page",
+    "lien": "https://www.fitmates.net/padel/bordeaux",
+    "statut": "prévu 21/12"
+  },
+  {
+    "id": "seo-rando-paris",
+    "qui": "Claude",
+    "canal": "Google",
+    "priorite": 1,
+    "action": "/sport/randonnee/paris : 42 apparitions, 0 clic, position 6,1 (12-19/11) → regarder les requêtes, enrichir sur le modèle « lieu sourcé » (itinéraires officiels au départ de Paris, gares) et title à l'intention",
+    "impact": "Zone ouverte ; le modèle sourcé a fait passer Fontainebleau de la position 27 à 9 · 21/11 : les 58 apparitions de la page (22/10-19/11) viennent toutes de la requête « fitmates » (lien annexe sous l'accueil), aucune de « randonnée paris » : rien à réécrire",
+    "lien": "https://www.fitmates.net/sport/randonnee/paris",
+    "statut": "écarté : fausse piste"
+  },
+  {
+    "id": "mesure-applications-sport",
+    "date": "2027-01-03",
+    "action": "Mesurer /applications-sport-a-plusieurs (enrichie le 06/12) contre la référence 06/11-04/12 : clics, impressions sur « application partenaire sport » / « partenaires de sport près de chez soi », position",
+    "statut": "a_faire"
+  }
 ]
