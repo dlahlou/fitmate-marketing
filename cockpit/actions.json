@@ -584,5 +584,10 @@
     "date": "2026-12-07",
     "canal": "seo",
     "action": "Relevé hebdomadaire du 07/12 (28 j glissants) : Search Console 159 clics, 5 678 apparitions (177 et 5 600 au 30/11) ; GA4 recherche organique 157 sessions, 44 conversions (182 et 42) ; assistants IA 34 sessions, 10 conversions (stable). Clics perdus surtout sur /run-clubs-paris (20 → 9) et /reseau-social-sportif (12 → 2) ; accueil 69 → 81. Inspection d'URL : les 7 pages réécrites début novembre toujours pas relues par Google (indexation manuelle par Driss toujours nécessaire) ; comparatif applis relu le 06/12 après mise à jour"
+  },
+  {
+    "date": "2026-12-07",
+    "canal": "seo",
+    "action": "Diagnostic /run-clubs-paris (clics 20 → 9 sur 28 j) : effet de fenêtre (semaine du 02/11 à 11 clics sortie du calcul) et volumes trop faibles pour conclure ; page non modifiée, relue par Google le 03/12. Pas de changement, contrôle au relevé du 14/12"
   }
 ]

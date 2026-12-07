@@ -1504,6 +1504,6 @@
     "action": "/run-clubs-paris : clics 20 → 9 en une semaine (28 j glissants), apparitions 493 → 399. Regarder requêtes et positions semaine par semaine dans Search Console, la date de dernière lecture par Google et les pages concurrentes ; proposer une correction seulement si la cause est sur la page",
     "impact": "Récupérer la 2e page du site en clics",
     "lien": "https://www.fitmates.net/run-clubs-paris",
-    "statut": "à faire"
+    "statut": "fait 07/12 : pas de cause sur la page. Clics par semaine 11 (02/11), 0, 4, 5, 0 (30/11) : la baisse 20 → 9 sur 28 j vient surtout de la semaine du 02/11 sortie de la fenêtre. Volumes par requête très faibles (≤ 18 apparitions/semaine) ; positions instables (7,0 → 19,2 → 8,6 → 14,4 → 43,5 sur 41 apparitions la semaine du 30/11, semaine incomplète). Page inchangée depuis mi-novembre, relue le 03/12. Aucune modification ; revoir la position au relevé du 14/12"
   }
 ]
