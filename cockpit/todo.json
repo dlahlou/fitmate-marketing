@@ -575,7 +575,7 @@
     "action": "Relevé hebdomadaire (scripts.snapshot) chaque lundi, commité dans data/snapshots (dernier : 30/11)",
     "impact": "Base des comparaisons avant/après",
     "lien": "",
-    "statut": "à faire"
+    "statut": "prévu 14/12 (relevé du 07/12 fait)"
   },
   {
     "id": "maillage-hiver",
@@ -1143,7 +1143,7 @@
     "action": "Chaque lundi, vérifier par l'inspection d'URL si Google a relu /strava-ou-fitmates, /comment-se-faire-des-amis, /activites-pour-rencontrer-du-monde, /se-sentir-seul, /perdre-du-poids-en-marchant, /randonnee/gr20, /sport/randonnee/yvelines ; planifier la mesure 3 semaines après chaque passage (relevés du 01-02/12 comme base)",
     "impact": "Ne mesurer que des réécritures que Google a vues",
     "lien": "",
-    "statut": "prévu 07/12"
+    "statut": "prévu 14/12 (07/12 : aucune des 7 pages relue ; dernières lectures 20/10-29/10. /applications-sport-a-plusieurs relue le 06/12 23:40, après sa mise à jour ; /padel/bordeaux relue le 24/11, avant sa réécriture du 27/11 ; /sport/randonnee/val-d-oise toujours « détectée, non indexée »)"
   },
   {
     "id": "seo-bloc-bleau",
@@ -1495,5 +1495,15 @@
     "priorite": 2,
     "impact": "Savoir si le comparatif enrichi fait entrer Fitmates dans les réponses « partenaires de sport près de chez soi »",
     "lien": "https://www.fitmates.net/applications-sport-a-plusieurs"
+  },
+  {
+    "id": "diagnostic-run-clubs-paris",
+    "qui": "Claude",
+    "canal": "Google",
+    "priorite": 2,
+    "action": "/run-clubs-paris : clics 20 → 9 en une semaine (28 j glissants), apparitions 493 → 399. Regarder requêtes et positions semaine par semaine dans Search Console, la date de dernière lecture par Google et les pages concurrentes ; proposer une correction seulement si la cause est sur la page",
+    "impact": "Récupérer la 2e page du site en clics",
+    "lien": "https://www.fitmates.net/run-clubs-paris",
+    "statut": "à faire"
   }
 ]

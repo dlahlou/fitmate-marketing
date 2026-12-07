@@ -1,0 +1,2405 @@
+{
+ "date": "2026-12-07",
+ "fenetre": [
+  "2026-11-09",
+  "2026-12-06"
+ ],
+ "donnees": {
+  "play_fiche": {
+   "en-GB": {
+    "title": "Fitmates",
+    "shortDescription": "Join group hikes, runs and padel games nearby. Find sport buddies, make friends.",
+    "images": {
+     "phoneScreenshots": 6,
+     "tenInchScreenshots": 0,
+     "featureGraphic": 1
+    }
+   },
+   "fr-FR": {
+    "title": "Fitmates",
+    "shortDescription": "Randos et sorties sport en groupe : trouve des partenaires et fais-toi des amis",
+    "images": {
+     "phoneScreenshots": 0,
+     "tenInchScreenshots": 0,
+     "featureGraphic": 0
+    }
+   }
+  },
+  "play_avis_7j": {},
+  "play_store_performance": {},
+  "ios_avis": {
+   "total": 1,
+   "par_note": {
+    "5": 1
+   }
+  },
+  "ios_note_publique_fr": {
+   "avg": 5,
+   "count": 3
+  },
+  "ios_analytics": [
+   "App Store Discovery and Engagement Standard",
+   "App Store Discovery and Engagement Detailed",
+   "App Store Web Preview Engagement Standard",
+   "App Store Web Preview Engagement Detailed",
+   "Retention Messaging"
+  ],
+  "search_console_requetes": [
+   {
+    "query": "fitmates",
+    "clicks": 55,
+    "impressions": 92,
+    "ctr": 0.5978260869565217,
+    "position": 1.7608695652173914
+   },
+   {
+    "query": "randonnée organisée autour de moi",
+    "clicks": 1,
+    "impressions": 5,
+    "ctr": 0.2,
+    "position": 6.8
+   },
+   {
+    "query": "run clubs paris",
+    "clicks": 1,
+    "impressions": 3,
+    "ctr": 0.3333333333333333,
+    "position": 8
+   },
+   {
+    "query": "200m?",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 3
+   },
+   {
+    "query": "25 bosses fontainebleau",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 6
+   },
+   {
+    "query": "4 padel bordeaux",
+    "clicks": 0,
+    "impressions": 2,
+    "ctr": 0,
+    "position": 52
+   },
+   {
+    "query": "4padel bordeaux",
+    "clicks": 0,
+    "impressions": 3,
+    "ctr": 0,
+    "position": 45.333333333333336
+   },
+   {
+    "query": "4padel bordeaux lac",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 13
+   },
+   {
+    "query": "77144",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 2
+   },
+   {
+    "query": "a lyon",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 10
+   },
+   {
+    "query": "abonnement ou carnet de séances coach",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 16
+   },
+   {
+    "query": "accessible en train",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 2
+   },
+   {
+    "query": "activite padel lyon",
+    "clicks": 0,
+    "impressions": 16,
+    "ctr": 0,
+    "position": 32.75
+   },
+   {
+    "query": "activite padel rhone alpes",
+    "clicks": 0,
+    "impressions": 17,
+    "ctr": 0,
+    "position": 27.41176470588235
+   },
+   {
+    "query": "adidas runners paris",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 4
+   },
+   {
+    "query": "agence loire à vélo",
+    "clicks": 0,
+    "impressions": 2,
+    "ctr": 0,
+    "position": 33.5
+   },
+   {
+    "query": "amis sportifs",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 1
+   },
+   {
+    "query": "application de réservation crossfit",
+    "clicks": 0,
+    "impressions": 2,
+    "ctr": 0,
+    "position": 9.5
+   },
+   {
+    "query": "application de réservation pour le crossfit",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 84
+   },
+   {
+    "query": "application gratuite",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 5
+   },
+   {
+    "query": "application marche nordique",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 9
+   },
+   {
+    "query": "application marche nordique gratuite",
+    "clicks": 0,
+    "impressions": 6,
+    "ctr": 0,
+    "position": 9.5
+   },
+   {
+    "query": "application partenaire sport",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 11
+   },
+   {
+    "query": "application plusieurs salles de sport",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 76
+   },
+   {
+    "query": "application pour faire du sport avec des gens",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 10
+   },
+   {
+    "query": "application pour les boîtes de crossfit",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 9
+   },
+   {
+    "query": "application running paris",
+    "clicks": 0,
+    "impressions": 7,
+    "ctr": 0,
+    "position": 51.714285714285715
+   },
+   {
+    "query": "application réservation crossfit",
+    "clicks": 0,
+    "impressions": 4,
+    "ctr": 0,
+    "position": 62.75
+   },
+   {
+    "query": "application sport exterieur",
+    "clicks": 0,
+    "impressions": 3,
+    "ctr": 0,
+    "position": 58.666666666666664
+   },
+   {
+    "query": "application sport multi ecrans simultanes",
+    "clicks": 0,
+    "impressions": 86,
+    "ctr": 0,
+    "position": 16.51162790697674
+   },
+   {
+    "query": "applications similaires",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 4
+   },
+   {
+    "query": "association marche à pied autour de moi",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 7
+   },
+   {
+    "query": "association randonnée autour de moi",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 10
+   },
+   {
+    "query": "association running autour de moi",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 13
+   },
+   {
+    "query": "autre",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 8
+   },
+   {
+    "query": "autres appli",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 6
+   },
+   {
+    "query": "avis utilisateurs",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 5
+   },
+   {
+    "query": "balades dans les yvelines",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 43
+   },
+   {
+    "query": "basketball mates",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 9
+   },
+   {
+    "query": "big padel bordeaux",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 16
+   },
+   {
+    "query": "bivouac gr20",
+    "clicks": 0,
+    "impressions": 3,
+    "ctr": 0,
+    "position": 61
+   },
+   {
+    "query": "bloc a bleau",
+    "clicks": 0,
+    "impressions": 155,
+    "ctr": 0,
+    "position": 8.883870967741935
+   },
+   {
+    "query": "bloc a blo",
+    "clicks": 0,
+    "impressions": 12,
+    "ctr": 0,
+    "position": 9.833333333333334
+   },
+   {
+    "query": "bloc bleau 77",
+    "clicks": 0,
+    "impressions": 2,
+    "ctr": 0,
+    "position": 5
+   },
+   {
+    "query": "bloc fontainebleau",
+    "clicks": 0,
+    "impressions": 2,
+    "ctr": 0,
+    "position": 43.5
+   },
+   {
+    "query": "bloc à bleau",
+    "clicks": 0,
+    "impressions": 54,
+    "ctr": 0,
+    "position": 8.148148148148149
+   },
+   {
+    "query": "blocs fontainebleau",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 55
+   },
+   {
+    "query": "bordeaux padel",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 28
+   },
+   {
+    "query": "calanque escalade",
+    "clicks": 0,
+    "impressions": 2,
+    "ctr": 0,
+    "position": 42.5
+   },
+   {
+    "query": "calanques escalade",
+    "clicks": 0,
+    "impressions": 11,
+    "ctr": 0,
+    "position": 51.18181818181818
+   },
+   {
+    "query": "calanques escalade topo",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 41
+   },
+   {
+    "query": "camping gr20",
+    "clicks": 0,
+    "impressions": 2,
+    "ctr": 0,
+    "position": 11.5
+   },
+   {
+    "query": "chemin faisant massy",
+    "clicks": 0,
+    "impressions": 4,
+    "ctr": 0,
+    "position": 47
+   },
+   {
+    "query": "circle run club",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 10
+   },
+   {
+    "query": "city padel paris",
+    "clicks": 0,
+    "impressions": 2,
+    "ctr": 0,
+    "position": 13
+   },
+   {
+    "query": "club athle paris",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 1
+   },
+   {
+    "query": "club athletisme paris",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 1
+   },
+   {
+    "query": "club course à pied autour de moi",
+    "clicks": 0,
+    "impressions": 2,
+    "ctr": 0,
+    "position": 9
+   },
+   {
+    "query": "club de course à pied autour de moi",
+    "clicks": 0,
+    "impressions": 2,
+    "ctr": 0,
+    "position": 12.5
+   },
+   {
+    "query": "club de course à pied débutant",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 1
+   },
+   {
+    "query": "club de course à pied paris",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 16
+   },
+   {
+    "query": "club de marche autour de moi",
+    "clicks": 0,
+    "impressions": 3,
+    "ctr": 0,
+    "position": 11.666666666666666
+   },
+   {
+    "query": "club de marche autour de moi les mieux notés",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 13
+   },
+   {
+    "query": "club de padel",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 35
+   },
+   {
+    "query": "club de padel lyon",
+    "clicks": 0,
+    "impressions": 27,
+    "ctr": 0,
+    "position": 47
+   },
+   {
+    "query": "club de rando autour de moi",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 10
+   },
+   {
+    "query": "club de randonnée autour de moi",
+    "clicks": 0,
+    "impressions": 8,
+    "ctr": 0,
+    "position": 10.375
+   },
+   {
+    "query": "club de running",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 66
+   },
+   {
+    "query": "club de running paris",
+    "clicks": 0,
+    "impressions": 2,
+    "ctr": 0,
+    "position": 57.5
+   },
+   {
+    "query": "club marche nordique autour de moi",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 13
+   },
+   {
+    "query": "club padel autour de moi",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 37
+   },
+   {
+    "query": "club padel bordeaux",
+    "clicks": 0,
+    "impressions": 10,
+    "ctr": 0,
+    "position": 35.5
+   },
+   {
+    "query": "club padel gradignan",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 62
+   },
+   {
+    "query": "club padel lyon",
+    "clicks": 0,
+    "impressions": 109,
+    "ctr": 0,
+    "position": 54.34862385321101
+   },
+   {
+    "query": "club running",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 34
+   },
+   {
+    "query": "club running autour de moi",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 12
+   },
+   {
+    "query": "club running paris",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 15
+   },
+   {
+    "query": "club running paris gratuit",
+    "clicks": 0,
+    "impressions": 6,
+    "ctr": 0,
+    "position": 12.166666666666666
+   },
+   {
+    "query": "clubrunning",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 11
+   },
+   {
+    "query": "coach indépendant",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 33
+   },
+   {
+    "query": "coach ludique sportif privé",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 10
+   },
+   {
+    "query": "coach sportif indépendant",
+    "clicks": 0,
+    "impressions": 2,
+    "ctr": 0,
+    "position": 11
+   },
+   {
+    "query": "coach sportif sans publicité",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 20
+   },
+   {
+    "query": "collision running",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 25
+   },
+   {
+    "query": "comment aimer le sport",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 18
+   },
+   {
+    "query": "comment organiser une randonnée pédestre",
+    "clicks": 0,
+    "impressions": 62,
+    "ctr": 0,
+    "position": 40.774193548387096
+   },
+   {
+    "query": "comment rester motivé pour faire du sport",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 1
+   },
+   {
+    "query": "comment se faire des amis",
+    "clicks": 0,
+    "impressions": 6,
+    "ctr": 0,
+    "position": 66.66666666666667
+   },
+   {
+    "query": "comment se faire des amis adulte",
+    "clicks": 0,
+    "impressions": 9,
+    "ctr": 0,
+    "position": 72.55555555555556
+   },
+   {
+    "query": "comment se faire une amie",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 26
+   },
+   {
+    "query": "communauté de coureurs",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 16
+   },
+   {
+    "query": "courir autour de moi",
+    "clicks": 0,
+    "impressions": 5,
+    "ctr": 0,
+    "position": 6
+   },
+   {
+    "query": "courir buttes chaumont",
+    "clicks": 0,
+    "impressions": 5,
+    "ctr": 0,
+    "position": 24.8
+   },
+   {
+    "query": "courir dans paris",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 68
+   },
+   {
+    "query": "courir en groupe paris",
+    "clicks": 0,
+    "impressions": 2,
+    "ctr": 0,
+    "position": 45.5
+   },
+   {
+    "query": "courir montparnasse",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 35
+   },
+   {
+    "query": "courir à paris",
+    "clicks": 0,
+    "impressions": 6,
+    "ctr": 0,
+    "position": 52.666666666666664
+   },
+   {
+    "query": "cours padel lyon",
+    "clicks": 0,
+    "impressions": 85,
+    "ctr": 0,
+    "position": 56.95294117647059
+   },
+   {
+    "query": "cours particulier padel paris",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 75
+   },
+   {
+    "query": "course 91",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 25
+   },
+   {
+    "query": "course en essonne",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 44
+   },
+   {
+    "query": "course gratuite paris",
+    "clicks": 0,
+    "impressions": 3,
+    "ctr": 0,
+    "position": 2.666666666666667
+   },
+   {
+    "query": "course à pied autour de moi",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 1
+   },
+   {
+    "query": "course à pied paris",
+    "clicks": 0,
+    "impressions": 5,
+    "ctr": 0,
+    "position": 30
+   },
+   {
+    "query": "course à pied à paris aujourd hui",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 7
+   },
+   {
+    "query": "course à pieds paris",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 66
+   },
+   {
+    "query": "courts padel paris",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 53
+   },
+   {
+    "query": "cyclotourisme seine-et-marne",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 46
+   },
+   {
+    "query": "d'autres endroits ?",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 1
+   },
+   {
+    "query": "depart du gr20",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 93
+   },
+   {
+    "query": "donne des avis",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 1
+   },
+   {
+    "query": "du sport",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 1
+   },
+   {
+    "query": "dénivelé mafate",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 33
+   },
+   {
+    "query": "départ gr20",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 22
+   },
+   {
+    "query": "en français stp",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 5
+   },
+   {
+    "query": "escalade bleau",
+    "clicks": 0,
+    "impressions": 3,
+    "ctr": 0,
+    "position": 26.666666666666668
+   },
+   {
+    "query": "escalade calanque",
+    "clicks": 0,
+    "impressions": 9,
+    "ctr": 0,
+    "position": 40.888888888888886
+   },
+   {
+    "query": "escalade calanques",
+    "clicks": 0,
+    "impressions": 13,
+    "ctr": 0,
+    "position": 50.46153846153846
+   },
+   {
+    "query": "escalade calanques topo",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 41
+   },
+   {
+    "query": "escalade dans les calanques",
+    "clicks": 0,
+    "impressions": 2,
+    "ctr": 0,
+    "position": 43.5
+   },
+   {
+    "query": "escalade fontainebleau",
+    "clicks": 0,
+    "impressions": 4,
+    "ctr": 0,
+    "position": 25.75
+   },
+   {
+    "query": "escalade gare de lyon",
+    "clicks": 0,
+    "impressions": 5,
+    "ctr": 0,
+    "position": 10
+   },
+   {
+    "query": "escalade ile de france",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 48
+   },
+   {
+    "query": "escalade les calanques",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 47
+   },
+   {
+    "query": "escalade mennecy",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 57
+   },
+   {
+    "query": "escalade montparnasse",
+    "clicks": 0,
+    "impressions": 4,
+    "ctr": 0,
+    "position": 25.25
+   },
+   {
+    "query": "escalade paris",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 16
+   },
+   {
+    "query": "escalade paris 19",
+    "clicks": 0,
+    "impressions": 2,
+    "ctr": 0,
+    "position": 7
+   },
+   {
+    "query": "esprit padel lyon",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 47
+   },
+   {
+    "query": "est elle payante",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 1
+   },
+   {
+    "query": "etapes gr 20",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 87
+   },
+   {
+    "query": "faire des amies",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 85
+   },
+   {
+    "query": "faire des amis",
+    "clicks": 0,
+    "impressions": 5,
+    "ctr": 0,
+    "position": 75.4
+   },
+   {
+    "query": "faire du sport en groupe",
+    "clicks": 0,
+    "impressions": 2,
+    "ctr": 0,
+    "position": 35.5
+   },
+   {
+    "query": "faire le gr 20",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 67
+   },
+   {
+    "query": "faire le gr20 en groupe",
+    "clicks": 0,
+    "impressions": 17,
+    "ctr": 0,
+    "position": 28.058823529411764
+   },
+   {
+    "query": "ffrandonnée essonne",
+    "clicks": 0,
+    "impressions": 2,
+    "ctr": 0,
+    "position": 30.5
+   },
+   {
+    "query": "find your run",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 25
+   },
+   {
+    "query": "fit and met",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 7
+   },
+   {
+    "query": "fontainebleau bloc escalade",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 27
+   },
+   {
+    "query": "fontainebleau escalade bloc",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 31
+   },
+   {
+    "query": "free runners le club",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 41
+   },
+   {
+    "query": "free running club",
+    "clicks": 0,
+    "impressions": 3,
+    "ctr": 0,
+    "position": 38.666666666666664
+   },
+   {
+    "query": "gif rando",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 28
+   },
+   {
+    "query": "gr 20 combien de jours",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 57
+   },
+   {
+    "query": "gr 20 en 12 jours",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 39
+   },
+   {
+    "query": "gr 20 en 6 jours",
+    "clicks": 0,
+    "impressions": 2,
+    "ctr": 0,
+    "position": 36.5
+   },
+   {
+    "query": "gr 20 en 7 jours",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 26
+   },
+   {
+    "query": "gr20",
+    "clicks": 0,
+    "impressions": 3,
+    "ctr": 0,
+    "position": 60.666666666666664
+   },
+   {
+    "query": "gr20 1 semaine",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 45
+   },
+   {
+    "query": "gr20 7 jours",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 11
+   },
+   {
+    "query": "gr20 8 jours",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 44
+   },
+   {
+    "query": "gr20 combien de jours",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 47
+   },
+   {
+    "query": "gr20 corse",
+    "clicks": 0,
+    "impressions": 2,
+    "ctr": 0,
+    "position": 61
+   },
+   {
+    "query": "gr20 en 12 jours",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 21
+   },
+   {
+    "query": "gr20 en 6 jours",
+    "clicks": 0,
+    "impressions": 4,
+    "ctr": 0,
+    "position": 42
+   },
+   {
+    "query": "gr20 en groupe",
+    "clicks": 0,
+    "impressions": 21,
+    "ctr": 0,
+    "position": 37.857142857142854
+   },
+   {
+    "query": "gr20 groupe",
+    "clicks": 0,
+    "impressions": 17,
+    "ctr": 0,
+    "position": 32
+   },
+   {
+    "query": "gr20 organisé",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 44
+   },
+   {
+    "query": "gr20 randonnée organisée",
+    "clicks": 0,
+    "impressions": 12,
+    "ctr": 0,
+    "position": 35.25
+   },
+   {
+    "query": "gr20 réservation",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 25
+   },
+   {
+    "query": "gr20 sud en 6 jours",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 26
+   },
+   {
+    "query": "grande randonnee 20",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 40
+   },
+   {
+    "query": "grande randonnée 20",
+    "clicks": 0,
+    "impressions": 7,
+    "ctr": 0,
+    "position": 56.857142857142854
+   },
+   {
+    "query": "gratuit",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 3
+   },
+   {
+    "query": "gratuite",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 3
+   },
+   {
+    "query": "groupe running paris",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 30
+   },
+   {
+    "query": "grp20",
+    "clicks": 0,
+    "impressions": 11,
+    "ctr": 0,
+    "position": 82.18181818181819
+   },
+   {
+    "query": "guide escalade calanques",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 41
+   },
+   {
+    "query": "harbat running club",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 56
+   },
+   {
+    "query": "initiation padel lyon",
+    "clicks": 0,
+    "impressions": 11,
+    "ctr": 0,
+    "position": 48.90909090909091
+   },
+   {
+    "query": "initiation padel rhone alpes",
+    "clicks": 0,
+    "impressions": 8,
+    "ctr": 0,
+    "position": 36.5
+   },
+   {
+    "query": "itinéraire la loire à vélo",
+    "clicks": 0,
+    "impressions": 2,
+    "ctr": 0,
+    "position": 32.5
+   },
+   {
+    "query": "itinéraire loire à vélo",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 53
+   },
+   {
+    "query": "jouer au padel lyon",
+    "clicks": 0,
+    "impressions": 15,
+    "ctr": 0,
+    "position": 32.66666666666667
+   },
+   {
+    "query": "jouer au padel rhone alpes",
+    "clicks": 0,
+    "impressions": 13,
+    "ctr": 0,
+    "position": 41.69230769230769
+   },
+   {
+    "query": "jules ladoumègue padel",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 31
+   },
+   {
+    "query": "la loire en vélo itinéraire",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 40
+   },
+   {
+    "query": "la loire à vélo",
+    "clicks": 0,
+    "impressions": 6,
+    "ctr": 0,
+    "position": 55.833333333333336
+   },
+   {
+    "query": "location terrain padel bordeaux",
+    "clicks": 0,
+    "impressions": 2,
+    "ctr": 0,
+    "position": 55.5
+   },
+   {
+    "query": "location terrain padel lyon",
+    "clicks": 0,
+    "impressions": 4,
+    "ctr": 0,
+    "position": 37
+   },
+   {
+    "query": "loire a velo",
+    "clicks": 0,
+    "impressions": 5,
+    "ctr": 0,
+    "position": 44.2
+   },
+   {
+    "query": "loire a vélo",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 26
+   },
+   {
+    "query": "loire en velo",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 19
+   },
+   {
+    "query": "loire à vélo",
+    "clicks": 0,
+    "impressions": 11,
+    "ctr": 0,
+    "position": 25.818181818181817
+   },
+   {
+    "query": "loire à vélo 4 jours",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 57
+   },
+   {
+    "query": "loire à vélo étapes",
+    "clicks": 0,
+    "impressions": 3,
+    "ctr": 0,
+    "position": 28
+   },
+   {
+    "query": "loisirs-sport.fr randonnée conviviale entre amis",
+    "clicks": 0,
+    "impressions": 38,
+    "ctr": 0,
+    "position": 7.631578947368421
+   },
+   {
+    "query": "lyon padel",
+    "clicks": 0,
+    "impressions": 4,
+    "ctr": 0,
+    "position": 53.25
+   },
+   {
+    "query": "lyon v&v padel",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 54
+   },
+   {
+    "query": "mb padel",
+    "clicks": 0,
+    "impressions": 4,
+    "ctr": 0,
+    "position": 37
+   },
+   {
+    "query": "meetup",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 1
+   },
+   {
+    "query": "methode sport",
+    "clicks": 0,
+    "impressions": 2,
+    "ctr": 0,
+    "position": 8.5
+   },
+   {
+    "query": "montagnes",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 4
+   },
+   {
+    "query": "mp padel",
+    "clicks": 0,
+    "impressions": 2,
+    "ctr": 0,
+    "position": 9
+   },
+   {
+    "query": "on run club paris",
+    "clicks": 0,
+    "impressions": 3,
+    "ctr": 0,
+    "position": 14
+   },
+   {
+    "query": "on running club",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 2
+   },
+   {
+    "query": "organisation course à pied",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 8
+   },
+   {
+    "query": "organisation gr20",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 26
+   },
+   {
+    "query": "organisation randonnée pédestre",
+    "clicks": 0,
+    "impressions": 3,
+    "ctr": 0,
+    "position": 26.666666666666668
+   }
+  ],
+  "search_console_pages": [
+   {
+    "page": "https://www.fitmates.net/",
+    "clicks": 81,
+    "impressions": 238,
+    "ctr": 0.3403361344537815,
+    "position": 4.533613445378151
+   },
+   {
+    "page": "https://www.fitmates.net/run-clubs-paris",
+    "clicks": 9,
+    "impressions": 399,
+    "ctr": 0.022556390977443608,
+    "position": 16.127819548872182
+   },
+   {
+    "page": "https://www.fitmates.net/applications-sport-a-plusieurs",
+    "clicks": 7,
+    "impressions": 352,
+    "ctr": 0.019886363636363636,
+    "position": 8.463068181818182
+   },
+   {
+    "page": "https://www.fitmates.net/escalade/fontainebleau",
+    "clicks": 6,
+    "impressions": 414,
+    "ctr": 0.014492753623188406,
+    "position": 8.971014492753623
+   },
+   {
+    "page": "https://www.fitmates.net/trail/fontainebleau",
+    "clicks": 5,
+    "impressions": 69,
+    "ctr": 0.07246376811594203,
+    "position": 7.594202898550725
+   },
+   {
+    "page": "https://www.fitmates.net/organiser",
+    "clicks": 4,
+    "impressions": 107,
+    "ctr": 0.037383177570093455,
+    "position": 6.5046728971962615
+   },
+   {
+    "page": "https://www.fitmates.net/sport/padel/paris",
+    "clicks": 4,
+    "impressions": 410,
+    "ctr": 0.00975609756097561,
+    "position": 12.385365853658536
+   },
+   {
+    "page": "https://www.fitmates.net/escalade/calanques",
+    "clicks": 3,
+    "impressions": 191,
+    "ctr": 0.015706806282722512,
+    "position": 16.602094240837694
+   },
+   {
+    "page": "https://www.fitmates.net/motivation-sport",
+    "clicks": 3,
+    "impressions": 99,
+    "ctr": 0.030303030303030304,
+    "position": 4.818181818181818
+   },
+   {
+    "page": "https://www.fitmates.net/organiser/guide-pratique-randonnee",
+    "clicks": 3,
+    "impressions": 140,
+    "ctr": 0.02142857142857143,
+    "position": 21.742857142857144
+   },
+   {
+    "page": "https://www.fitmates.net/sport/randonnee/val-de-marne",
+    "clicks": 3,
+    "impressions": 77,
+    "ctr": 0.03896103896103896,
+    "position": 10.96103896103896
+   },
+   {
+    "page": "https://www.fitmates.net/sport/randonnee/yvelines",
+    "clicks": 3,
+    "impressions": 39,
+    "ctr": 0.07692307692307693,
+    "position": 18.102564102564102
+   },
+   {
+    "page": "https://www.fitmates.net/evenements",
+    "clicks": 2,
+    "impressions": 105,
+    "ctr": 0.01904761904761905,
+    "position": 5.8
+   },
+   {
+    "page": "https://www.fitmates.net/reseau-social-sportif",
+    "clicks": 2,
+    "impressions": 89,
+    "ctr": 0.02247191011235955,
+    "position": 14.404494382022472
+   },
+   {
+    "page": "https://www.fitmates.net/sport/basketball",
+    "clicks": 2,
+    "impressions": 12,
+    "ctr": 0.16666666666666666,
+    "position": 7.666666666666667
+   },
+   {
+    "page": "https://www.fitmates.net/sport/course-a-pied/paris",
+    "clicks": 2,
+    "impressions": 55,
+    "ctr": 0.03636363636363636,
+    "position": 12.181818181818182
+   },
+   {
+    "page": "https://www.fitmates.net/sport/course-a-pied/seine-saint-denis",
+    "clicks": 2,
+    "impressions": 7,
+    "ctr": 0.2857142857142857,
+    "position": 5.571428571428571
+   },
+   {
+    "page": "https://www.fitmates.net/sport/course-a-pied/val-de-marne",
+    "clicks": 2,
+    "impressions": 21,
+    "ctr": 0.09523809523809523,
+    "position": 9.095238095238095
+   },
+   {
+    "page": "https://www.fitmates.net/sport/randonnee/essonne",
+    "clicks": 2,
+    "impressions": 53,
+    "ctr": 0.03773584905660377,
+    "position": 18.660377358490567
+   },
+   {
+    "page": "https://www.fitmates.net/sport/velo/seine-et-marne",
+    "clicks": 2,
+    "impressions": 14,
+    "ctr": 0.14285714285714285,
+    "position": 7.571428571428571
+   },
+   {
+    "page": "https://app.fitmates.net/",
+    "clicks": 1,
+    "impressions": 50,
+    "ctr": 0.02,
+    "position": 6.32
+   },
+   {
+    "page": "https://www.fitmates.net/organiser/groupe-randonnee",
+    "clicks": 1,
+    "impressions": 92,
+    "ctr": 0.010869565217391304,
+    "position": 13.369565217391305
+   },
+   {
+    "page": "https://www.fitmates.net/organiser/run-club",
+    "clicks": 1,
+    "impressions": 20,
+    "ctr": 0.05,
+    "position": 11.75
+   },
+   {
+    "page": "https://www.fitmates.net/randonnee/etretat",
+    "clicks": 1,
+    "impressions": 10,
+    "ctr": 0.1,
+    "position": 5.2
+   },
+   {
+    "page": "https://www.fitmates.net/randonnee/vallee-de-chevreuse",
+    "clicks": 1,
+    "impressions": 45,
+    "ctr": 0.022222222222222223,
+    "position": 10.955555555555556
+   },
+   {
+    "page": "https://www.fitmates.net/randonnees-week-end-ile-de-france",
+    "clicks": 1,
+    "impressions": 40,
+    "ctr": 0.025,
+    "position": 6.6
+   },
+   {
+    "page": "https://www.fitmates.net/sport/course-a-pied/essonne",
+    "clicks": 1,
+    "impressions": 28,
+    "ctr": 0.03571428571428571,
+    "position": 9.821428571428571
+   },
+   {
+    "page": "https://www.fitmates.net/sport/escalade/paris",
+    "clicks": 1,
+    "impressions": 55,
+    "ctr": 0.01818181818181818,
+    "position": 10.236363636363636
+   },
+   {
+    "page": "https://www.fitmates.net/sport/randonnee",
+    "clicks": 1,
+    "impressions": 77,
+    "ctr": 0.012987012987012988,
+    "position": 5.3896103896103895
+   },
+   {
+    "page": "https://www.fitmates.net/sport/randonnee/paris",
+    "clicks": 1,
+    "impressions": 113,
+    "ctr": 0.008849557522123894,
+    "position": 5.84070796460177
+   },
+   {
+    "page": "https://www.fitmates.net/sport/velo",
+    "clicks": 1,
+    "impressions": 33,
+    "ctr": 0.030303030303030304,
+    "position": 23.242424242424242
+   },
+   {
+    "page": "https://www.fitmates.net/terms.html",
+    "clicks": 1,
+    "impressions": 8,
+    "ctr": 0.125,
+    "position": 3.125
+   },
+   {
+    "page": "https://fitmates.net/sport/randonnee",
+    "clicks": 0,
+    "impressions": 11,
+    "ctr": 0,
+    "position": 7.909090909090909
+   },
+   {
+    "page": "https://www.fitmates.net/activites-pour-rencontrer-du-monde",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 5
+   },
+   {
+    "page": "https://www.fitmates.net/club-de-randonnee",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 9
+   },
+   {
+    "page": "https://www.fitmates.net/comment-se-faire-des-amis",
+    "clicks": 0,
+    "impressions": 33,
+    "ctr": 0,
+    "position": 71.9090909090909
+   },
+   {
+    "page": "https://www.fitmates.net/courir-en-groupe-paris",
+    "clicks": 0,
+    "impressions": 7,
+    "ctr": 0,
+    "position": 9.857142857142858
+   },
+   {
+    "page": "https://www.fitmates.net/evenements/rando-caillebotte-2026-10-31-f6847c1c",
+    "clicks": 0,
+    "impressions": 2,
+    "ctr": 0,
+    "position": 7
+   },
+   {
+    "page": "https://www.fitmates.net/evenements/rando-culturelle-2026-11-01-d5ec62dd",
+    "clicks": 0,
+    "impressions": 2,
+    "ctr": 0,
+    "position": 7
+   },
+   {
+    "page": "https://www.fitmates.net/evenements/randonnee-2-etapes-de-22km-ou-18-2026-11-01-f288e298",
+    "clicks": 0,
+    "impressions": 9,
+    "ctr": 0,
+    "position": 6.555555555555555
+   },
+   {
+    "page": "https://www.fitmates.net/evenements/randonnee-a-l-isle-adam-2026-10-31-9b633837",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 52
+   },
+   {
+    "page": "https://www.fitmates.net/evenements/randonnee-arboretum-versailles-entre-participants-2026-11-08-b72d6263",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 8
+   },
+   {
+    "page": "https://www.fitmates.net/evenements/randonnee-autour-de-gif-2026-10-25-993bd143",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 28
+   },
+   {
+    "page": "https://www.fitmates.net/evenements/randonnee-bois-de-mezerolles-2026-11-01-cda3f2e8",
+    "clicks": 0,
+    "impressions": 9,
+    "ctr": 0,
+    "position": 8.666666666666668
+   },
+   {
+    "page": "https://www.fitmates.net/evenements/randonnee-boucle-depart-villeneuve-le-comte-2026-10-30-493aed24",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 11
+   },
+   {
+    "page": "https://www.fitmates.net/evenements/randonnee-culturelle-2026-12-06-c95a351d",
+    "clicks": 0,
+    "impressions": 2,
+    "ctr": 0,
+    "position": 6.5
+   },
+   {
+    "page": "https://www.fitmates.net/evenements/randonnee-de-20km-2026-10-25-5ec1d794",
+    "clicks": 0,
+    "impressions": 2,
+    "ctr": 0,
+    "position": 6.5
+   },
+   {
+    "page": "https://www.fitmates.net/organiser/club-association",
+    "clicks": 0,
+    "impressions": 9,
+    "ctr": 0,
+    "position": 8.555555555555555
+   },
+   {
+    "page": "https://www.fitmates.net/organiser/coach-sportif",
+    "clicks": 0,
+    "impressions": 11,
+    "ctr": 0,
+    "position": 14.636363636363637
+   },
+   {
+    "page": "https://www.fitmates.net/padel/bordeaux",
+    "clicks": 0,
+    "impressions": 262,
+    "ctr": 0,
+    "position": 18.03435114503817
+   },
+   {
+    "page": "https://www.fitmates.net/padel/lille",
+    "clicks": 0,
+    "impressions": 4,
+    "ctr": 0,
+    "position": 9
+   },
+   {
+    "page": "https://www.fitmates.net/padel/lyon",
+    "clicks": 0,
+    "impressions": 1113,
+    "ctr": 0,
+    "position": 38.2911051212938
+   },
+   {
+    "page": "https://www.fitmates.net/padel/marseille",
+    "clicks": 0,
+    "impressions": 11,
+    "ctr": 0,
+    "position": 9
+   },
+   {
+    "page": "https://www.fitmates.net/padel/montpellier",
+    "clicks": 0,
+    "impressions": 9,
+    "ctr": 0,
+    "position": 8.88888888888889
+   },
+   {
+    "page": "https://www.fitmates.net/padel/nantes",
+    "clicks": 0,
+    "impressions": 17,
+    "ctr": 0,
+    "position": 7.235294117647059
+   },
+   {
+    "page": "https://www.fitmates.net/padel/nice",
+    "clicks": 0,
+    "impressions": 37,
+    "ctr": 0,
+    "position": 9.27027027027027
+   },
+   {
+    "page": "https://www.fitmates.net/padel/paris-15",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 10
+   },
+   {
+    "page": "https://www.fitmates.net/padel/paris-16",
+    "clicks": 0,
+    "impressions": 8,
+    "ctr": 0,
+    "position": 10.5
+   },
+   {
+    "page": "https://www.fitmates.net/padel/paris-20",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 8
+   },
+   {
+    "page": "https://www.fitmates.net/padel/toulouse",
+    "clicks": 0,
+    "impressions": 11,
+    "ctr": 0,
+    "position": 10
+   },
+   {
+    "page": "https://www.fitmates.net/perdre-du-poids-en-marchant",
+    "clicks": 0,
+    "impressions": 3,
+    "ctr": 0,
+    "position": 11.666666666666666
+   },
+   {
+    "page": "https://www.fitmates.net/privacy-policy.html",
+    "clicks": 0,
+    "impressions": 3,
+    "ctr": 0,
+    "position": 4
+   },
+   {
+    "page": "https://www.fitmates.net/randonnee-en-train-depuis-paris",
+    "clicks": 0,
+    "impressions": 2,
+    "ctr": 0,
+    "position": 10
+   },
+   {
+    "page": "https://www.fitmates.net/randonnee-hiver-ile-de-france",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 6
+   },
+   {
+    "page": "https://www.fitmates.net/randonnee/ardeche",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 7
+   },
+   {
+    "page": "https://www.fitmates.net/randonnee/autour-de-paris",
+    "clicks": 0,
+    "impressions": 5,
+    "ctr": 0,
+    "position": 11.8
+   },
+   {
+    "page": "https://www.fitmates.net/randonnee/auvergne",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 9
+   },
+   {
+    "page": "https://www.fitmates.net/randonnee/bauges",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 4
+   },
+   {
+    "page": "https://www.fitmates.net/randonnee/chamonix",
+    "clicks": 0,
+    "impressions": 2,
+    "ctr": 0,
+    "position": 7
+   },
+   {
+    "page": "https://www.fitmates.net/randonnee/chartreuse",
+    "clicks": 0,
+    "impressions": 6,
+    "ctr": 0,
+    "position": 9.166666666666666
+   },
+   {
+    "page": "https://www.fitmates.net/randonnee/chemin-de-stevenson",
+    "clicks": 0,
+    "impressions": 6,
+    "ctr": 0,
+    "position": 5.333333333333333
+   },
+   {
+    "page": "https://www.fitmates.net/randonnee/fontainebleau",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 1
+   },
+   {
+    "page": "https://www.fitmates.net/randonnee/gr20",
+    "clicks": 0,
+    "impressions": 155,
+    "ctr": 0,
+    "position": 42.38709677419355
+   },
+   {
+    "page": "https://www.fitmates.net/randonnee/gr34",
+    "clicks": 0,
+    "impressions": 2,
+    "ctr": 0,
+    "position": 8
+   },
+   {
+    "page": "https://www.fitmates.net/randonnee/grenoble",
+    "clicks": 0,
+    "impressions": 3,
+    "ctr": 0,
+    "position": 7.666666666666667
+   },
+   {
+    "page": "https://www.fitmates.net/randonnee/jura",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 10
+   },
+   {
+    "page": "https://www.fitmates.net/randonnee/la-reunion",
+    "clicks": 0,
+    "impressions": 34,
+    "ctr": 0,
+    "position": 10.058823529411764
+   },
+   {
+    "page": "https://www.fitmates.net/randonnee/lyon",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 9
+   },
+   {
+    "page": "https://www.fitmates.net/randonnee/nice",
+    "clicks": 0,
+    "impressions": 2,
+    "ctr": 0,
+    "position": 5.5
+   },
+   {
+    "page": "https://www.fitmates.net/randonnee/vercors",
+    "clicks": 0,
+    "impressions": 3,
+    "ctr": 0,
+    "position": 4.666666666666666
+   },
+   {
+    "page": "https://www.fitmates.net/randonnee/vosges",
+    "clicks": 0,
+    "impressions": 10,
+    "ctr": 0,
+    "position": 8.6
+   },
+   {
+    "page": "https://www.fitmates.net/se-faire-des-amis-par-le-sport",
+    "clicks": 0,
+    "impressions": 68,
+    "ctr": 0,
+    "position": 6.220588235294118
+   },
+   {
+    "page": "https://www.fitmates.net/se-sentir-seul",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 2
+   },
+   {
+    "page": "https://www.fitmates.net/sport/course-a-pied",
+    "clicks": 0,
+    "impressions": 10,
+    "ctr": 0,
+    "position": 7
+   },
+   {
+    "page": "https://www.fitmates.net/sport/course-a-pied/hauts-de-seine",
+    "clicks": 0,
+    "impressions": 3,
+    "ctr": 0,
+    "position": 6.666666666666667
+   },
+   {
+    "page": "https://www.fitmates.net/sport/fitness",
+    "clicks": 0,
+    "impressions": 39,
+    "ctr": 0,
+    "position": 17.435897435897434
+   },
+   {
+    "page": "https://www.fitmates.net/sport/football",
+    "clicks": 0,
+    "impressions": 10,
+    "ctr": 0,
+    "position": 5.3
+   },
+   {
+    "page": "https://www.fitmates.net/sport/marche-nordique",
+    "clicks": 0,
+    "impressions": 31,
+    "ctr": 0,
+    "position": 14.451612903225806
+   },
+   {
+    "page": "https://www.fitmates.net/sport/natation",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 1
+   },
+   {
+    "page": "https://www.fitmates.net/sport/pilates",
+    "clicks": 0,
+    "impressions": 5,
+    "ctr": 0,
+    "position": 12.8
+   },
+   {
+    "page": "https://www.fitmates.net/sport/randonnee/hauts-de-seine",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 21
+   },
+   {
+    "page": "https://www.fitmates.net/sport/randonnee/seine-et-marne",
+    "clicks": 0,
+    "impressions": 63,
+    "ctr": 0,
+    "position": 13.158730158730158
+   },
+   {
+    "page": "https://www.fitmates.net/sport/randonnee/seine-saint-denis",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 5
+   },
+   {
+    "page": "https://www.fitmates.net/sport/velo/val-de-marne",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 96
+   },
+   {
+    "page": "https://www.fitmates.net/sport/velo/yvelines",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 1
+   },
+   {
+    "page": "https://www.fitmates.net/sport/yoga",
+    "clicks": 0,
+    "impressions": 2,
+    "ctr": 0,
+    "position": 57.5
+   },
+   {
+    "page": "https://www.fitmates.net/sport/yoga/paris",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 16
+   },
+   {
+    "page": "https://www.fitmates.net/sports",
+    "clicks": 0,
+    "impressions": 97,
+    "ctr": 0,
+    "position": 8.525773195876289
+   },
+   {
+    "page": "https://www.fitmates.net/velo/loire-a-velo",
+    "clicks": 0,
+    "impressions": 61,
+    "ctr": 0,
+    "position": 25.262295081967213
+   }
+  ],
+  "ga4_sources": [
+   {
+    "sessionDefaultChannelGroup": "Organic Search",
+    "sessions": 157.0,
+    "activeUsers": 109.0,
+    "keyEvents": 44.0
+   },
+   {
+    "sessionDefaultChannelGroup": "Direct",
+    "sessions": 80.0,
+    "activeUsers": 76.0,
+    "keyEvents": 13.0
+   },
+   {
+    "sessionDefaultChannelGroup": "AI Assistant",
+    "sessions": 34.0,
+    "activeUsers": 32.0,
+    "keyEvents": 10.0
+   },
+   {
+    "sessionDefaultChannelGroup": "Unassigned",
+    "sessions": 6.0,
+    "activeUsers": 6.0,
+    "keyEvents": 2.0
+   },
+   {
+    "sessionDefaultChannelGroup": "Organic Social",
+    "sessions": 5.0,
+    "activeUsers": 5.0,
+    "keyEvents": 0.0
+   },
+   {
+    "sessionDefaultChannelGroup": "Referral",
+    "sessions": 1.0,
+    "activeUsers": 1.0,
+    "keyEvents": 0.0
+   }
+  ],
+  "ga4_pages_entree": [
+   {
+    "landingPage": "/",
+    "sessions": 126.0
+   },
+   {
+    "landingPage": "/run-clubs-paris",
+    "sessions": 13.0
+   },
+   {
+    "landingPage": "(not set)",
+    "sessions": 9.0
+   },
+   {
+    "landingPage": "/applications-sport-a-plusieurs",
+    "sessions": 9.0
+   },
+   {
+    "landingPage": "/trail/fontainebleau",
+    "sessions": 9.0
+   },
+   {
+    "landingPage": "/activites-pour-rencontrer-du-monde",
+    "sessions": 7.0
+   },
+   {
+    "landingPage": "/randonnee/fontainebleau",
+    "sessions": 7.0
+   },
+   {
+    "landingPage": "/randonnees-week-end-ile-de-france",
+    "sessions": 7.0
+   },
+   {
+    "landingPage": "/escalade/fontainebleau",
+    "sessions": 6.0
+   },
+   {
+    "landingPage": "/evenements",
+    "sessions": 6.0
+   },
+   {
+    "landingPage": "/organiser/guide-pratique-randonnee",
+    "sessions": 6.0
+   },
+   {
+    "landingPage": "/sport/padel/paris",
+    "sessions": 6.0
+   },
+   {
+    "landingPage": "/sport/randonnee/val-de-marne",
+    "sessions": 5.0
+   },
+   {
+    "landingPage": "/motivation-sport",
+    "sessions": 4.0
+   },
+   {
+    "landingPage": "/sport/randonnee/yvelines",
+    "sessions": 4.0
+   },
+   {
+    "landingPage": "/escalade/calanques",
+    "sessions": 3.0
+   },
+   {
+    "landingPage": "/randonnee-en-train-depuis-paris",
+    "sessions": 3.0
+   },
+   {
+    "landingPage": "/sport/course-a-pied/paris",
+    "sessions": 3.0
+   },
+   {
+    "landingPage": "/sport/course-a-pied/seine-saint-denis",
+    "sessions": 3.0
+   },
+   {
+    "landingPage": "/sport/randonnee",
+    "sessions": 3.0
+   },
+   {
+    "landingPage": "",
+    "sessions": 2.0
+   },
+   {
+    "landingPage": "/courir-en-groupe-paris",
+    "sessions": 2.0
+   },
+   {
+    "landingPage": "/evenements/randonnee-20km-saint-remy-les-chevreuses-entre-participants-2026-11-28-2fa23edb",
+    "sessions": 2.0
+   },
+   {
+    "landingPage": "/evenements/randonnee-en-foret-2026-11-15-c4ffebd7",
+    "sessions": 2.0
+   },
+   {
+    "landingPage": "/evenements/randonnee-rueil-malmaison-2026-12-05-169ee903",
+    "sessions": 2.0
+   },
+   {
+    "landingPage": "/organiser",
+    "sessions": 2.0
+   },
+   {
+    "landingPage": "/randonnee/autour-de-paris",
+    "sessions": 2.0
+   },
+   {
+    "landingPage": "/randonnee/lyon",
+    "sessions": 2.0
+   },
+   {
+    "landingPage": "/reseau-social-sportif",
+    "sessions": 2.0
+   },
+   {
+    "landingPage": "/sport/basketball",
+    "sessions": 2.0
+   },
+   {
+    "landingPage": "/sport/course-a-pied/val-de-marne",
+    "sessions": 2.0
+   },
+   {
+    "landingPage": "/sport/randonnee/essonne",
+    "sessions": 2.0
+   },
+   {
+    "landingPage": "/sports",
+    "sessions": 2.0
+   },
+   {
+    "landingPage": "/evenements/parcours-d-hiver-rouen-2026-12-15-b7386b35",
+    "sessions": 1.0
+   },
+   {
+    "landingPage": "/evenements/randonnee-a-chamarande-2026-11-28-595e72ad",
+    "sessions": 1.0
+   },
+   {
+    "landingPage": "/evenements/randonnee-en-foret-entre-participants-2026-11-15-7cbc64f1",
+    "sessions": 1.0
+   },
+   {
+    "landingPage": "/organiser/club-association",
+    "sessions": 1.0
+   },
+   {
+    "landingPage": "/organiser/coach-sportif",
+    "sessions": 1.0
+   },
+   {
+    "landingPage": "/organiser/groupe-randonnee",
+    "sessions": 1.0
+   },
+   {
+    "landingPage": "/organiser/run-club",
+    "sessions": 1.0
+   },
+   {
+    "landingPage": "/randonnee/chemin-de-stevenson",
+    "sessions": 1.0
+   },
+   {
+    "landingPage": "/randonnee/grenoble",
+    "sessions": 1.0
+   },
+   {
+    "landingPage": "/randonnee/la-reunion",
+    "sessions": 1.0
+   },
+   {
+    "landingPage": "/randonnee/vallee-de-chevreuse",
+    "sessions": 1.0
+   },
+   {
+    "landingPage": "/sport/course-a-pied/essonne",
+    "sessions": 1.0
+   },
+   {
+    "landingPage": "/sport/randonnee/paris",
+    "sessions": 1.0
+   },
+   {
+    "landingPage": "/sport/velo",
+    "sessions": 1.0
+   },
+   {
+    "landingPage": "/sport/velo/seine-et-marne",
+    "sessions": 1.0
+   },
+   {
+    "landingPage": "/widget",
+    "sessions": 1.0
+   }
+  ],
+  "reseaux": {
+   "facebook": {
+    "followers_count": 783,
+    "fan_count": 783,
+    "id": "100422654832015"
+   },
+   "instagram": {
+    "id": "17841427421635658",
+    "followers_count": 26,
+    "media_count": 5
+   },
+   "instagram_28j": {
+    "reach": 149,
+    "profile_views": 22,
+    "website_clicks": 1
+   }
+  },
+  "backend_sorties_publiques": {
+   "randonnee": 6
+  }
+ },
+ "erreurs": {
+  "positions_stores_fr": "403 Client Error: Forbidden for url: https://itunes.apple.com/search?term=randonn%C3%A9e+groupe&country=fr&entity=software&limit=200",
+  "backend_agregats": "variable BACKEND_METRICS_URL absente : URL et jeton de l'endpoint d'agrégats marketing (BACKEND_METRICS_URL, BACKEND_METRICS_TOKEN), à créer côté backend : voir docs/sources-de-donnees.md"
+ }
+}
