@@ -1489,6 +1489,11 @@
     "id": "mesure-applications-sport",
     "date": "2027-01-03",
     "action": "Mesurer /applications-sport-a-plusieurs (enrichie le 06/12) contre la référence 06/11-04/12 : clics, impressions sur « application partenaire sport » / « partenaires de sport près de chez soi », position",
-    "statut": "a_faire"
+    "statut": "a_faire",
+    "qui": "Claude",
+    "canal": "Google",
+    "priorite": 2,
+    "impact": "Savoir si le comparatif enrichi fait entrer Fitmates dans les réponses « partenaires de sport près de chez soi »",
+    "lien": "https://www.fitmates.net/applications-sport-a-plusieurs"
   }
 ]
