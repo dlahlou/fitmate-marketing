@@ -1514,6 +1514,17 @@
     "action": "/padel/lyon : « cours padel lyon » passe de 26 à 89 apparitions (position 57) et la page ne parle pas des cours. Vérifier par sources publiques quels clubs lyonnais proposent cours et stages (et à quel prix), puis ajouter un conseil « Cours de padel à Lyon » et le mot dans la description ; relevé avant 08/11-05/12 : 1 160 apparitions, 0 clic, position 38,5",
     "impact": "Viser la 1re requête secondaire de la page",
     "lien": "https://www.fitmates.net/padel/lyon",
-    "statut": "à faire"
+    "statut": "fait 08/12 : conseil « Cours de padel », question de FAQ, sources Playtomic et CitizenKid, « cours » dans la description (pas de prix : sources non datées). Mesure le 05/01"
+  },
+  {
+    "id": "mesure-padel-lyon-cours",
+    "qui": "Claude",
+    "canal": "Google",
+    "priorite": 2,
+    "date": "2027-01-05",
+    "action": "Mesurer /padel/lyon (section cours ajoutée le 08/12) contre 08/11-05/12 : 1 160 apparitions, 0 clic, position 38,5 ; « cours padel lyon » 89 apparitions, position 57,4",
+    "impact": "Dire si la section cours rapproche la page de la 1re page",
+    "lien": "https://www.fitmates.net/padel/lyon",
+    "statut": "prévu 05/01"
   }
 ]
