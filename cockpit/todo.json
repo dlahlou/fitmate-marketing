@@ -1218,7 +1218,7 @@
     "qui": "Claude",
     "canal": "Google",
     "priorite": 3,
-    "action": "Comparer /organiser/groupe-randonnee sur 24/11-14/12 au relevé du 03/12 (position 17,6 ; « comment organiser une randonnée pédestre » 18,2 ; 0 clic)",
+    "action": "Comparer /organiser/groupe-randonnee sur 24/11-14/12 au relevé du 03/12 (position 17,6 ; « comment organiser une randonnée pédestre » 18,2 ; 0 clic) ; à cette date, trancher la cannibalisation : « comment organiser une randonnée pédestre » remonte deux pages (08/11-06/12 : /organiser/groupe-randonnee 30 apparitions, position 18,2 ; /organiser/guide-pratique-randonnee 40 apparitions, position 58,9). Si groupe-randonnee progresse, faire pointer guide-pratique vers elle (lien en tête, title recentré sur « association / club »)",
     "impact": "Voir si la page passe en première page et obtient ses premiers clics",
     "lien": "https://www.fitmates.net/organiser/groupe-randonnee",
     "statut": "prévu 15/12"
@@ -1359,7 +1359,7 @@
     "action": "À chaque passage : lire Search Console, GA4 et Bing (cockpit/data), choisir la page qui a le plus d'apparitions avec un clic faible ou une position 5 à 20, la réécrire (title, description, réponse en tête, maillage), mettre en ligne, noter le relevé avant et la date de mesure",
     "impact": "Décision de Driss du 11/11 : améliorer en continu le classement Google et Bing (base de ChatGPT) d'après les chiffres · 11/11 : pages /organiser, /sports, /evenements examinées : elles n'apparaissent que sur la requête « fitmates » (liens annexes), rien à réécrire · 12/11 : pages candidates sans requêtes exploitables (volumes masqués ou concurrence locale) ; levier technique traité à la place (polices)",
     "lien": "",
-    "statut": "à faire (passage du 07/12 : mesure de /padel/lyon, voir actions)"
+    "statut": "à faire (08/12 après-midi : Calanques, /sports, /evenements, guide pratique examinées sans réécriture, voir actions)"
   },
   {
     "id": "retirer-spam-google",
