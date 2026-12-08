@@ -604,5 +604,10 @@
     "date": "2026-12-08",
     "canal": "Google",
     "action": "Boucle SEO, pages examinées sans réécriture (08/11-06/12) : /escalade/calanques (requêtes « escalade calanques » en position 40 à 54, trop loin), /sports et /evenements (apparitions surtout sur « fitmates »), /organiser/guide-pratique-randonnee. Constat : « comment organiser une randonnée pédestre » est disputée par /organiser/groupe-randonnee (position 18,2) et /organiser/guide-pratique-randonnee (58,9) ; décision reportée à la remesure du 15/12 pour ne pas fausser la mesure en cours"
+  },
+  {
+    "date": "2026-12-08",
+    "canal": "Google",
+    "action": "Accueil : meta description réécrite, l'impact en tête (« Ne faites plus de sport seul… »), 160 caractères au lieu de 208 (coupée par Google). Relevé avant (28 j au 07/12) : 81 clics, 238 apparitions, CTR 34 %, position 4,5. Mesure le 05/01"
   }
 ]

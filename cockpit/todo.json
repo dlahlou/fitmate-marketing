@@ -1526,5 +1526,26 @@
     "impact": "Dire si la section cours rapproche la page de la 1re page",
     "lien": "https://www.fitmates.net/padel/lyon",
     "statut": "prévu 05/01"
+  },
+  {
+    "id": "mesure-accueil-description",
+    "qui": "Claude",
+    "canal": "Google",
+    "priorite": 2,
+    "date": "2027-01-05",
+    "action": "Mesurer le CTR de l'accueil (description réécrite le 08/12) contre 81 clics, 238 apparitions, CTR 34 %, position 4,5 (28 j au 07/12)",
+    "impact": "Dire si la description centrée sur l'impact fait plus cliquer",
+    "lien": "https://www.fitmates.net/",
+    "statut": "prévu 05/01"
+  },
+  {
+    "id": "descriptions-trop-longues",
+    "qui": "Claude",
+    "canal": "Google",
+    "priorite": 3,
+    "action": "Raccourcir sous 160 caractères les descriptions des pages rando trop longues (Vexin, Nice, Vosges, Chevreuse, Stevenson, autour de Paris, Toulouse, week-ends IDF, se faire des amis…), chacune à sa date de mesure ou si elle n'est pas en mesure",
+    "impact": "Éviter les descriptions coupées dans Google",
+    "lien": "",
+    "statut": "à faire"
   }
 ]
