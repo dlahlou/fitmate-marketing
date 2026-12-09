@@ -614,5 +614,10 @@
     "date": "2026-12-09",
     "canal": "Google",
     "action": "16 meta descriptions ramenées sous 160 caractères (pages hors mesure) : 7 pages rando (Nice, Vosges, Chevreuse, Vexin, autour de Paris, Stevenson, Toulouse, liste d'attente conservée hors Île-de-France), padel Paris 16e et 20e, /sports, /widget, /organiser, coach sportif, run club, motivation sport, se faire des amis par le sport. Effet attendu : moins de descriptions coupées ; pas de mesure dédiée (changement d'affichage seulement), contrôle au relevé hebdomadaire"
+  },
+  {
+    "date": "2026-12-09",
+    "canal": "Site",
+    "action": "Contrôle du formulaire depuis le correctif du 06/12 : 3 inscriptions entre le 06/12 et le 07/12 sont passées par le secours e-mail (store Blob toujours suspendu), et les 3 e-mails de notification sont bien arrivés dans la boîte de Driss (expéditeur Resend). Plus aucune erreur « Envoi impossible » depuis le 06/12 22 h 36. Les 3 inscriptions n'existent que dans ces e-mails tant que le store n'est pas réactivé"
   }
 ]
