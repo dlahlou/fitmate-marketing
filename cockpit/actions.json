@@ -609,5 +609,10 @@
     "date": "2026-12-08",
     "canal": "Google",
     "action": "Accueil : meta description réécrite, l'impact en tête (« Ne faites plus de sport seul… »), 160 caractères au lieu de 208 (coupée par Google). Relevé avant (28 j au 07/12) : 81 clics, 238 apparitions, CTR 34 %, position 4,5. Mesure le 05/01"
+  },
+  {
+    "date": "2026-12-09",
+    "canal": "Google",
+    "action": "16 meta descriptions ramenées sous 160 caractères (pages hors mesure) : 7 pages rando (Nice, Vosges, Chevreuse, Vexin, autour de Paris, Stevenson, Toulouse, liste d'attente conservée hors Île-de-France), padel Paris 16e et 20e, /sports, /widget, /organiser, coach sportif, run club, motivation sport, se faire des amis par le sport. Effet attendu : moins de descriptions coupées ; pas de mesure dédiée (changement d'affichage seulement), contrôle au relevé hebdomadaire"
   }
 ]
