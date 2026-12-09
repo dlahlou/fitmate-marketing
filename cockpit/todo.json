@@ -272,7 +272,7 @@
     "action": "Mesurer l'effet des nouvelles fiches 3 semaines après publication",
     "impact": "Décider de la suite de l'ASO",
     "lien": "",
-    "statut": "prévu 16/11"
+    "statut": "fait 09/12 (en retard, prévu 16/11) : Google Play, 28 j au 20/10 → 06/11-03/12 : 142 → 169 visiteurs de fiche, 59 → 69 installations, conversion 42 % → 41 % (stable ; hausse des visiteurs non attribuable à la fiche seule, détail par source masqué par Google). App Store 06/11-03/12 : 853 apparitions en recherche, 91 fiches vues, 53 téléchargements (58 %) ; pas de base comparable avant le 24/10, et la version 1.1.16 aux nouveaux mots-clés n'est pas confirmée en ligne. Fiche Play fr-FR toujours sans captures (6 en en-GB) : les captures fr-FR préparées le 26/10 attendent la validation de Driss"
   },
   {
     "id": "contenu-novembre",
@@ -1547,5 +1547,16 @@
     "impact": "Éviter les descriptions coupées dans Google",
     "lien": "",
     "statut": "en cours : 16 faites le 09/12 (Nice, Vosges, Chevreuse, Vexin, autour de Paris, Stevenson, Toulouse, padel 16e et 20e, /sports, /widget, /organiser, coach sportif, run club, motivation, se faire des amis par le sport). Restent 13 pages en mesure ou en attente de décision, à faire à leur date de mesure : comment-se-faire-des-amis, strava-ou-fitmates, sport/padel/paris, randonnees-week-end, sport/randonnee et départements, basketball, organiser/groupe-randonnee, reseau-social-sportif, run-clubs-paris"
+  },
+  {
+    "id": "aso-suivi-mensuel",
+    "qui": "Claude",
+    "canal": "Stores",
+    "priorite": 3,
+    "date": "2027-01-06",
+    "action": "Relevé mensuel stores : Play (visiteurs, installations, conversion) et App Store (apparitions en recherche, fiches vues, téléchargements) sur 28 j, contre 06/11-03/12 (Play 169 / 69 / 41 % ; App Store recherche 853 / 91 / 53)",
+    "impact": "Suivre la conversion des fiches sans les modifier",
+    "lien": "",
+    "statut": "prévu 06/01"
   }
 ]

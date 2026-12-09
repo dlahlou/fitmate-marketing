@@ -619,5 +619,10 @@
     "date": "2026-12-09",
     "canal": "Site",
     "action": "Contrôle du formulaire depuis le correctif du 06/12 : 3 inscriptions entre le 06/12 et le 07/12 sont passées par le secours e-mail (store Blob toujours suspendu), et les 3 e-mails de notification sont bien arrivés dans la boîte de Driss (expéditeur Resend). Plus aucune erreur « Envoi impossible » depuis le 06/12 22 h 36. Les 3 inscriptions n'existent que dans ces e-mails tant que le store n'est pas réactivé"
+  },
+  {
+    "date": "2026-12-09",
+    "canal": "Stores",
+    "action": "Mesure ASO (fiches réécrites le 26/10) : Play 142 → 169 visiteurs, 59 → 69 installations, conversion 42 % → 41 % ; App Store recherche 06/11-03/12 : 853 apparitions, 91 fiches vues, 53 téléchargements. Conversion stable, pas d'effet attribuable aux textes. Fiche Play fr-FR sans captures"
   }
 ]
