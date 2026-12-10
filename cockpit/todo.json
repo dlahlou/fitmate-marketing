@@ -1569,5 +1569,15 @@
     "impact": "Savoir si le format comparatif fait entrer Fitmates dans les réponses des assistants",
     "lien": "https://www.fitmates.net/reseau-social-sportif",
     "statut": "prévu 07/01"
+  },
+  {
+    "id": "indexnow-403",
+    "qui": "Claude",
+    "canal": "Bing",
+    "priorite": 1,
+    "action": "Lire le message d'IndexNow dans le journal du build de production suivant (scripts/prerender.mjs journalise désormais le corps de la réponse) et corriger la cause : clé refusée, ou fichier de clé bloqué par le défi anti-robots Vercel (dans ce cas, demander à Driss de désactiver le défi pour /<clé>.txt ou la protection anti-robots)",
+    "impact": "Rétablir la soumission des pages à Bing, donc à ChatGPT",
+    "lien": "https://www.bing.com/indexnow",
+    "statut": "à faire au prochain build"
   }
 ]

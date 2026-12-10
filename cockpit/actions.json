@@ -629,5 +629,10 @@
     "date": "2026-12-10",
     "canal": "Google",
     "action": "/reseau-social-sportif réécrite en comparatif par usage (Fitmates, Strava, adidas Running, Komoot, SportEasy, TeamSnap, Playtomic), réponse directe à « quels sont les réseaux sociaux de sport » (question posée par Driss à ChatGPT et Gemini, Fitmates absent). Relevé avant 09/11-07/12 : 2 clics, 99 apparitions, position 13,7 ; « reseau social sport » 33 apparitions, position 19,5. Mesure le 07/01"
+  },
+  {
+    "date": "2026-12-10",
+    "canal": "Bing",
+    "action": "IndexNow en échec : chaque build de production renvoie « 403 » (vu le 22/11 et le 09/12, probablement depuis la mise en place du 02/11). Bing n'a donc reçu aucune URL par IndexNow. Le fichier de clé est en ligne et correct, mais le site sert un défi anti-robots Vercel aux clients non-navigateurs (constaté depuis la session), qui peut empêcher la vérification de la clé. Build modifié pour journaliser la réponse d'IndexNow (commit c8f116c) afin d'établir la cause au prochain déploiement"
   }
 ]
