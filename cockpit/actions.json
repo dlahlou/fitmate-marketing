@@ -624,5 +624,10 @@
     "date": "2026-12-09",
     "canal": "Stores",
     "action": "Mesure ASO (fiches réécrites le 26/10) : Play 142 → 169 visiteurs, 59 → 69 installations, conversion 42 % → 41 % ; App Store recherche 06/11-03/12 : 853 apparitions, 91 fiches vues, 53 téléchargements. Conversion stable, pas d'effet attribuable aux textes. Fiche Play fr-FR sans captures"
+  },
+  {
+    "date": "2026-12-10",
+    "canal": "Google",
+    "action": "/reseau-social-sportif réécrite en comparatif par usage (Fitmates, Strava, adidas Running, Komoot, SportEasy, TeamSnap, Playtomic), réponse directe à « quels sont les réseaux sociaux de sport » (question posée par Driss à ChatGPT et Gemini, Fitmates absent). Relevé avant 09/11-07/12 : 2 clics, 99 apparitions, position 13,7 ; « reseau social sport » 33 apparitions, position 19,5. Mesure le 07/01"
   }
 ]

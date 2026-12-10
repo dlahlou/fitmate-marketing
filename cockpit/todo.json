@@ -1558,5 +1558,16 @@
     "impact": "Suivre la conversion des fiches sans les modifier",
     "lien": "",
     "statut": "prévu 06/01"
+  },
+  {
+    "id": "mesure-reseau-social-comparatif",
+    "qui": "Claude",
+    "canal": "Google",
+    "priorite": 2,
+    "date": "2027-01-07",
+    "action": "Mesurer /reseau-social-sportif (comparatif du 10/12) contre 09/11-07/12 : 2 clics, 99 apparitions, position 13,7 ; « reseau social sport » 33 apparitions, position 19,5. Reposer la question à ChatGPT/Gemini pour voir si Fitmates est cité",
+    "impact": "Savoir si le format comparatif fait entrer Fitmates dans les réponses des assistants",
+    "lien": "https://www.fitmates.net/reseau-social-sportif",
+    "statut": "prévu 07/01"
   }
 ]
