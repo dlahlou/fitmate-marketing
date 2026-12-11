@@ -639,5 +639,10 @@
     "date": "2026-12-10",
     "canal": "IA",
     "action": "llms.txt : descriptions des deux comparatifs mises à jour (réseaux sociaux du sport par usage ; applications pour trouver des partenaires près de chez soi), pour que les assistants qui lisent ce fichier voient les applis citées et la place de Fitmates"
+  },
+  {
+    "date": "2026-12-11",
+    "canal": "Google",
+    "action": "Inspection d'URL : accueil relu le 10/12 (nouvelle description vue), /applications-sport-a-plusieurs relue le 06/12 ; /reseau-social-sportif (comparatif du 10/12, dernière lecture le 04/12) et /padel/lyon (cours du 08/12, dernière lecture le 29/11) pas encore relues : ajoutées à la demande d'indexation de Driss, passée en priorité 1"
   }
 ]
