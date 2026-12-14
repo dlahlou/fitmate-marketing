@@ -644,5 +644,10 @@
     "date": "2026-12-11",
     "canal": "Google",
     "action": "Inspection d'URL : accueil relu le 10/12 (nouvelle description vue), /applications-sport-a-plusieurs relue le 06/12 ; /reseau-social-sportif (comparatif du 10/12, dernière lecture le 04/12) et /padel/lyon (cours du 08/12, dernière lecture le 29/11) pas encore relues : ajoutées à la demande d'indexation de Driss, passée en priorité 1"
+  },
+  {
+    "date": "2026-12-14",
+    "canal": "Mesure",
+    "action": "Relevé du 14/12 (28 j) : Search Console 155 clics, 6 389 apparitions (159 et 5 678 au 07/12) ; GA4 indisponible (GA4_PROPERTY_ID manquant). /run-clubs-paris remonte à 19 clics (9 au 07/12), ce qui confirme l'effet de fenêtre. Relues depuis le 07/12 : se faire des amis, Yvelines, réseau social sportif. Mesure Rambouillet non concluante (page non relue depuis le 24/10)"
   }
 ]

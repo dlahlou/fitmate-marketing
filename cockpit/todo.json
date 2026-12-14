@@ -575,7 +575,7 @@
     "action": "Relevé hebdomadaire (scripts.snapshot) chaque lundi, commité dans data/snapshots (dernier : 30/11)",
     "impact": "Base des comparaisons avant/après",
     "lien": "",
-    "statut": "prévu 14/12 (relevé du 07/12 fait)"
+    "statut": "prévu 21/12 (relevé du 14/12 fait)"
   },
   {
     "id": "maillage-hiver",
@@ -1143,7 +1143,7 @@
     "action": "Chaque lundi, vérifier par l'inspection d'URL si Google a relu /strava-ou-fitmates, /comment-se-faire-des-amis, /activites-pour-rencontrer-du-monde, /se-sentir-seul, /perdre-du-poids-en-marchant, /randonnee/gr20, /sport/randonnee/yvelines ; planifier la mesure 3 semaines après chaque passage (relevés du 01-02/12 comme base)",
     "impact": "Ne mesurer que des réécritures que Google a vues",
     "lien": "",
-    "statut": "prévu 14/12 (07/12 : aucune des 7 pages relue ; dernières lectures 20/10-29/10. /applications-sport-a-plusieurs relue le 06/12 23:40, après sa mise à jour ; /padel/bordeaux relue le 24/11, avant sa réécriture du 27/11 ; /sport/randonnee/val-d-oise toujours « détectée, non indexée »)"
+    "statut": "prévu 21/12 (14/12 : relues depuis le 07/12 → /comment-se-faire-des-amis le 10/12, /sport/randonnee/yvelines le 10/12, /reseau-social-sportif le 12/12 ; toujours pas relues → strava-ou-fitmates, activites-pour-rencontrer-du-monde, se-sentir-seul, perdre-du-poids-en-marchant, gr20, padel/lyon, foret-de-rambouillet ; val-d-oise « détectée, non indexée »). Mesures : comment-se-faire-des-amis et yvelines le 31/12, reseau-social-sportif le 07/01 (déjà prévue)"
   },
   {
     "id": "seo-bloc-bleau",
@@ -1437,7 +1437,7 @@
     "qui": "Driss",
     "canal": "Google",
     "priorite": 1,
-    "action": "Search Console → Inspection de l'URL → « Demander une indexation » pour les pages réécrites que Google n'a pas relues (au 01/12) : /perdre-du-poids-en-marchant (26/10), /comment-se-faire-des-amis (26/10), /activites-pour-rencontrer-du-monde (26/10), /se-sentir-seul (26/10), /strava-ou-fitmates (29/10), /randonnee/gr20 (24/10), /sport/randonnee/yvelines (20/10), /padel/bordeaux (24/11, réécrite le 27/11), /sport/randonnee/val-d-oise (jamais explorée). Déjà relues : padel Paris, randonnées du week-end, organiser un groupe de rando, Seine-et-Marne ; /reseau-social-sportif ; /padel/lyon",
+    "action": "Search Console → Inspection de l'URL → « Demander une indexation » pour les pages réécrites que Google n'a pas relues (au 01/12) : /perdre-du-poids-en-marchant (26/10), /comment-se-faire-des-amis (26/10), /activites-pour-rencontrer-du-monde (26/10), /se-sentir-seul (26/10), /strava-ou-fitmates (29/10), /randonnee/gr20 (24/10), /sport/randonnee/yvelines (20/10), /padel/bordeaux (24/11, réécrite le 27/11), /sport/randonnee/val-d-oise (jamais explorée). Déjà relues : padel Paris, randonnées du week-end, organiser un groupe de rando, Seine-et-Marne ; /reseau-social-sportif ; /padel/lyon ; /randonnee/foret-de-rambouillet",
     "impact": "Google voit encore les anciennes versions : les réécritures du 03 au 08/11 ne peuvent pas jouer tant qu'il ne repasse pas. Le compte de service n'a que la lecture, la demande doit venir de toi",
     "lien": "https://search.google.com/search-console/inspect?resource_id=sc-domain%3Afitmates.net",
     "statut": "à faire",
@@ -1463,7 +1463,7 @@
     "action": "Comparer /randonnee/foret-de-rambouillet au relevé du 16/11 et revérifier l'état des chemins (ONF) ; « randonnée forêt de rambouillet » : 170 recherches par mois",
     "impact": "Page de la zone ouverte (Yvelines) enrichie de 2 itinéraires officiels",
     "lien": "https://www.fitmates.net/randonnee/foret-de-rambouillet",
-    "statut": "prévu 14/12"
+    "statut": "fait 14/12 : non concluant, Google n'a pas relu la page depuis le 24/10 (mise à jour du 16/11 invisible). 19/10-15/11 : 1 clic, 9 apparitions, position 8,4 ; 16/11-12/12 : aucune apparition. Pas de nouvelle fermeture trouvée (arrêté des étangs de Hollande terminé le 15/11, rien de publié pour décembre). Page ajoutée à la demande d'indexation ; remesure le 11/01"
   },
   {
     "id": "mesure-padel-bordeaux",
@@ -1579,5 +1579,27 @@
     "impact": "Rétablir la soumission des pages à Bing, donc à ChatGPT",
     "lien": "https://www.bing.com/indexnow",
     "statut": "cause trouvée 10/12 : IndexNow répond « UserForbiddedToAccessSite : verify the site using the key » ; il n'arrive pas à lire le fichier de clé, servi derrière le défi anti-robots Vercel. Correctif proposé à Driss : règle de pare-feu Vercel qui laisse passer /bd0b1f30f3e297b7541f84cfc516372e.txt (ou désactiver le défi anti-robots). En attente de son accord"
+  },
+  {
+    "id": "remesure-rambouillet",
+    "qui": "Claude",
+    "canal": "Google",
+    "priorite": 3,
+    "date": "2027-01-11",
+    "action": "Remesurer /randonnee/foret-de-rambouillet une fois relue par Google (base 19/10-15/11 : 1 clic, 9 apparitions, position 8,4) et revérifier l'état des chemins ONF",
+    "impact": "Dire si la mise à jour du 16/11 a un effet",
+    "lien": "https://www.fitmates.net/randonnee/foret-de-rambouillet",
+    "statut": "prévu 11/01"
+  },
+  {
+    "id": "mesure-amis-yvelines",
+    "qui": "Claude",
+    "canal": "Google",
+    "priorite": 2,
+    "date": "2026-12-31",
+    "action": "Mesurer /comment-se-faire-des-amis et /sport/randonnee/yvelines, relues par Google le 10/12, contre les relevés du 01-02/12",
+    "impact": "Première mesure valide des réécritures de novembre",
+    "lien": "",
+    "statut": "prévu 31/12"
   }
 ]
