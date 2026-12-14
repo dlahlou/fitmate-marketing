@@ -649,5 +649,10 @@
     "date": "2026-12-14",
     "canal": "Mesure",
     "action": "Relevé du 14/12 (28 j) : Search Console 155 clics, 6 389 apparitions (159 et 5 678 au 07/12) ; GA4 indisponible (GA4_PROPERTY_ID manquant). /run-clubs-paris remonte à 19 clics (9 au 07/12), ce qui confirme l'effet de fenêtre. Relues depuis le 07/12 : se faire des amis, Yvelines, réseau social sportif. Mesure Rambouillet non concluante (page non relue depuis le 24/10)"
+  },
+  {
+    "date": "2026-12-14",
+    "canal": "Google",
+    "action": "Inspection d'URL des 108 pages du sitemap : 107 « envoyée et indexée », 1 inconnue de Google (/sport/randonnee/val-d-oise). Les 17 pages « détectée / explorée, non indexée » et les 9 erreurs 404 du rapport de Driss sont donc hors sitemap (vraisemblablement pages de sorties passées ou anciennes adresses) ; listes demandées à Driss pour confirmer"
   }
 ]
