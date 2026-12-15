@@ -654,5 +654,10 @@
     "date": "2026-12-14",
     "canal": "Google",
     "action": "Inspection d'URL des 108 pages du sitemap : 107 « envoyée et indexée », 1 inconnue de Google (/sport/randonnee/val-d-oise). Les 17 pages « détectée / explorée, non indexée » et les 9 erreurs 404 du rapport de Driss sont donc hors sitemap (vraisemblablement pages de sorties passées ou anciennes adresses) ; listes demandées à Driss pour confirmer"
+  },
+  {
+    "date": "2026-12-15",
+    "canal": "Google",
+    "action": "Remesures : /sport/padel/paris 160 → 456 apparitions, 1 → 4 clics ; /organiser/groupe-randonnee 35 → 136 apparitions, position 20,6 → 14,0. Cannibalisation tranchée : /organiser/guide-pratique-randonnee recentré sur « association / club » (title, h1, description) avec un lien en tête vers /organiser/groupe-randonnee, qui garde « comment organiser une randonnée pédestre ». Mesure le 12/01"
   }
 ]

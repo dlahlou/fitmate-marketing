@@ -1043,7 +1043,7 @@
     "action": "Comparer /sport/padel/paris sur 17/11-14/12 (version réécrite indexée) au relevé du 01/12 (81 apparitions, 0 clic, position 17,7) ; requêtes « padel paris prix » et « prix padel paris »",
     "impact": "Dire si mener par le prix fait cliquer",
     "lien": "https://www.fitmates.net/sport/padel/paris",
-    "statut": "prévu 15/12"
+    "statut": "fait 15/12 : progrès. 06/10-02/11 → 15/11-12/12 : 160 → 456 apparitions, 1 → 4 clics, position 9,5 → 13,8 (plus de requêtes larges). Page relue le 12/12. Gardée telle quelle"
   },
   {
     "id": "seo-marcher-maigrir",
@@ -1221,7 +1221,7 @@
     "action": "Comparer /organiser/groupe-randonnee sur 24/11-14/12 au relevé du 03/12 (position 17,6 ; « comment organiser une randonnée pédestre » 18,2 ; 0 clic) ; à cette date, trancher la cannibalisation : « comment organiser une randonnée pédestre » remonte deux pages (08/11-06/12 : /organiser/groupe-randonnee 30 apparitions, position 18,2 ; /organiser/guide-pratique-randonnee 40 apparitions, position 58,9). Si groupe-randonnee progresse, faire pointer guide-pratique vers elle (lien en tête, title recentré sur « association / club »)",
     "impact": "Voir si la page passe en première page et obtient ses premiers clics",
     "lien": "https://www.fitmates.net/organiser/groupe-randonnee",
-    "statut": "prévu 15/12"
+    "statut": "fait 15/12 : progrès. /organiser/groupe-randonnee 35 → 136 apparitions, 0 → 1 clic, position 20,6 → 14,0 ; « comment organiser une randonnée pédestre » position 17,4 (guide pratique 60,8). Décision appliquée : guide pratique recentré sur association / club (title, h1, description) avec lien en tête vers groupe-randonnee. Mesure le 12/01"
   },
   {
     "id": "chiffre-club-association",
@@ -1601,5 +1601,16 @@
     "impact": "Première mesure valide des réécritures de novembre",
     "lien": "",
     "statut": "prévu 31/12"
+  },
+  {
+    "id": "mesure-cannibalisation-rando",
+    "qui": "Claude",
+    "canal": "Google",
+    "priorite": 2,
+    "date": "2027-01-12",
+    "action": "Mesurer « comment organiser une randonnée pédestre » (groupe-randonnee 53 apparitions, position 17,4 ; guide pratique 50, position 60,8 sur 15/11-12/12) et « organiser une randonnée association » sur le guide (7 apparitions, position 7,1) après le recentrage du 15/12",
+    "impact": "Dire si le recentrage fait monter la page principale et le guide sur sa propre requête",
+    "lien": "https://www.fitmates.net/organiser/guide-pratique-randonnee",
+    "statut": "prévu 12/01"
   }
 ]
