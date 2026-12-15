@@ -659,5 +659,10 @@
     "date": "2026-12-15",
     "canal": "Google",
     "action": "Remesures : /sport/padel/paris 160 → 456 apparitions, 1 → 4 clics ; /organiser/groupe-randonnee 35 → 136 apparitions, position 20,6 → 14,0. Cannibalisation tranchée : /organiser/guide-pratique-randonnee recentré sur « association / club » (title, h1, description) avec un lien en tête vers /organiser/groupe-randonnee, qui garde « comment organiser une randonnée pédestre ». Mesure le 12/01"
+  },
+  {
+    "date": "2026-12-15",
+    "canal": "IA",
+    "action": "Description de référence (strategie/description-de-reference.md) : « Fitmates est le réseau social sportif pour ne plus faire de sport seul… ». Appliquée aux données structurées Organization et application et à llms.txt. Base pour les annuaires et plateformes externes"
   }
 ]
