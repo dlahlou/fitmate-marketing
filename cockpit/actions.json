@@ -664,5 +664,10 @@
     "date": "2026-12-15",
     "canal": "IA",
     "action": "Description de référence (strategie/description-de-reference.md) : « Fitmates est le réseau social sportif pour ne plus faire de sport seul… ». Appliquée aux données structurées Organization et application et à llms.txt. Base pour les annuaires et plateformes externes"
+  },
+  {
+    "date": "2026-12-15",
+    "canal": "Bing",
+    "action": "Règle de pare-feu Vercel « IndexNow : fichier de clé accessible » (contournement sur le chemin du fichier de clé). Fichier de clé désormais servi en 200 sans défi. Textes d'annuaires et de demandes de mention prêts (canaux/annuaires/fiches-et-messages.md), à envoyer par Driss"
   }
 ]

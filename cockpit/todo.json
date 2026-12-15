@@ -1572,13 +1572,13 @@
   },
   {
     "id": "indexnow-403",
-    "qui": "Driss",
+    "qui": "Claude",
     "canal": "Bing",
     "priorite": 1,
     "action": "Lire le message d'IndexNow dans le journal du build de production suivant (scripts/prerender.mjs journalise désormais le corps de la réponse) et corriger la cause : clé refusée, ou fichier de clé bloqué par le défi anti-robots Vercel (dans ce cas, demander à Driss de désactiver le défi pour /<clé>.txt ou la protection anti-robots)",
     "impact": "Rétablir la soumission des pages à Bing, donc à ChatGPT",
     "lien": "https://www.bing.com/indexnow",
-    "statut": "cause trouvée 10/12 : IndexNow répond « UserForbiddedToAccessSite : verify the site using the key » ; il n'arrive pas à lire le fichier de clé, servi derrière le défi anti-robots Vercel. Correctif proposé à Driss : règle de pare-feu Vercel qui laisse passer /bd0b1f30f3e297b7541f84cfc516372e.txt (ou désactiver le défi anti-robots). En attente de son accord"
+    "statut": "règle de pare-feu Vercel créée le 15/12 (contournement pour /bd0b1f30f3e297b7541f84cfc516372e.txt ; le contournement « système » n'existe pas sur l'offre gratuite). Fichier de clé : 200 sans défi. À vérifier dans le journal du prochain build (réponse IndexNow attendue 200/202)"
   },
   {
     "id": "remesure-rambouillet",
@@ -1612,5 +1612,15 @@
     "impact": "Dire si le recentrage fait monter la page principale et le guide sur sa propre requête",
     "lien": "https://www.fitmates.net/organiser/guide-pratique-randonnee",
     "statut": "prévu 12/01"
+  },
+  {
+    "id": "annuaires-mentions",
+    "qui": "Driss",
+    "canal": "IA",
+    "priorite": 1,
+    "action": "Créer les fiches annuaires (Les Pépites Tech, AlternativeTo, mise à jour Product Hunt, Capterra, Google Business Profile) et envoyer les demandes de mention aux auteurs de comparatifs, avec les textes de canaux/annuaires/fiches-et-messages.md",
+    "impact": "Mentions indépendantes de Fitmates : ce que les IA citent pour « réseaux sociaux de sport »",
+    "lien": "",
+    "statut": "à faire"
   }
 ]
