@@ -1702,7 +1702,7 @@
     "action": "Créer le Deploy Hook Vercel et la variable DEPLOY_HOOK_URL (rebuild quotidien gratuit, remplace GitHub Actions)",
     "impact": "Les nouvelles sorties apparaissent chaque jour sur le site sans intervention",
     "lien": "https://vercel.com/dlahlous-projects/fitmate-landing-page/settings/git",
-    "statut": "à faire",
+    "statut": "fait 17/12 : DEPLOY_HOOK_URL ajoutée, redéployé, test /api/rebuild → build lancé (Cron Vercel 04:17 UTC). CRON_SECRET reste facultative",
     "duree": "3 min",
     "etapes": [
       {
