@@ -1693,5 +1693,31 @@
     "impact": "Savoir si les pages sans sortie produisent enfin des leads",
     "lien": "",
     "statut": "à faire"
+  },
+  {
+    "id": "deploy-hook",
+    "qui": "Driss",
+    "canal": "Site",
+    "priorite": 1,
+    "action": "Créer le Deploy Hook Vercel et la variable DEPLOY_HOOK_URL (rebuild quotidien gratuit, remplace GitHub Actions)",
+    "impact": "Les nouvelles sorties apparaissent chaque jour sur le site sans intervention",
+    "lien": "https://vercel.com/dlahlous-projects/fitmate-landing-page/settings/git",
+    "statut": "à faire",
+    "duree": "3 min",
+    "etapes": [
+      {
+        "texte": "Vercel → projet fitmate-landing-page → Settings → Git → Deploy Hooks : nom « rebuild-quotidien », branche main, Create Hook. Copie l'URL.",
+        "lien": "https://vercel.com/dlahlous-projects/fitmate-landing-page/settings/git",
+        "libelle_lien": "Ouvrir Settings → Git ↗"
+      },
+      {
+        "texte": "Settings → Environment Variables : DEPLOY_HOOK_URL = l'URL copiée, environnement Production, Save.",
+        "lien": "https://vercel.com/dlahlous-projects/fitmate-landing-page/settings/environment-variables",
+        "libelle_lien": "Ouvrir les variables ↗"
+      },
+      {
+        "texte": "Facultatif : variable CRON_SECRET (une longue chaîne au hasard) pour que seul le Cron Vercel puisse lancer le rebuild. Puis Redeploy le dernier déploiement."
+      }
+    ]
   }
 ]

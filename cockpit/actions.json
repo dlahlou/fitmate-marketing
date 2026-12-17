@@ -689,5 +689,10 @@
     "date": "2026-12-17",
     "canal": "Site",
     "action": "Leads : (1) passerelle « En attendant, randonne en groupe en Île-de-France » (3 prochaines sorties + lien week-end) sur les pages sans sortie à rejoindre : sports en liste d'attente en IDF, /run-clubs-paris, pages d'intention hors rando ; (2) prénom facultatif dans les formulaires liste d'attente et organisateur (client et API). Relevé avant (GA4, 01/11-16/12) : form_start 12, join_waitlist 4, generate_lead 4 ; /escalade/fontainebleau 12 sessions 0 %, /trail/fontainebleau 11 sessions 0 %, /run-clubs-paris 47 sessions 9 %. Mesure le 07/01"
+  },
+  {
+    "date": "2026-12-17",
+    "canal": "Site",
+    "action": "Rebuild quotidien : action GitHub supprimée (Driss ne prend pas l'offre payante), remplacée par un Cron Vercel gratuit (04:17 UTC) qui appelle /api/rebuild → Deploy Hook. Actif dès que DEPLOY_HOOK_URL est renseignée"
   }
 ]
