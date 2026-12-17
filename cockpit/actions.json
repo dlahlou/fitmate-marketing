@@ -669,5 +669,10 @@
     "date": "2026-12-15",
     "canal": "Bing",
     "action": "Règle de pare-feu Vercel « IndexNow : fichier de clé accessible » (contournement sur le chemin du fichier de clé). Fichier de clé désormais servi en 200 sans défi. Textes d'annuaires et de demandes de mention prêts (canaux/annuaires/fiches-et-messages.md), à envoyer par Driss"
+  },
+  {
+    "date": "2026-12-17",
+    "canal": "Google",
+    "action": "Étude des requêtes réelles par catégorie (Keyword Tool, autocomplétion Google/Bing/Copilot, France) croisée avec Search Console : Fitmates n'apparaît que sur 36 des ~1 600 formulations. Manques principaux : « randonnée en groupe autour de moi / application / Paris », « randonnée Île-de-France accessible en train / RER », « application pour se faire des amis ». Rapport : mesure/requetes-keywordtool-2026-12-17.md. Redéploiement manuel du site le 17/12 (rebuild GitHub en échec) ; IndexNow toujours refusé malgré la règle de pare-feu"
   }
 ]

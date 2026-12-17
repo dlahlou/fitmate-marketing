@@ -1622,5 +1622,45 @@
     "impact": "Mentions indépendantes de Fitmates : ce que les IA citent pour « réseaux sociaux de sport »",
     "lien": "",
     "statut": "à faire"
+  },
+  {
+    "id": "kw-rando-groupe",
+    "qui": "Claude",
+    "canal": "Google",
+    "priorite": 1,
+    "action": "Sur /sport/randonnee (hors mesure) : intégrer les formulations réelles « randonnée en groupe autour de moi », « application de randonnée en groupe », « randonnée en groupe Paris / Île-de-France », « groupe de randonnée Paris » (title, intro, FAQ). Relevé avant dans Search Console le jour même",
+    "impact": "Coller aux requêtes réellement tapées (étude Keyword Tool du 17/12)",
+    "lien": "mesure/requetes-keywordtool-2026-12-17.md",
+    "statut": "à faire"
+  },
+  {
+    "id": "kw-rando-train",
+    "qui": "Claude",
+    "canal": "Google",
+    "priorite": 2,
+    "action": "Sur /randonnee-en-train-depuis-paris : formulations « randonnée Île-de-France accessible en train / en RER / en transport / Navigo » et « gare à gare » (title, intertitres, FAQ). Vérifier d'abord qu'elle n'est pas en mesure",
+    "impact": "Coller aux requêtes réellement tapées (étude Keyword Tool du 17/12)",
+    "lien": "mesure/requetes-keywordtool-2026-12-17.md",
+    "statut": "à faire"
+  },
+  {
+    "id": "kw-amis",
+    "qui": "Claude",
+    "canal": "Google",
+    "priorite": 2,
+    "action": "À la mesure du 31/12 de /comment-se-faire-des-amis : si la page reste faible, viser « application pour se faire des amis », « se faire des amis à Paris », « dans une nouvelle ville », « à 30 / 40 ans »",
+    "impact": "Coller aux requêtes réellement tapées (étude Keyword Tool du 17/12)",
+    "lien": "mesure/requetes-keywordtool-2026-12-17.md",
+    "statut": "à faire"
+  },
+  {
+    "id": "kw-run-club",
+    "qui": "Claude",
+    "canal": "Google",
+    "priorite": 3,
+    "action": "À la prochaine revue de /run-clubs-paris : « run club paris gratuit » et noms des marques (On, HOKA, adidas, Nike) dans le title et les intertitres",
+    "impact": "Coller aux requêtes réellement tapées (étude Keyword Tool du 17/12)",
+    "lien": "mesure/requetes-keywordtool-2026-12-17.md",
+    "statut": "à faire"
   }
 ]
