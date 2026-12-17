@@ -1578,7 +1578,7 @@
     "action": "Lire le message d'IndexNow dans le journal du build de production suivant (scripts/prerender.mjs journalise désormais le corps de la réponse) et corriger la cause : clé refusée, ou fichier de clé bloqué par le défi anti-robots Vercel (dans ce cas, demander à Driss de désactiver le défi pour /<clé>.txt ou la protection anti-robots)",
     "impact": "Rétablir la soumission des pages à Bing, donc à ChatGPT",
     "lien": "https://www.bing.com/indexnow",
-    "statut": "règle de pare-feu Vercel créée le 15/12 (contournement pour /bd0b1f30f3e297b7541f84cfc516372e.txt ; le contournement « système » n'existe pas sur l'offre gratuite). Fichier de clé : 200 sans défi. À vérifier dans le journal du prochain build (réponse IndexNow attendue 200/202)"
+    "statut": "fait 17/12 : la clé bd0b… restait refusée (403 UserForbiddedToAccessSite) alors que son fichier était servi en 200 et non bloqué par le pare-feu ; nouvelle clé d50bd0a9… → 202 (118 URL acceptées, validation de la clé en cours)"
   },
   {
     "id": "remesure-rambouillet",
@@ -1719,5 +1719,15 @@
         "texte": "Facultatif : variable CRON_SECRET (une longue chaîne au hasard) pour que seul le Cron Vercel puisse lancer le rebuild. Puis Redeploy le dernier déploiement."
       }
     ]
+  },
+  {
+    "id": "indexnow-controle",
+    "qui": "Claude",
+    "canal": "Bing",
+    "priorite": 2,
+    "action": "Au prochain rebuild quotidien (Cron Vercel 04:17 UTC) : lire la ligne [indexnow] du journal de build ; attendu 200 ou 202. Si 403 revient, passer par Bing Webmaster Tools. Puis retirer l'ancien fichier de clé bd0b… et la règle de pare-feu associée",
+    "impact": "Bing (et la recherche web de ChatGPT) informés de chaque mise en ligne",
+    "lien": "",
+    "statut": "prévu 18/12"
   }
 ]
