@@ -1682,6 +1682,16 @@
     "action": "/run-clubs-paris reçoit du trafic ChatGPT (8 sessions) sans aucune conversion : vérifier que l'inscription à la liste d'attente course à pied est visible sans défiler et fonctionne (stockage Blob suspendu, secours e-mail), et ajouter un lien vers les randonnées ouvertes",
     "impact": "Transformer le trafic IA déjà reçu en inscriptions",
     "lien": "https://www.fitmates.net/run-clubs-paris",
+    "statut": "fait 17/12 : inscription visible sans défiler (bouton en tête vers #liste-attente, vérifié en ligne), formulaire fonctionnel (secours e-mail), passerelle vers les randonnées ouvertes ajoutée"
+  },
+  {
+    "id": "mesure-passerelle-leads",
+    "qui": "Claude",
+    "canal": "Site",
+    "priorite": 2,
+    "action": "Le 07/01 : mesurer la passerelle rando et le prénom facultatif contre le relevé du 17/12 (GA4 : form_start → join_waitlist/generate_lead, app_download_click et clics vers /randonnees-week-end-ile-de-france depuis escalade/trail Fontainebleau, run-clubs-paris, pages d'intention)",
+    "impact": "Savoir si les pages sans sortie produisent enfin des leads",
+    "lien": "",
     "statut": "à faire"
   }
 ]

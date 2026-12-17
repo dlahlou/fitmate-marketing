@@ -684,5 +684,10 @@
     "date": "2026-12-17",
     "canal": "IA",
     "action": "Leads venus des assistants IA (GA4, 17/09-16/12) : 62 sessions, toutes depuis chatgpt.com, 16 conversions (clics de téléchargement de l'app), soit 26 % contre 23 % en recherche Google et 9 % en direct. Octobre 16 sessions / 3 conversions, novembre 37 / 10, décembre (1-16) 9 / 3. Pages d'entrée qui convertissent : accueil (4), /randonnee/fontainebleau (3), week-ends IDF (2), /sport/randonnee (2), Yvelines (2) ; /run-clubs-paris 8 sessions, 0 conversion. Aucune visite de Gemini, Perplexity, Copilot ou Claude. GA4_PROPERTY_ID=518883555 ajouté à l'environnement (export GA4 réparé à la prochaine session)"
+  },
+  {
+    "date": "2026-12-17",
+    "canal": "Site",
+    "action": "Leads : (1) passerelle « En attendant, randonne en groupe en Île-de-France » (3 prochaines sorties + lien week-end) sur les pages sans sortie à rejoindre : sports en liste d'attente en IDF, /run-clubs-paris, pages d'intention hors rando ; (2) prénom facultatif dans les formulaires liste d'attente et organisateur (client et API). Relevé avant (GA4, 01/11-16/12) : form_start 12, join_waitlist 4, generate_lead 4 ; /escalade/fontainebleau 12 sessions 0 %, /trail/fontainebleau 11 sessions 0 %, /run-clubs-paris 47 sessions 9 %. Mesure le 07/01"
   }
 ]
