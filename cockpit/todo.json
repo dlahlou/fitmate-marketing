@@ -1673,5 +1673,15 @@
     "impact": "Dire si coller aux formulations tapées fait monter les pages rando",
     "lien": "mesure/requetes-keywordtool-2026-12-17.md",
     "statut": "prévu 14/01"
+  },
+  {
+    "id": "ia-run-clubs-conversion",
+    "qui": "Claude",
+    "canal": "IA",
+    "priorite": 2,
+    "action": "/run-clubs-paris reçoit du trafic ChatGPT (8 sessions) sans aucune conversion : vérifier que l'inscription à la liste d'attente course à pied est visible sans défiler et fonctionne (stockage Blob suspendu, secours e-mail), et ajouter un lien vers les randonnées ouvertes",
+    "impact": "Transformer le trafic IA déjà reçu en inscriptions",
+    "lien": "https://www.fitmates.net/run-clubs-paris",
+    "statut": "à faire"
   }
 ]

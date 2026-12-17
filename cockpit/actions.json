@@ -679,5 +679,10 @@
     "date": "2026-12-17",
     "canal": "Google",
     "action": "Réécriture d'après Keyword Tool : /sport/randonnee sur « randonnée en groupe autour de moi / Paris / Île-de-France » et « application de randonnée en groupe » ; /randonnee-en-train-depuis-paris sur « randonnée Île-de-France accessible en train / RER / Navigo » et « gare à gare ». Mesure le 14/01"
+  },
+  {
+    "date": "2026-12-17",
+    "canal": "IA",
+    "action": "Leads venus des assistants IA (GA4, 17/09-16/12) : 62 sessions, toutes depuis chatgpt.com, 16 conversions (clics de téléchargement de l'app), soit 26 % contre 23 % en recherche Google et 9 % en direct. Octobre 16 sessions / 3 conversions, novembre 37 / 10, décembre (1-16) 9 / 3. Pages d'entrée qui convertissent : accueil (4), /randonnee/fontainebleau (3), week-ends IDF (2), /sport/randonnee (2), Yvelines (2) ; /run-clubs-paris 8 sessions, 0 conversion. Aucune visite de Gemini, Perplexity, Copilot ou Claude. GA4_PROPERTY_ID=518883555 ajouté à l'environnement (export GA4 réparé à la prochaine session)"
   }
 ]
