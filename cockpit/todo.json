@@ -1631,7 +1631,7 @@
     "action": "Sur /sport/randonnee (hors mesure) : intégrer les formulations réelles « randonnée en groupe autour de moi », « application de randonnée en groupe », « randonnée en groupe Paris / Île-de-France », « groupe de randonnée Paris » (title, intro, FAQ). Relevé avant dans Search Console le jour même",
     "impact": "Coller aux requêtes réellement tapées (étude Keyword Tool du 17/12)",
     "lien": "mesure/requetes-keywordtool-2026-12-17.md",
-    "statut": "à faire"
+    "statut": "fait 17/12 : title « Randonnée en groupe autour de moi : Paris et Île-de-France », H1, description, FAQ « application de randonnée en groupe » et « groupe de randonnée à Paris ». Relevé avant 17/11-14/12 : 1 clic, 113 apparitions, position 5,8 ; « randonnée en groupe » 2 apparitions, position 18,5. Mesure le 14/01"
   },
   {
     "id": "kw-rando-train",
@@ -1641,7 +1641,7 @@
     "action": "Sur /randonnee-en-train-depuis-paris : formulations « randonnée Île-de-France accessible en train / en RER / en transport / Navigo » et « gare à gare » (title, intertitres, FAQ). Vérifier d'abord qu'elle n'est pas en mesure",
     "impact": "Coller aux requêtes réellement tapées (étude Keyword Tool du 17/12)",
     "lien": "mesure/requetes-keywordtool-2026-12-17.md",
-    "statut": "à faire"
+    "statut": "fait 17/12 : title « Randonnée Île-de-France accessible en train et RER », H1, description avec Navigo et gare à gare, 2 questions de FAQ. Relevé avant 17/11-14/12 : 0 clic, 3 apparitions, position 12. Mesure le 14/01"
   },
   {
     "id": "kw-amis",
@@ -1662,5 +1662,16 @@
     "impact": "Coller aux requêtes réellement tapées (étude Keyword Tool du 17/12)",
     "lien": "mesure/requetes-keywordtool-2026-12-17.md",
     "statut": "à faire"
+  },
+  {
+    "id": "mesure-kw-rando",
+    "qui": "Claude",
+    "canal": "Google",
+    "priorite": 2,
+    "date": "2027-01-14",
+    "action": "Mesurer /sport/randonnee (base 1 clic, 113 apparitions, position 5,8) et /randonnee-en-train-depuis-paris (base 0 clic, 3 apparitions, position 12) après la réécriture du 17/12 sur les requêtes Keyword Tool",
+    "impact": "Dire si coller aux formulations tapées fait monter les pages rando",
+    "lien": "mesure/requetes-keywordtool-2026-12-17.md",
+    "statut": "prévu 14/01"
   }
 ]
