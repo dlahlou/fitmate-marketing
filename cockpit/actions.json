@@ -699,5 +699,10 @@
     "date": "2026-12-17",
     "canal": "Bing",
     "action": "IndexNow réparé : nouvelle clé d50bd0a9… (ancienne refusée en 403 depuis au moins le 22/11 malgré un fichier servi correctement) ; premier envoi : 118 URL, réponse 202. Rebuild quotidien désormais par Cron Vercel → IndexNow à chaque rebuild"
+  },
+  {
+    "date": "2026-12-18",
+    "canal": "Bing",
+    "action": "Contrôle IndexNow : premier rebuild automatique par Cron Vercel (04:32 UTC, 11 sorties), IndexNow 202 sur 119 URL. Ancienne clé bd0b… et sa règle de pare-feu supprimées"
   }
 ]

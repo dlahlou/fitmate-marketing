@@ -1728,6 +1728,6 @@
     "action": "Au prochain rebuild quotidien (Cron Vercel 04:17 UTC) : lire la ligne [indexnow] du journal de build ; attendu 200 ou 202. Si 403 revient, passer par Bing Webmaster Tools. Puis retirer l'ancien fichier de clé bd0b… et la règle de pare-feu associée",
     "impact": "Bing (et la recherche web de ChatGPT) informés de chaque mise en ligne",
     "lien": "",
-    "statut": "prévu 18/12"
+    "statut": "fait 18/12 : rebuild du Cron Vercel à 04:32 UTC (11 sorties publiées), IndexNow 202 sur 119 URL ; ancienne clé et règle de pare-feu retirées"
   }
 ]
