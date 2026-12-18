@@ -714,5 +714,10 @@
     "date": "2026-12-18",
     "canal": "Google",
     "action": "/sport/randonnee/seine-et-marne : FAQ « plus belles randonnées en Seine-et-Marne » (Fontainebleau, vallée du Loing, Armainvilliers, accès en train) et « randonner en groupe ». Title déjà aligné ; liens internes déjà nombreux. Relevé avant (18/11-15/12) : 100 apparitions, 0 clic, position 13,5 ; « randonnée seine et marne » 32 apparitions, position 15,7. Mesure le 15/01"
+  },
+  {
+    "date": "2026-12-18",
+    "canal": "Google",
+    "action": "Descriptions ramenées sous 160 caractères : /sport/basketball (171→152), /sport/randonnee/hauts-de-seine (181→153), seine-saint-denis (174→146), val-de-marne (168→140). Version courte automatique du modèle départemental quand il dépasse 160 ; Yvelines exclue jusqu'à sa mesure du 31/12. Seo-boucle : aucune autre page hors mesure avec assez d'apparitions"
   }
 ]

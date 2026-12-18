@@ -1359,7 +1359,7 @@
     "action": "À chaque passage : lire Search Console, GA4 et Bing (cockpit/data), choisir la page qui a le plus d'apparitions avec un clic faible ou une position 5 à 20, la réécrire (title, description, réponse en tête, maillage), mettre en ligne, noter le relevé avant et la date de mesure",
     "impact": "Décision de Driss du 11/11 : améliorer en continu le classement Google et Bing (base de ChatGPT) d'après les chiffres · 11/11 : pages /organiser, /sports, /evenements examinées : elles n'apparaissent que sur la requête « fitmates » (liens annexes), rien à réécrire · 12/11 : pages candidates sans requêtes exploitables (volumes masqués ou concurrence locale) ; levier technique traité à la place (polices)",
     "lien": "",
-    "statut": "à faire (18/12 : /motivation-sport réécrite, mesure 15/01 ; /sport/randonnee/seine-et-marne enrichie, mesure 15/01)"
+    "statut": "à faire (18/12 soir : val-de-marne, escalade Paris et requêtes « club de rando autour de moi » examinées : 38 apparitions en tout, trop peu pour réécrire)"
   },
   {
     "id": "retirer-spam-google",
@@ -1546,7 +1546,7 @@
     "action": "Raccourcir sous 160 caractères les descriptions des pages rando trop longues (Vexin, Nice, Vosges, Chevreuse, Stevenson, autour de Paris, Toulouse, week-ends IDF, se faire des amis…), chacune à sa date de mesure ou si elle n'est pas en mesure",
     "impact": "Éviter les descriptions coupées dans Google",
     "lien": "",
-    "statut": "en cours : 16 faites le 09/12 (Nice, Vosges, Chevreuse, Vexin, autour de Paris, Stevenson, Toulouse, padel 16e et 20e, /sports, /widget, /organiser, coach sportif, run club, motivation, se faire des amis par le sport). Restent 13 pages en mesure ou en attente de décision, à faire à leur date de mesure : comment-se-faire-des-amis, strava-ou-fitmates, sport/padel/paris, randonnees-week-end, sport/randonnee et départements, basketball, organiser/groupe-randonnee, reseau-social-sportif, run-clubs-paris"
+    "statut": "en cours : 18/12 basketball, Hauts-de-Seine, Seine-Saint-Denis, Val-de-Marne ramenées sous 160. Restent, chacune à sa mesure : Yvelines (après 31/12, retirer l'exception dans sportZoneMeta), comment-se-faire-des-amis (31/12), strava-ou-fitmates, randonnees-week-end, organiser/groupe-randonnee (12/01), run-clubs-paris (07/01), padel Paris"
   },
   {
     "id": "aso-suivi-mensuel",
