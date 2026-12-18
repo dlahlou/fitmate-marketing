@@ -1359,7 +1359,7 @@
     "action": "À chaque passage : lire Search Console, GA4 et Bing (cockpit/data), choisir la page qui a le plus d'apparitions avec un clic faible ou une position 5 à 20, la réécrire (title, description, réponse en tête, maillage), mettre en ligne, noter le relevé avant et la date de mesure",
     "impact": "Décision de Driss du 11/11 : améliorer en continu le classement Google et Bing (base de ChatGPT) d'après les chiffres · 11/11 : pages /organiser, /sports, /evenements examinées : elles n'apparaissent que sur la requête « fitmates » (liens annexes), rien à réécrire · 12/11 : pages candidates sans requêtes exploitables (volumes masqués ou concurrence locale) ; levier technique traité à la place (polices)",
     "lien": "",
-    "statut": "à faire (08/12 après-midi : Calanques, /sports, /evenements, guide pratique examinées sans réécriture, voir actions)"
+    "statut": "à faire (18/12 : /motivation-sport réécrite, mesure le 15/01)"
   },
   {
     "id": "retirer-spam-google",
@@ -1729,5 +1729,15 @@
     "impact": "Bing (et la recherche web de ChatGPT) informés de chaque mise en ligne",
     "lien": "",
     "statut": "fait 18/12 : rebuild du Cron Vercel à 04:32 UTC (11 sorties publiées), IndexNow 202 sur 119 URL ; ancienne clé et règle de pare-feu retirées"
+  },
+  {
+    "id": "mesure-motivation",
+    "qui": "Claude",
+    "canal": "Google",
+    "priorite": 2,
+    "action": "Mesurer /motivation-sport (réécrite le 18/12 sur « trois façons de rester motivé ») contre 18/11-15/12 : page 259 apparitions, 3 clics, position 3,7 ; requête « quelles sont trois façons de rester motivé ? » 192 apparitions, 0 clic, position 2,9",
+    "impact": "Transformer une position 3 sans clic en visites",
+    "lien": "https://www.fitmates.net/motivation-sport",
+    "statut": "prévu 15/01"
   }
 ]
