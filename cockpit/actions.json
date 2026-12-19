@@ -719,5 +719,10 @@
     "date": "2026-12-18",
     "canal": "Google",
     "action": "Descriptions ramenées sous 160 caractères : /sport/basketball (171→152), /sport/randonnee/hauts-de-seine (181→153), seine-saint-denis (174→146), val-de-marne (168→140). Version courte automatique du modèle départemental quand il dépasse 160 ; Yvelines exclue jusqu'à sa mesure du 31/12. Seo-boucle : aucune autre page hors mesure avec assez d'apparitions"
+  },
+  {
+    "date": "2026-12-19",
+    "canal": "Google",
+    "action": "Seo-boucle par requête (18/11-15/12) : les requêtes à 15+ apparitions sans clic en position 3,5-20 sont toutes sur des pages en mesure (applications sport, escalade Fontainebleau, organiser une rando, padel Lyon/Paris/Bordeaux, réseau social, Seine-et-Marne). Manque Keyword Tool « club / association rando IDF » : /club-de-randonnee couvre déjà l'IDF mais 2 apparitions et dernière lecture Google le 26/10 → ajoutée, avec /motivation-sport, à la demande d'indexation (action Driss)"
   }
 ]

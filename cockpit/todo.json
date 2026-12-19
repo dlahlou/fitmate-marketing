@@ -1359,7 +1359,7 @@
     "action": "À chaque passage : lire Search Console, GA4 et Bing (cockpit/data), choisir la page qui a le plus d'apparitions avec un clic faible ou une position 5 à 20, la réécrire (title, description, réponse en tête, maillage), mettre en ligne, noter le relevé avant et la date de mesure",
     "impact": "Décision de Driss du 11/11 : améliorer en continu le classement Google et Bing (base de ChatGPT) d'après les chiffres · 11/11 : pages /organiser, /sports, /evenements examinées : elles n'apparaissent que sur la requête « fitmates » (liens annexes), rien à réécrire · 12/11 : pages candidates sans requêtes exploitables (volumes masqués ou concurrence locale) ; levier technique traité à la place (polices)",
     "lien": "",
-    "statut": "à faire (18/12 soir : val-de-marne, escalade Paris et requêtes « club de rando autour de moi » examinées : 38 apparitions en tout, trop peu pour réécrire)"
+    "statut": "à faire (19/12 : scan par requête, toutes les requêtes à apparitions sans clic tombent sur des pages en mesure ; /club-de-randonnee indexée mais non relue depuis le 26/10 → ajoutée à la demande d'indexation)"
   },
   {
     "id": "retirer-spam-google",
@@ -1437,7 +1437,7 @@
     "qui": "Driss",
     "canal": "Google",
     "priorite": 1,
-    "action": "Search Console → Inspection de l'URL → « Demander une indexation » pour les pages réécrites que Google n'a pas relues (au 01/12) : /perdre-du-poids-en-marchant (26/10), /comment-se-faire-des-amis (26/10), /activites-pour-rencontrer-du-monde (26/10), /se-sentir-seul (26/10), /strava-ou-fitmates (29/10), /randonnee/gr20 (24/10), /sport/randonnee/yvelines (20/10), /padel/bordeaux (24/11, réécrite le 27/11), /sport/randonnee/val-d-oise (jamais explorée). Déjà relues : padel Paris, randonnées du week-end, organiser un groupe de rando, Seine-et-Marne ; /reseau-social-sportif ; /padel/lyon ; /randonnee/foret-de-rambouillet",
+    "action": "Search Console → Inspection de l'URL → « Demander une indexation » pour les pages réécrites que Google n'a pas relues (au 01/12) : /perdre-du-poids-en-marchant (26/10), /comment-se-faire-des-amis (26/10), /activites-pour-rencontrer-du-monde (26/10), /se-sentir-seul (26/10), /strava-ou-fitmates (29/10), /randonnee/gr20 (24/10), /sport/randonnee/yvelines (20/10), /padel/bordeaux (24/11, réécrite le 27/11), /sport/randonnee/val-d-oise (jamais explorée), /club-de-randonnee (26/10), /motivation-sport et /sport/randonnee/seine-et-marne (réécrites le 18/12). Déjà relues : padel Paris, randonnées du week-end, organiser un groupe de rando, Seine-et-Marne ; /reseau-social-sportif ; /padel/lyon ; /randonnee/foret-de-rambouillet",
     "impact": "Google voit encore les anciennes versions : les réécritures du 03 au 08/11 ne peuvent pas jouer tant qu'il ne repasse pas. Le compte de service n'a que la lecture, la demande doit venir de toi",
     "lien": "https://search.google.com/search-console/inspect?resource_id=sc-domain%3Afitmates.net",
     "statut": "à faire",
@@ -1449,7 +1449,7 @@
         "libelle_lien": "Ouvrir Sitemaps ↗"
       },
       {
-        "texte": "Pour chaque adresse, coller dans la barre « Inspecter une URL » puis « Demander une indexation » : https://www.fitmates.net/randonnees-week-end-ile-de-france, https://www.fitmates.net/sport/randonnee/seine-et-marne, https://www.fitmates.net/perdre-du-poids-en-marchant, https://www.fitmates.net/comment-se-faire-des-amis, https://www.fitmates.net/activites-pour-rencontrer-du-monde, https://www.fitmates.net/se-sentir-seul, https://www.fitmates.net/strava-ou-fitmates, https://www.fitmates.net/randonnee/gr20, https://www.fitmates.net/sport/padel/paris, https://www.fitmates.net/organiser/groupe-randonnee",
+        "texte": "Pour chaque adresse, coller dans la barre « Inspecter une URL » puis « Demander une indexation » : https://www.fitmates.net/randonnees-week-end-ile-de-france, https://www.fitmates.net/sport/randonnee/seine-et-marne, https://www.fitmates.net/perdre-du-poids-en-marchant, https://www.fitmates.net/comment-se-faire-des-amis, https://www.fitmates.net/activites-pour-rencontrer-du-monde, https://www.fitmates.net/se-sentir-seul, https://www.fitmates.net/strava-ou-fitmates, https://www.fitmates.net/randonnee/gr20, https://www.fitmates.net/sport/padel/paris, https://www.fitmates.net/organiser/groupe-randonnee, https://www.fitmates.net/club-de-randonnee, https://www.fitmates.net/motivation-sport",
         "lien": "https://search.google.com/search-console",
         "libelle_lien": "Ouvrir Search Console ↗"
       }
