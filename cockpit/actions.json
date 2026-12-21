@@ -729,5 +729,10 @@
     "date": "2026-12-19",
     "canal": "Site",
     "action": "Contrôle production : aucune erreur d'exécution sur 7 jours (dont /api/leads), rebuild automatique du Cron Vercel passé à 04:32 UTC (2e jour). Seo-boucle sans nouvelle donnée Search Console depuis le matin : rien à réécrire"
+  },
+  {
+    "date": "2026-12-21",
+    "canal": "Google",
+    "action": "Mesure /padel/bordeaux (21/11-18/12 contre relevé du 27/11) : apparitions 134 → 242, position 26,3 → 22,2, 1er clic ; « padel bordeaux lac » 11,6 (1 clic), « tarif » 8,2, « padel bordeaux » 35,9. Inspection : relues activites-pour-rencontrer-du-monde et foret-de-rambouillet (17/12), motivation-sport (18/12), seine-et-marne (20/12) ; non relues strava-ou-fitmates, se-sentir-seul, perdre-du-poids-en-marchant, club-de-randonnee, gr20 ; val-d-oise non indexée. Relevé hebdo data/snapshots/2026-12-21.json"
   }
 ]
